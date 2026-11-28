@@ -1,202 +1,202 @@
 [
   {
     "source": "HackerNews",
-    "title": "Farewell",
-    "ai_summary": "• Title and summary are identical, providing no substantive content analysis.\n• Insufficient information to determine specific industry relevance or technical details.\n• No actionable data available for student internship planning based on current text.",
+    "title": "Donald Knuth suspends error bounties due to an influx of AI-generated reports",
+    "ai_summary": "• Donald Knuth suspends error bounties due to an influx of AI-generated reports",
     "student_angle": "",
-    "link": "https://github.com/p-e-w/heretic/issues/601",
-    "published": "Sat, 28 Nov 2026 11:42:26 +0000",
+    "link": "https://cs.stanford.edu/~knuth/moratorium.html",
+    "published": "Sat, 28 Nov 2026 17:53:02 +0000",
     "category": "Industry News",
-    "tags": "Software Engineering"
+    "tags": ""
   },
   {
     "source": "HackerNews",
-    "title": "Claude Code sabotage: preliminary benchmarking",
-    "ai_summary": "• Preliminary benchmarks evaluate security risks in enterprise AI coding tools.\n• Focuses on potential sabotage vulnerabilities in autonomous developer systems.\n• Early data helps developers assess trust in AI-assisted development workflows.",
-    "student_angle": "Learn AI integration testing; these security skills are high-demand for internships.",
-    "link": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
-    "published": "Sat, 28 Nov 2026 10:37:40 +0000",
-    "category": "Tech Trends",
-    "tags": "AI & ML, Software Engineering"
-  },
-  {
-    "source": "HackerNews",
-    "title": "Show HN: Luciole Mono – terminal font designed for legibility",
-    "ai_summary": "• Luciole Mono is a new terminal font focused on improved character legibility.\n• Aimed at reducing eye strain during long coding sessions in terminal environments.\n• Released on Show HN as an open tool for developers to enhance workflow clarity.",
+    "title": "Gmail \"Send as\" ends January 2027",
+    "ai_summary": "• Gmail \"Send as\" ends January 2027",
     "student_angle": "",
-    "link": "https://scriptor-pro.github.io/luciole-mono/",
-    "published": "Sat, 28 Nov 2026 12:50:15 +0000",
-    "category": "Tech Trends",
-    "tags": "Software Engineering"
-  },
-  {
-    "source": "HackerNews",
-    "title": "Unkernel: Real Linux kernel, compiled to WebAssembly",
-    "ai_summary": "• Runs actual Linux kernel code inside a WebAssembly sandbox for high-performance browser execution.\n• Demonstrates advanced systems engineering by porting complex C code to WebAssembly.\n• Enables secure, isolated, and fast execution of server-grade logic directly in the browser tab.",
-    "student_angle": "None, as the project has no direct implications for CS student internships.",
-    "link": "https://unkernel.dev",
-    "published": "Sat, 28 Nov 2026 03:19:20 +0000",
-    "category": "Tech Trends",
-    "tags": "Software Engineering"
+    "link": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
+    "published": "Sat, 28 Nov 2026 20:07:37 +0000",
+    "category": "Industry News",
+    "tags": ""
   },
   {
     "source": "HackerNews",
     "title": "Audible removes download option for purchased audiobooks",
-    "ai_summary": "• Audible eliminates offline listening for permanently purchased audiobooks.",
+    "ai_summary": "• Audible removes download option for purchased audiobooks",
     "student_angle": "",
     "link": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
     "published": "Sat, 28 Nov 2026 11:51:27 +0000",
-    "category": "Company Updates",
-    "tags": "Product & PM"
+    "category": "Industry News",
+    "tags": ""
+  },
+  {
+    "source": "HackerNews",
+    "title": "Computer Disease (2020)",
+    "ai_summary": "• Computer Disease (2020)",
+    "student_angle": "",
+    "link": "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/",
+    "published": "Sat, 28 Nov 2026 17:12:25 +0000",
+    "category": "Industry News",
+    "tags": ""
+  },
+  {
+    "source": "HackerNews",
+    "title": "Show HN: I made a tiny live replica of SFO",
+    "ai_summary": "• Show HN: I made a tiny live replica of SFO",
+    "student_angle": "",
+    "link": "https://tinysfo.com/",
+    "published": "Sat, 28 Nov 2026 20:19:37 +0000",
+    "category": "Industry News",
+    "tags": ""
+  },
+  {
+    "source": "HackerNews",
+    "title": "Claude Code sabotage: preliminary benchmarking",
+    "ai_summary": "• Claude Code sabotage: preliminary benchmarking",
+    "student_angle": "",
+    "link": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+    "published": "Sat, 28 Nov 2026 10:37:40 +0000",
+    "category": "Industry News",
+    "tags": ""
+  },
+  {
+    "source": "HackerNews",
+    "title": "5.0 Earthquake West of LA",
+    "ai_summary": "• 5.0 Earthquake West of LA",
+    "student_angle": "",
+    "link": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive",
+    "published": "Sat, 28 Nov 2026 17:53:53 +0000",
+    "category": "Industry News",
+    "tags": ""
   },
   {
     "source": "HackerNews",
     "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
-    "ai_summary": "• Malicious GGUF models on Hugging Face compromised 2,400 users via hidden malware.\n• Attackers disguised trojans as popular open-source LLM file formats for easy distribution.\n• Users must verify model integrity and scan files before executing any local inference.",
-    "student_angle": "Essential for security roles. Learn to audit ML artifacts and understand supply chain vulnerabilities in AI.",
+    "ai_summary": "• GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+    "student_angle": "",
     "link": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
     "published": "Sat, 28 Nov 2026 11:57:04 +0000",
-    "category": "Tech Trends",
-    "tags": "Security, AI & ML"
-  },
-  {
-    "source": "HackerNews",
-    "title": "Knuth: Moratorium on Error Reports",
-    "ai_summary": "• Knuth proposes a moratorium on error reports to focus on core system stability.\n• This move aims to reduce noise and prioritize long-term architectural health.\n• It highlights a shift from reactive bug fixing to proactive quality assurance.",
-    "student_angle": "",
-    "link": "https://www-cs-faculty.stanford.edu/~knuth/moratorium.html",
-    "published": "Sat, 28 Nov 2026 03:49:21 +0000",
-    "category": "Tech Trends",
-    "tags": "Software Engineering"
-  },
-  {
-    "source": "HackerNews",
-    "title": "Google's DeepCrossAttention achieves comparable model quality up to 3x faster",
-    "ai_summary": "• Google's DeepCrossAttention boosts model inference speed by up to 3x.\n• Maintains comparable model quality to standard attention mechanisms.\n• Optimized for large-scale transformer architectures.",
-    "student_angle": "Essential for AI interns; understanding efficient attention variants is now a key technical differentiator.",
-    "link": "https://research.google/blog/supercharging-transformer-residual-connections/",
-    "published": "Fri, 27 Nov 2026 23:06:29 +0000",
-    "category": "Tech Trends",
-    "tags": "AI & ML"
-  },
-  {
-    "source": "HackerNews",
-    "title": "Diablo II",
-    "ai_summary": "• Legendary action RPG sequel released by Blizzard Entertainment in 2000.\n• Defined the hack-and-slash genre with hack-and-slash mechanics and loot systems.\n• Remains a cultural landmark in gaming history with a massive modding scene.",
-    "student_angle": "",
-    "link": "https://www.filfre.net/2026/11/diablo-ii/",
-    "published": "Sat, 28 Nov 2026 09:54:19 +0000",
     "category": "Industry News",
-    "tags": "Software Engineering"
+    "tags": ""
   },
   {
     "source": "HackerNews",
-    "title": "The Balatro Timeline",
-    "ai_summary": "• Balatro's development timeline highlights the journey from indie concept to global phenomenon.\n• The article likely details key milestones, updates, and community engagement strategies.\n• Focuses on how a small team scaled a complex roguelike deckbuilder successfully.",
+    "title": "Silently degrading the model's capabilities IS sabotage",
+    "ai_summary": "• Silently degrading the model's capabilities IS sabotage",
     "student_angle": "",
-    "link": "https://localthunk.com/blog/balatro-timeline-3aarh",
-    "published": "Thu, 26 Nov 2026 17:20:27 +0000",
-    "category": "Tech Trends",
-    "tags": "Product & PM"
+    "link": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
+    "published": "Sat, 28 Nov 2026 15:55:54 +0000",
+    "category": "Industry News",
+    "tags": ""
+  },
+  {
+    "source": "HackerNews",
+    "title": "Language Modeling Is Compression [pdf]",
+    "ai_summary": "• Language Modeling Is Compression [pdf]",
+    "student_angle": "",
+    "link": "https://proceedings.iclr.cc/paper_files/paper/2024/file/3cbf627fa24fb6cb576e04e689b9428b-Paper-Conference.pdf",
+    "published": "Sat, 28 Nov 2026 20:03:12 +0000",
+    "category": "Industry News",
+    "tags": ""
+  },
+  {
+    "source": "TechCrunch",
+    "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+    "ai_summary": "• Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+    "student_angle": "",
+    "link": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+    "published": "Sat, 28 Nov 2026 20:45:00 +0000",
+    "category": "Industry News",
+    "tags": ""
+  },
+  {
+    "source": "TechCrunch",
+    "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+    "ai_summary": "• After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
+    "student_angle": "",
+    "link": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+    "published": "Sat, 28 Nov 2026 17:46:47 +0000",
+    "category": "Industry News",
+    "tags": ""
+  },
+  {
+    "source": "TechCrunch",
+    "title": "This new sports app is designed specifically for women’s sports",
+    "ai_summary": "• A new sports app is looking to change the way fans engage with women’s sports — without real-money gambling.",
+    "student_angle": "",
+    "link": "https://techcrunch.com/2026/11/28/this-new-sports-app-is-designed-specifically-for-womens-sports/",
+    "published": "Sat, 28 Nov 2026 16:43:39 +0000",
+    "category": "Industry News",
+    "tags": ""
   },
   {
     "source": "TechCrunch",
     "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
-    "ai_summary": "• Sakana AI develops homegrown models to boost Japan's industrial competitiveness.\n• CEO argues the focus extends beyond national security interests.\n• The company aims to strengthen local AI capabilities for global markets.",
-    "student_angle": "Monitor Sakana AI for research internships, as significant domestic AI investment often creates advanced entry-level roles.",
+    "ai_summary": "• Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
+    "student_angle": "",
     "link": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
     "published": "Sat, 28 Nov 2026 14:00:00 +0000",
-    "category": "Company Updates",
-    "tags": "AI & ML"
-  },
-  {
-    "source": "The Verge",
-    "title": "The Alexa Photo Frame is the Echo Show without the bits you hate",
-    "ai_summary": "• Digital hoarding creates blind spots; physical scrapbooks reveal forgotten memories.\n• Alexa Photo Frame offers a curated, screen-based alternative to traditional albums.\n• The device targets users who want ambient display without clutter.",
-    "student_angle": "",
-    "link": "https://www.theverge.com/tech/1043764/amazon-alexa-photo-frame-review",
-    "published": "2026-11-28T09:00:00-05:00",
-    "category": "Tech Trends",
-    "tags": "Product & PM"
-  },
-  {
-    "source": "The Verge",
-    "title": "Almost every great Black Friday deal is still happening this weekend",
-    "ai_summary": "• Most Black Friday deals remain active throughout the weekend, saving early buyers money.\n• Retailers plan to terminate specific promotions as the clock strikes early Sunday morning.\n• Expired discounts are expected to resurface later for the upcoming Cyber Monday event.",
-    "student_angle": "",
-    "link": "https://www.theverge.com/gadgets/1045110/best-black-friday-still-happening-2026-deals-tech-gadgets-gift-ideas",
-    "published": "2026-11-28T08:57:03-05:00",
     "category": "Industry News",
     "tags": ""
   },
   {
     "source": "The Verge",
-    "title": "Here’s how to make that new Black Friday TV look its best",
-    "ai_summary": "• New TVs often arrive with factory settings that are overly bright and inaccurate.\n• Simple calibration tweaks can significantly improve the out-of-the-box viewing experience.\n• Adjusting image modes is essential for optimal visual performance on modern displays.",
+    "title": "Govee’s smart outdoor lights are 30 percent off just in time for the holidays",
+    "ai_summary": "• If you’re starting to decorate for the holidays, Govee’s 50-foot Permanent Outdoor Lights 2 are currently on sale at Amazon and Govee for $125.99 ($54 off) for Black Friday, matching their lowest price to date. If you need a longer strand, the 100-foot string is down to $179.99 ($100 off) at Amazon, Walmart, and Govee, [&#8230;]",
     "student_angle": "",
-    "link": "https://www.theverge.com/tech/1042700/change-these-tv-settings",
-    "published": "2026-11-28T08:00:00-05:00",
+    "link": "https://www.theverge.com/gadgets/1044073/govee-permanent-outdoor-lights-2-black-friday-2026-deal-sale",
+    "published": "2026-11-28T16:15:00-05:00",
     "category": "Industry News",
-    "tags": "Product & PM"
+    "tags": ""
   },
   {
     "source": "The Verge",
-    "title": "The M5 MacBook Air just got its biggest discount since Apple raised the price",
-    "ai_summary": "• M5 MacBook Air hits $999, the lowest price since the recent $200 price hike.\n• Offers 16GB RAM and 512GB storage, ideal for resource-heavy development tasks.\n• Major retailers include Amazon and Best Buy, making this deal widely accessible for students.",
+    "title": "A tech girlie’s Black Friday guide to fabulous nails",
+    "ai_summary": "• You may have noticed some chic press-on nails in The Verge’s product photography over the last few years. I say this because some of you have commented on posts asking where I get these nails. The answer: I buy them in bulk on various shopping holidays like Black Friday, Cyber Monday, and Amazon’s various Prime [&#8230;]",
     "student_angle": "",
-    "link": "https://www.theverge.com/gadgets/1044771/m5-macbook-air-black-friday-2026-deal-sale",
-    "published": "2026-11-27T22:30:00-05:00",
-    "category": "Tech Trends",
-    "tags": "Software Engineering"
-  },
-  {
-    "source": "The Verge",
-    "title": "We found 60-odd Black Friday deals we love for $100 or less",
-    "ai_summary": "• Curates Black Friday deals under $100 to help manage holiday expenses.\n• Focuses on affordable tech gifts without requiring significant savings.\n• Addresses rising costs with a selection of budget-friendly items.",
-    "student_angle": "",
-    "link": "https://www.theverge.com/gadgets/1043445/black-friday-best-cheap-tech-deals-under-100-2026",
-    "published": "2026-11-27T20:30:00-05:00",
+    "link": "https://www.theverge.com/gadgets/1045324/tech-girlies-press-on-nail-sets-accessories-black-friday",
+    "published": "2026-11-28T15:15:00-05:00",
     "category": "Industry News",
-    "tags": "Product & PM"
+    "tags": ""
   },
   {
     "source": "The Verge",
-    "title": "This purple electric Chinese minivan can go up to 559 miles on a charge",
-    "ai_summary": "• BYD unveiled a flagship electric minivan with an estimated 559-mile range.\n• This vehicle significantly outperforms competitors like the VW ID Buzz in utility.\n• The launch highlights China's rapid advancement in massive battery technology.",
+    "title": "People are pissed about Shrek 5’s new look",
+    "ai_summary": "• A new Shrek 5 teaser was posted to X this morning, and many fans are not thrilled with the tweaks to the characters' classic looks. People had already been grumbling about the more modern animation style when a teaser dropped in June. But today's post, showing off an extended cast of characters, has drawn even [&#8230;]",
     "student_angle": "",
-    "link": "https://www.theverge.com/transportation/1044706/this-purple-electric-chinese-minivan-can-go-up-to-559-miles-on-a-charge",
-    "published": "2026-11-27T19:02:49-05:00",
+    "link": "https://www.theverge.com/entertainment/1045450/people-are-pissed-about-shrek-5s-new-look",
+    "published": "2026-11-28T15:04:57-05:00",
     "category": "Industry News",
-    "tags": "Product & PM"
+    "tags": ""
   },
   {
     "source": "The Verge",
-    "title": "The best Black Friday deals you can still get on AirPods, Macs, and other Apple gear",
-    "ai_summary": "• Black Friday weekend sales on Apple products are nearing their final hours.\n• Significant discounts available on AirPods, Macs, and Apple Watch devices.\n• Holiday pricing helps offset recent increases in Apple's product costs.",
+    "title": "Birdbuddy’s latest smart feeders are still at their low Black Friday prices",
+    "ai_summary": "• If you’ve been wondering which winged visitors have been frequenting your backyard, wonder no more as Birdbuddy’s entire lineup of smart feeders is discounted for Black Friday — including the recently released Nook and Home models. You have a few options to choose from, but our favorite, the Birdbuddy Nook, is on sale directly from [&#8230;]",
     "student_angle": "",
-    "link": "https://www.theverge.com/gadgets/1043935/best-black-friday-apple-deals-2026",
-    "published": "2026-11-27T18:53:19-05:00",
+    "link": "https://www.theverge.com/gadgets/1042303/birdbuddy-nook-home-smart-bird-feeders-black-friday-2026-deal-sale",
+    "published": "2026-11-28T14:15:00-05:00",
     "category": "Industry News",
-    "tags": "Product & PM"
+    "tags": ""
   },
   {
     "source": "The Verge",
-    "title": "The best robot vacuums we’ve tested are up to 60 percent off for Black Friday",
-    "ai_summary": "• Top robot vacuum models are discounted by up to 60 percent for Black Friday.\n• These sales highlight competitive pricing in the autonomous home appliance market.\n• Best-tested devices from the last two years are featured in this deal roundup.",
+    "title": "Almost every great Black Friday deal is still happening this weekend",
+    "ai_summary": "• Black Friday has passed, but that doesn’t mean you missed out. Far from it. Almost all of the same deals from yesterday are still available, but some retailers plan to end theirs once the clock turns to early Sunday morning. True, expired deals you had your eye on are likely to return for Cyber Monday, [&#8230;]",
     "student_angle": "",
-    "link": "https://www.theverge.com/gadgets/1044487/best-black-friday-robot-vacuum-mop-deals-2026",
-    "published": "2026-11-27T18:32:17-05:00",
-    "category": "Tech Trends",
-    "tags": "AI & ML"
+    "link": "https://www.theverge.com/gadgets/1045110/best-black-friday-still-happening-2026-deals-tech-gadgets-gift-ideas",
+    "published": "2026-11-28T14:02:00-05:00",
+    "category": "Industry News",
+    "tags": ""
   },
   {
     "source": "The Verge",
-    "title": "Sony’s 1000XM4C headphones are a Black Friday bargain at $198",
-    "ai_summary": "• Sony revives popular WH-1000XM4 design with minor improvements for new 2026 version.\n• New XM4C costs $198 on sale, significantly cheaper than the premium XM6 model.\n• Reviews indicate the XM4C offers audio quality nearly matching its pricier sibling.",
+    "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
+    "ai_summary": "• Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it. The code is part of Samsung's Photo Editor app and builds on the existing Move tool. Users would be able to toggle between Move [&#8230;]",
     "student_angle": "",
-    "link": "https://www.theverge.com/gadgets/1043976/sony-wh1000xm4c-noise-canceling-headphones-black-friday-2026-deal-sale",
-    "published": "2026-11-27T18:32:00-05:00",
-    "category": "Company Updates",
-    "tags": "Product & PM"
+    "link": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+    "published": "2026-11-28T13:54:58-05:00",
+    "category": "Industry News",
+    "tags": ""
   }
 ]
