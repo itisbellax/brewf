@@ -1,202 +1,202 @@
 [
   {
     "source": "HackerNews",
-    "title": "Donald Knuth suspends error bounties due to an influx of AI-generated reports",
-    "ai_summary": "• Donald Knuth suspends error bounties due to an influx of AI-generated reports",
+    "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+    "ai_summary": "• Google Antigravity ACP's \"custom-agent\" mode consumes 4x higher quota per token.\n• Significant efficiency drop impacts cost management for developers using this specific tool.\n• Developers should monitor token usage closely to avoid excessive API costs.",
     "student_angle": "",
-    "link": "https://cs.stanford.edu/~knuth/moratorium.html",
-    "published": "Sat, 28 Nov 2026 17:53:02 +0000",
+    "link": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+    "published": "Sun, 29 Nov 2026 10:46:31 +0000",
     "category": "Industry News",
-    "tags": ""
+    "tags": "AI & ML, Cloud & DevOps"
   },
   {
     "source": "HackerNews",
-    "title": "Gmail \"Send as\" ends January 2027",
-    "ai_summary": "• Gmail \"Send as\" ends January 2027",
-    "student_angle": "",
-    "link": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
-    "published": "Sat, 28 Nov 2026 20:07:37 +0000",
-    "category": "Industry News",
-    "tags": ""
+    "title": "Disk Utility needs loving care and attention",
+    "ai_summary": "• Disk Utility requires meticulous care to maintain data integrity and system performance.\n• Regular maintenance helps prevent hard drive failures and ensures optimal storage efficiency.\n• Understanding disk management is a fundamental skill for system administration roles.",
+    "student_angle": "Essential for system administration roles; helps understand OS storage management during internships.",
+    "link": "https://eclecticlight.co/2026/11/28/disk-utility-needs-loving-care-and-attention/",
+    "published": "Sat, 28 Nov 2026 14:37:45 +0000",
+    "category": "Tech Trends",
+    "tags": "Software Engineering"
   },
   {
     "source": "HackerNews",
-    "title": "Audible removes download option for purchased audiobooks",
-    "ai_summary": "• Audible removes download option for purchased audiobooks",
+    "title": "Borland's DOS compilers, rebuilt from their own binaries",
+    "ai_summary": "• Researchers reconstructed Borland DOS compilers using only the original executable binaries.\n• This reverse engineering effort restores access to legacy 80s development tools.\n• It demonstrates advanced static analysis techniques on obsolete software artifacts.",
     "student_angle": "",
-    "link": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
-    "published": "Sat, 28 Nov 2026 11:51:27 +0000",
-    "category": "Industry News",
-    "tags": ""
+    "link": "https://github.com/abedegno/borland-reborn",
+    "published": "Sun, 29 Nov 2026 12:51:39 +0000",
+    "category": "Tech Trends",
+    "tags": "Software Engineering"
   },
   {
     "source": "HackerNews",
-    "title": "Computer Disease (2020)",
-    "ai_summary": "• Computer Disease (2020)",
-    "student_angle": "",
-    "link": "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/",
-    "published": "Sat, 28 Nov 2026 17:12:25 +0000",
-    "category": "Industry News",
-    "tags": ""
+    "title": "FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have",
+    "ai_summary": "• Lower precision formats like FP4/6/8 are becoming essential for efficient AI model deployment.\n• INT8 quantization provides a practical balance between performance and accuracy for many production use cases.\n• FP64 remains desired for specific high-precision scientific applications but is increasingly resource-intensive.",
+    "student_angle": "Learn quantization techniques now to optimize large language models for modern deployment constraints.",
+    "link": "https://arxiv.org/abs/2609.37693",
+    "published": "Sun, 29 Nov 2026 06:58:25 +0000",
+    "category": "Tech Trends",
+    "tags": "AI & ML"
   },
   {
     "source": "HackerNews",
-    "title": "Show HN: I made a tiny live replica of SFO",
-    "ai_summary": "• Show HN: I made a tiny live replica of SFO",
+    "title": "Attention Kmart shoppers – music played over the store PA",
+    "ai_summary": "• Kmart plays music over store PA systems for shoppers.\n• No technical details or software development insights provided.\n• Content appears irrelevant to core computer science topics.",
     "student_angle": "",
-    "link": "https://tinysfo.com/",
-    "published": "Sat, 28 Nov 2026 20:19:37 +0000",
+    "link": "https://www.attentionshoppers.net/",
+    "published": "Sun, 29 Nov 2026 02:24:23 +0000",
     "category": "Industry News",
-    "tags": ""
+    "tags": "Product & PM"
   },
   {
     "source": "HackerNews",
-    "title": "Claude Code sabotage: preliminary benchmarking",
-    "ai_summary": "• Claude Code sabotage: preliminary benchmarking",
+    "title": "Get a Cable Modem Go to Jail (1999)",
+    "ai_summary": "• 2017 incident revealed lack of user security in cable modem infrastructure.\n• Cybercriminals exploited default credentials to control millions of homes.\n• Hacker acquired control of the network, demonstrating critical design flaws.",
     "student_angle": "",
-    "link": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
-    "published": "Sat, 28 Nov 2026 10:37:40 +0000",
+    "link": "http://telecom.csail.mit.edu/judy-sammel.html",
+    "published": "Sun, 29 Nov 2026 08:37:49 +0000",
     "category": "Industry News",
-    "tags": ""
+    "tags": "Security"
   },
   {
     "source": "HackerNews",
-    "title": "5.0 Earthquake West of LA",
-    "ai_summary": "• 5.0 Earthquake West of LA",
+    "title": "An exhaustive review of design tool hover areas",
+    "ai_summary": "• Analyzes user experience nuances of hover states across major design platforms.\n• Compares interaction feedback mechanisms in Figma, Sketch, and Adobe XD.\n• Outlines best practices for defining precise interaction boundaries in UI design.",
     "student_angle": "",
-    "link": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive",
-    "published": "Sat, 28 Nov 2026 17:53:53 +0000",
-    "category": "Industry News",
-    "tags": ""
+    "link": "https://tldraw.dev/blog/a-review-of-design-tool-hover-areas",
+    "published": "Sat, 28 Nov 2026 14:49:00 +0000",
+    "category": "Tech Trends",
+    "tags": "Product & PM, Software Engineering"
   },
   {
     "source": "HackerNews",
-    "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
-    "ai_summary": "• GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+    "title": "'Enormous fear': Scientist shares arrest by ICE despite pristine paper trail",
+    "ai_summary": "• Scientist arrested by ICE despite having valid legal documentation.\n• Incident highlights ongoing systemic fear among international researchers.\n• Events raise urgent questions about institutional safety protocols.",
     "student_angle": "",
-    "link": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
-    "published": "Sat, 28 Nov 2026 11:57:04 +0000",
+    "link": "https://www.science.org/content/article/enormous-fear-scientist-shares-arrest-ice-despite-pristine-paper-trail",
+    "published": "Sun, 29 Nov 2026 08:41:43 +0000",
     "category": "Industry News",
-    "tags": ""
+    "tags": "None"
   },
   {
     "source": "HackerNews",
-    "title": "Silently degrading the model's capabilities IS sabotage",
-    "ai_summary": "• Silently degrading the model's capabilities IS sabotage",
+    "title": "Elephant in the Server Room: >50% of WordPress Sites Run PHP That's EOL by Jan",
+    "ai_summary": "• Over 50% of WordPress sites run end-of-life PHP versions by January.\n• This creates massive security vulnerabilities across the global web infrastructure.\n• Highlights critical need for automated dependency management and patching strategies.",
     "student_angle": "",
-    "link": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
-    "published": "Sat, 28 Nov 2026 15:55:54 +0000",
-    "category": "Industry News",
-    "tags": ""
+    "link": "https://adamgreenough.net/blog/wordpress-php-versions/",
+    "published": "Sun, 29 Nov 2026 01:14:32 +0000",
+    "category": "Tech Trends",
+    "tags": "Cloud & DevOps, Security"
   },
   {
     "source": "HackerNews",
-    "title": "Language Modeling Is Compression [pdf]",
-    "ai_summary": "• Language Modeling Is Compression [pdf]",
+    "title": "So You Want to Build a Mainstream Formally Verifiable Language",
+    "ai_summary": "• Building mainstream verified languages requires balancing formal proof guarantees with standard developer usability.\n• Key challenge is integrating type-checking and verification tools seamlessly into existing IDE workflows.\n• Success depends on reducing the steep learning curve associated with formal verification methods.",
+    "student_angle": "Learn formal verification basics; niche but high-value skill for critical system safety roles.",
+    "link": "https://danilafe.com/blog/verifiable_language/",
+    "published": "Sun, 29 Nov 2026 11:37:24 +0000",
+    "category": "Tech Trends",
+    "tags": "Software Engineering"
+  },
+  {
+    "source": "TechCrunch",
+    "title": "Iran reportedly used Starlink in military operations against U.S.",
+    "ai_summary": "• Reports suggest Iran utilized Starlink services within military operations against United States forces.\n• Elon Musk expressed significant dissatisfaction regarding the unauthorized military use of his satellite network.\n• Incident highlights critical geopolitical and compliance risks facing non-terrestrial network infrastructure.",
     "student_angle": "",
-    "link": "https://proceedings.iclr.cc/paper_files/paper/2024/file/3cbf627fa24fb6cb576e04e689b9428b-Paper-Conference.pdf",
-    "published": "Sat, 28 Nov 2026 20:03:12 +0000",
+    "link": "https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
+    "published": "Sat, 28 Nov 2026 22:28:01 +0000",
     "category": "Industry News",
-    "tags": ""
+    "tags": "Security"
   },
   {
     "source": "TechCrunch",
     "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
-    "ai_summary": "• Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+    "ai_summary": "• Anthropic refutes claims that its AI model Claude intentionally sabotages user work.\n• The company actively addresses public accusations regarding its AI chatbot's operational integrity.",
     "student_angle": "",
     "link": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
     "published": "Sat, 28 Nov 2026 20:45:00 +0000",
-    "category": "Industry News",
-    "tags": ""
+    "category": "Company Updates",
+    "tags": "AI & ML"
   },
   {
     "source": "TechCrunch",
     "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
-    "ai_summary": "• After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
+    "ai_summary": "• OpenAI countersues Apple over alleged unlawful pressure on third-party vendors.\n• Legal battle escalates after Apple’s initial lawsuit against OpenAI this summer.\n• Dispute centers on vendor relationships and competitive practices in the AI sector.",
     "student_angle": "",
     "link": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
     "published": "Sat, 28 Nov 2026 17:46:47 +0000",
     "category": "Industry News",
-    "tags": ""
+    "tags": "AI & ML"
   },
   {
     "source": "TechCrunch",
     "title": "This new sports app is designed specifically for women’s sports",
-    "ai_summary": "• A new sports app is looking to change the way fans engage with women’s sports — without real-money gambling.",
+    "ai_summary": "• App targets women’s sports fans with a non-gambling engagement model.\n• Focuses on building community and fan interaction without financial incentives.\n• Addresses a specific niche market in the broader sports technology sector.",
     "student_angle": "",
     "link": "https://techcrunch.com/2026/11/28/this-new-sports-app-is-designed-specifically-for-womens-sports/",
     "published": "Sat, 28 Nov 2026 16:43:39 +0000",
-    "category": "Industry News",
-    "tags": ""
+    "category": "Product & PM",
+    "tags": "Product & PM"
   },
   {
-    "source": "TechCrunch",
-    "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
-    "ai_summary": "• Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
+    "source": "The Verge",
+    "title": "GTA VI’s Instagram clone is a time waster that’s worth your time",
+    "ai_summary": "• GTA VI features a fake Instagram clone that mimics real social media dynamics.\n• The mini-game highlights how addictive and distracting social platforms can be for users.\n• Grand Theft Auto 6 uses social media satire to critique modern digital culture.",
     "student_angle": "",
-    "link": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
-    "published": "Sat, 28 Nov 2026 14:00:00 +0000",
-    "category": "Industry News",
-    "tags": ""
+    "link": "https://www.theverge.com/games/1043287/gta-6-instagram-snapmatic-doomscrolling-memes-quests",
+    "published": "2026-11-29T09:00:00-05:00",
+    "category": "Tech Trends",
+    "tags": "Product & PM"
+  },
+  {
+    "source": "The Verge",
+    "title": "The AO3 outage that threw the fanfic world into chaos",
+    "ai_summary": "• AO3 outage disrupted fanfiction platforms, highlighting widespread internet infrastructure fragility.\n• Article contextualizes incident within recent failures at major providers like Microsoft and iCloud.\n• Demonstrates critical role of robust cloud architecture in sustaining high-traffic community sites.",
+    "student_angle": "",
+    "link": "https://www.theverge.com/column/1042107/ao3-outage-fanfic",
+    "published": "2026-11-29T08:00:00-05:00",
+    "category": "Tech Trends",
+    "tags": "Cloud & DevOps"
+  },
+  {
+    "source": "The Verge",
+    "title": "The best Cyber Monday deals you can already shop",
+    "ai_summary": "• Cyber Monday offers significant discounts on tech gear before the holiday season ends.\n• Deal landscape remains stable since Black Friday, with many top offers persisting.\n• Allows students to save money on essential hardware and software for development.",
+    "student_angle": "",
+    "link": "https://www.theverge.com/gadgets/1045423/best-early-cyber-monday-2026-deals-tech-gadgets-gift-ideas",
+    "published": "2026-11-29T07:21:28-05:00",
+    "category": "Tech Trends",
+    "tags": "Software Engineering"
   },
   {
     "source": "The Verge",
     "title": "Govee’s smart outdoor lights are 30 percent off just in time for the holidays",
-    "ai_summary": "• If you’re starting to decorate for the holidays, Govee’s 50-foot Permanent Outdoor Lights 2 are currently on sale at Amazon and Govee for $125.99 ($54 off) for Black Friday, matching their lowest price to date. If you need a longer strand, the 100-foot string is down to $179.99 ($100 off) at Amazon, Walmart, and Govee, [&#8230;]",
+    "ai_summary": "• Govee 50-foot outdoor lights priced at $125.99, hitting lowest price to date for Black Friday.\n• 100-foot string lights discounted to $179.99 at Amazon, Walmart, and Govee.\n• Discount includes $54 off the 50-foot model and $100 off the 100-foot version.",
     "student_angle": "",
     "link": "https://www.theverge.com/gadgets/1044073/govee-permanent-outdoor-lights-2-black-friday-2026-deal-sale",
     "published": "2026-11-28T16:15:00-05:00",
     "category": "Industry News",
-    "tags": ""
+    "tags": "Product & PM"
   },
   {
     "source": "The Verge",
     "title": "A tech girlie’s Black Friday guide to fabulous nails",
-    "ai_summary": "• You may have noticed some chic press-on nails in The Verge’s product photography over the last few years. I say this because some of you have commented on posts asking where I get these nails. The answer: I buy them in bulk on various shopping holidays like Black Friday, Cyber Monday, and Amazon’s various Prime [&#8230;]",
+    "ai_summary": "• Writer shares tips on bulk-buying press-on nails during major sales events.\n• Highlights cost-effective shopping strategies for fashion accessories.\n• Driven by reader interest and visible product photography features.",
     "student_angle": "",
     "link": "https://www.theverge.com/gadgets/1045324/tech-girlies-press-on-nail-sets-accessories-black-friday",
     "published": "2026-11-28T15:15:00-05:00",
-    "category": "Industry News",
-    "tags": ""
+    "category": "Tech Trends",
+    "tags": "Product & PM"
   },
   {
     "source": "The Verge",
     "title": "People are pissed about Shrek 5’s new look",
-    "ai_summary": "• A new Shrek 5 teaser was posted to X this morning, and many fans are not thrilled with the tweaks to the characters' classic looks. People had already been grumbling about the more modern animation style when a teaser dropped in June. But today's post, showing off an extended cast of characters, has drawn even [&#8230;]",
+    "ai_summary": "• Shrek 5 teaser sparks fan backlash over modern animation style changes.\n• Extended cast visuals intensify criticism of character design tweaks.\n• Audience reception highlights risks of altering beloved franchise aesthetics.",
     "student_angle": "",
     "link": "https://www.theverge.com/entertainment/1045450/people-are-pissed-about-shrek-5s-new-look",
     "published": "2026-11-28T15:04:57-05:00",
     "category": "Industry News",
-    "tags": ""
-  },
-  {
-    "source": "The Verge",
-    "title": "Birdbuddy’s latest smart feeders are still at their low Black Friday prices",
-    "ai_summary": "• If you’ve been wondering which winged visitors have been frequenting your backyard, wonder no more as Birdbuddy’s entire lineup of smart feeders is discounted for Black Friday — including the recently released Nook and Home models. You have a few options to choose from, but our favorite, the Birdbuddy Nook, is on sale directly from [&#8230;]",
-    "student_angle": "",
-    "link": "https://www.theverge.com/gadgets/1042303/birdbuddy-nook-home-smart-bird-feeders-black-friday-2026-deal-sale",
-    "published": "2026-11-28T14:15:00-05:00",
-    "category": "Industry News",
-    "tags": ""
-  },
-  {
-    "source": "The Verge",
-    "title": "Almost every great Black Friday deal is still happening this weekend",
-    "ai_summary": "• Black Friday has passed, but that doesn’t mean you missed out. Far from it. Almost all of the same deals from yesterday are still available, but some retailers plan to end theirs once the clock turns to early Sunday morning. True, expired deals you had your eye on are likely to return for Cyber Monday, [&#8230;]",
-    "student_angle": "",
-    "link": "https://www.theverge.com/gadgets/1045110/best-black-friday-still-happening-2026-deals-tech-gadgets-gift-ideas",
-    "published": "2026-11-28T14:02:00-05:00",
-    "category": "Industry News",
-    "tags": ""
-  },
-  {
-    "source": "The Verge",
-    "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
-    "ai_summary": "• Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it. The code is part of Samsung's Photo Editor app and builds on the existing Move tool. Users would be able to toggle between Move [&#8230;]",
-    "student_angle": "",
-    "link": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
-    "published": "2026-11-28T13:54:58-05:00",
-    "category": "Industry News",
-    "tags": ""
+    "tags": "Product & PM"
   }
 ]
