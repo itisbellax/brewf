@@ -1,202 +1,202 @@
 [
   {
     "source": "HackerNews",
+    "title": "Why I can't sell you a €1 email inbox",
+    "ai_summary": "• Why I can't sell you a €1 email inbox",
+    "student_angle": "",
+    "link": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
+    "published": "Sun, 29 Nov 2026 18:35:02 +0000",
+    "category": "Industry News",
+    "tags": ""
+  },
+  {
+    "source": "HackerNews",
+    "title": "If you want failover to work well, use it often",
+    "ai_summary": "• If you want failover to work well, use it often",
+    "student_angle": "",
+    "link": "https://bencane.com/posts/2026-11-25-failover-often/",
+    "published": "Sun, 29 Nov 2026 17:02:54 +0000",
+    "category": "Industry News",
+    "tags": ""
+  },
+  {
+    "source": "HackerNews",
+    "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
+    "ai_summary": "• TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
+    "student_angle": "",
+    "link": "https://arxiv.org/abs/2611.27425",
+    "published": "Sun, 29 Nov 2026 17:12:02 +0000",
+    "category": "Industry News",
+    "tags": ""
+  },
+  {
+    "source": "HackerNews",
+    "title": "How the US Economy Works – an interactive map",
+    "ai_summary": "• How the US Economy Works – an interactive map",
+    "student_angle": "",
+    "link": "https://economy.fogpier.com/",
+    "published": "Sun, 29 Nov 2026 20:16:21 +0000",
+    "category": "Industry News",
+    "tags": ""
+  },
+  {
+    "source": "HackerNews",
+    "title": "Nearly 2B credentials exposed in a publicly accessible database",
+    "ai_summary": "• Nearly 2B credentials exposed in a publicly accessible database",
+    "student_angle": "",
+    "link": "https://www.expressvpn.com/research/2billion-credentials-exposed",
+    "published": "Sun, 29 Nov 2026 17:26:09 +0000",
+    "category": "Industry News",
+    "tags": ""
+  },
+  {
+    "source": "HackerNews",
     "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
-    "ai_summary": "• Google Antigravity ACP's \"custom-agent\" mode consumes 4x higher quota per token.\n• Significant efficiency drop impacts cost management for developers using this specific tool.\n• Developers should monitor token usage closely to avoid excessive API costs.",
+    "ai_summary": "• Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
     "student_angle": "",
     "link": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
     "published": "Sun, 29 Nov 2026 10:46:31 +0000",
     "category": "Industry News",
-    "tags": "AI & ML, Cloud & DevOps"
+    "tags": ""
   },
   {
     "source": "HackerNews",
-    "title": "Disk Utility needs loving care and attention",
-    "ai_summary": "• Disk Utility requires meticulous care to maintain data integrity and system performance.\n• Regular maintenance helps prevent hard drive failures and ensures optimal storage efficiency.\n• Understanding disk management is a fundamental skill for system administration roles.",
-    "student_angle": "Essential for system administration roles; helps understand OS storage management during internships.",
-    "link": "https://eclecticlight.co/2026/11/28/disk-utility-needs-loving-care-and-attention/",
-    "published": "Sat, 28 Nov 2026 14:37:45 +0000",
-    "category": "Tech Trends",
-    "tags": "Software Engineering"
+    "title": "Microplastics in household dust",
+    "ai_summary": "• Microplastics in household dust",
+    "student_angle": "",
+    "link": "https://idw-online.de/en/news881452",
+    "published": "Sun, 29 Nov 2026 17:48:42 +0000",
+    "category": "Industry News",
+    "tags": ""
+  },
+  {
+    "source": "HackerNews",
+    "title": "Underrated reasons to be thankful VI",
+    "ai_summary": "• Underrated reasons to be thankful VI",
+    "student_angle": "",
+    "link": "https://dynomight.net/thanks-6/",
+    "published": "Sun, 29 Nov 2026 18:03:47 +0000",
+    "category": "Industry News",
+    "tags": ""
   },
   {
     "source": "HackerNews",
     "title": "Borland's DOS compilers, rebuilt from their own binaries",
-    "ai_summary": "• Researchers reconstructed Borland DOS compilers using only the original executable binaries.\n• This reverse engineering effort restores access to legacy 80s development tools.\n• It demonstrates advanced static analysis techniques on obsolete software artifacts.",
+    "ai_summary": "• Borland's DOS compilers, rebuilt from their own binaries",
     "student_angle": "",
     "link": "https://github.com/abedegno/borland-reborn",
     "published": "Sun, 29 Nov 2026 12:51:39 +0000",
-    "category": "Tech Trends",
-    "tags": "Software Engineering"
-  },
-  {
-    "source": "HackerNews",
-    "title": "FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have",
-    "ai_summary": "• Lower precision formats like FP4/6/8 are becoming essential for efficient AI model deployment.\n• INT8 quantization provides a practical balance between performance and accuracy for many production use cases.\n• FP64 remains desired for specific high-precision scientific applications but is increasingly resource-intensive.",
-    "student_angle": "Learn quantization techniques now to optimize large language models for modern deployment constraints.",
-    "link": "https://arxiv.org/abs/2609.37693",
-    "published": "Sun, 29 Nov 2026 06:58:25 +0000",
-    "category": "Tech Trends",
-    "tags": "AI & ML"
-  },
-  {
-    "source": "HackerNews",
-    "title": "Attention Kmart shoppers – music played over the store PA",
-    "ai_summary": "• Kmart plays music over store PA systems for shoppers.\n• No technical details or software development insights provided.\n• Content appears irrelevant to core computer science topics.",
-    "student_angle": "",
-    "link": "https://www.attentionshoppers.net/",
-    "published": "Sun, 29 Nov 2026 02:24:23 +0000",
     "category": "Industry News",
-    "tags": "Product & PM"
+    "tags": ""
   },
   {
     "source": "HackerNews",
-    "title": "Get a Cable Modem Go to Jail (1999)",
-    "ai_summary": "• 2017 incident revealed lack of user security in cable modem infrastructure.\n• Cybercriminals exploited default credentials to control millions of homes.\n• Hacker acquired control of the network, demonstrating critical design flaws.",
+    "title": "Four federal cases trace $974M in Nvidia chips and servers to China",
+    "ai_summary": "• Four federal cases trace $974M in Nvidia chips and servers to China",
     "student_angle": "",
-    "link": "http://telecom.csail.mit.edu/judy-sammel.html",
-    "published": "Sun, 29 Nov 2026 08:37:49 +0000",
+    "link": "https://ailately.com/articles/chip-smuggling-route-to-china",
+    "published": "Sun, 29 Nov 2026 18:28:11 +0000",
     "category": "Industry News",
-    "tags": "Security"
-  },
-  {
-    "source": "HackerNews",
-    "title": "An exhaustive review of design tool hover areas",
-    "ai_summary": "• Analyzes user experience nuances of hover states across major design platforms.\n• Compares interaction feedback mechanisms in Figma, Sketch, and Adobe XD.\n• Outlines best practices for defining precise interaction boundaries in UI design.",
-    "student_angle": "",
-    "link": "https://tldraw.dev/blog/a-review-of-design-tool-hover-areas",
-    "published": "Sat, 28 Nov 2026 14:49:00 +0000",
-    "category": "Tech Trends",
-    "tags": "Product & PM, Software Engineering"
-  },
-  {
-    "source": "HackerNews",
-    "title": "'Enormous fear': Scientist shares arrest by ICE despite pristine paper trail",
-    "ai_summary": "• Scientist arrested by ICE despite having valid legal documentation.\n• Incident highlights ongoing systemic fear among international researchers.\n• Events raise urgent questions about institutional safety protocols.",
-    "student_angle": "",
-    "link": "https://www.science.org/content/article/enormous-fear-scientist-shares-arrest-ice-despite-pristine-paper-trail",
-    "published": "Sun, 29 Nov 2026 08:41:43 +0000",
-    "category": "Industry News",
-    "tags": "None"
-  },
-  {
-    "source": "HackerNews",
-    "title": "Elephant in the Server Room: >50% of WordPress Sites Run PHP That's EOL by Jan",
-    "ai_summary": "• Over 50% of WordPress sites run end-of-life PHP versions by January.\n• This creates massive security vulnerabilities across the global web infrastructure.\n• Highlights critical need for automated dependency management and patching strategies.",
-    "student_angle": "",
-    "link": "https://adamgreenough.net/blog/wordpress-php-versions/",
-    "published": "Sun, 29 Nov 2026 01:14:32 +0000",
-    "category": "Tech Trends",
-    "tags": "Cloud & DevOps, Security"
-  },
-  {
-    "source": "HackerNews",
-    "title": "So You Want to Build a Mainstream Formally Verifiable Language",
-    "ai_summary": "• Building mainstream verified languages requires balancing formal proof guarantees with standard developer usability.\n• Key challenge is integrating type-checking and verification tools seamlessly into existing IDE workflows.\n• Success depends on reducing the steep learning curve associated with formal verification methods.",
-    "student_angle": "Learn formal verification basics; niche but high-value skill for critical system safety roles.",
-    "link": "https://danilafe.com/blog/verifiable_language/",
-    "published": "Sun, 29 Nov 2026 11:37:24 +0000",
-    "category": "Tech Trends",
-    "tags": "Software Engineering"
+    "tags": ""
   },
   {
     "source": "TechCrunch",
-    "title": "Iran reportedly used Starlink in military operations against U.S.",
-    "ai_summary": "• Reports suggest Iran utilized Starlink services within military operations against United States forces.\n• Elon Musk expressed significant dissatisfaction regarding the unauthorized military use of his satellite network.\n• Incident highlights critical geopolitical and compliance risks facing non-terrestrial network infrastructure.",
+    "title": "Is the newsletter business slowing down?",
+    "ai_summary": "• Platforms like Substack and Beehiiv are navigating crowded inboxes, a maturing business, and AI.",
     "student_angle": "",
-    "link": "https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
-    "published": "Sat, 28 Nov 2026 22:28:01 +0000",
+    "link": "https://techcrunch.com/2026/11/29/is-the-newsletter-business-slowing-down/",
+    "published": "Sun, 29 Nov 2026 20:20:12 +0000",
     "category": "Industry News",
-    "tags": "Security"
+    "tags": ""
+  },
+  {
+    "source": "TechCrunch",
+    "title": "SpaceX denies that Starlink was used by Iranian military against U.S.",
+    "ai_summary": "• Sounds like SpaceX CEO Elon Musk was not happy when he found out.",
+    "student_angle": "",
+    "link": "https://techcrunch.com/2026/11/29/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
+    "published": "Sun, 29 Nov 2026 19:46:59 +0000",
+    "category": "Industry News",
+    "tags": ""
+  },
+  {
+    "source": "TechCrunch",
+    "title": "Trump-backed crypto token takes another dive",
+    "ai_summary": "• The WLFI token has fallen more than 90% from its all-time high.",
+    "student_angle": "",
+    "link": "https://techcrunch.com/2026/11/29/trump-backed-crypto-token-takes-another-dive/",
+    "published": "Sun, 29 Nov 2026 18:38:49 +0000",
+    "category": "Industry News",
+    "tags": ""
+  },
+  {
+    "source": "TechCrunch",
+    "title": "QuietOn 4 noise cancellation buds work well in India’s loud surroundings, but I have one big gripe",
+    "ai_summary": "• At over $300, the QuietOn are a pricey purchase.",
+    "student_angle": "",
+    "link": "https://techcrunch.com/2026/11/29/quieton-4-noise-cancellation-buds-work-well-in-indias-loud-surroundings-but-i-have-one-big-gripe/",
+    "published": "Sun, 29 Nov 2026 18:00:00 +0000",
+    "category": "Industry News",
+    "tags": ""
+  },
+  {
+    "source": "TechCrunch",
+    "title": "The Cadillac Vistiq is a luxuriously good deal, but maybe not for long",
+    "ai_summary": "• The Cadillac Vistiq is an excellent luxury EV SUV with a surprisingly reasonable price tag. But that advantage may not last.",
+    "student_angle": "",
+    "link": "https://techcrunch.com/2026/11/29/the-cadillac-vistiq-is-a-luxuriously-good-deal-but-maybe-not-for-long/",
+    "published": "Sun, 29 Nov 2026 17:35:00 +0000",
+    "category": "Industry News",
+    "tags": ""
+  },
+  {
+    "source": "TechCrunch",
+    "title": "TechCrunch Mobility: Uber and Nuro enter Waymo’s turf",
+    "ai_summary": "• Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.",
+    "student_angle": "",
+    "link": "https://techcrunch.com/2026/11/29/techcrunch-mobility-uber-and-nuro-enter-waymos-turf/",
+    "published": "Sun, 29 Nov 2026 17:06:00 +0000",
+    "category": "Industry News",
+    "tags": ""
+  },
+  {
+    "source": "TechCrunch",
+    "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+    "ai_summary": "• Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round.",
+    "student_angle": "",
+    "link": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+    "published": "Sun, 29 Nov 2026 15:36:00 +0000",
+    "category": "Industry News",
+    "tags": ""
+  },
+  {
+    "source": "TechCrunch",
+    "title": "The best gadgets to gift the readers in your life this holiday season",
+    "ai_summary": "• When it comes to gift shopping for the reader in your life, you can never go wrong with a book from their wish list. But if you want to think outside the pages, there are plenty of other gifts worth considering.",
+    "student_angle": "",
+    "link": "https://techcrunch.com/2026/11/29/the-6-best-gifts-for-book-lovers-this-holiday-season/",
+    "published": "Sun, 29 Nov 2026 15:04:15 +0000",
+    "category": "Industry News",
+    "tags": ""
   },
   {
     "source": "TechCrunch",
     "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
-    "ai_summary": "• Anthropic refutes claims that its AI model Claude intentionally sabotages user work.\n• The company actively addresses public accusations regarding its AI chatbot's operational integrity.",
+    "ai_summary": "• Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
     "student_angle": "",
     "link": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
     "published": "Sat, 28 Nov 2026 20:45:00 +0000",
-    "category": "Company Updates",
-    "tags": "AI & ML"
+    "category": "Industry News",
+    "tags": ""
   },
   {
     "source": "TechCrunch",
     "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
-    "ai_summary": "• OpenAI countersues Apple over alleged unlawful pressure on third-party vendors.\n• Legal battle escalates after Apple’s initial lawsuit against OpenAI this summer.\n• Dispute centers on vendor relationships and competitive practices in the AI sector.",
+    "ai_summary": "• After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
     "student_angle": "",
     "link": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
     "published": "Sat, 28 Nov 2026 17:46:47 +0000",
     "category": "Industry News",
-    "tags": "AI & ML"
-  },
-  {
-    "source": "TechCrunch",
-    "title": "This new sports app is designed specifically for women’s sports",
-    "ai_summary": "• App targets women’s sports fans with a non-gambling engagement model.\n• Focuses on building community and fan interaction without financial incentives.\n• Addresses a specific niche market in the broader sports technology sector.",
-    "student_angle": "",
-    "link": "https://techcrunch.com/2026/11/28/this-new-sports-app-is-designed-specifically-for-womens-sports/",
-    "published": "Sat, 28 Nov 2026 16:43:39 +0000",
-    "category": "Product & PM",
-    "tags": "Product & PM"
-  },
-  {
-    "source": "The Verge",
-    "title": "GTA VI’s Instagram clone is a time waster that’s worth your time",
-    "ai_summary": "• GTA VI features a fake Instagram clone that mimics real social media dynamics.\n• The mini-game highlights how addictive and distracting social platforms can be for users.\n• Grand Theft Auto 6 uses social media satire to critique modern digital culture.",
-    "student_angle": "",
-    "link": "https://www.theverge.com/games/1043287/gta-6-instagram-snapmatic-doomscrolling-memes-quests",
-    "published": "2026-11-29T09:00:00-05:00",
-    "category": "Tech Trends",
-    "tags": "Product & PM"
-  },
-  {
-    "source": "The Verge",
-    "title": "The AO3 outage that threw the fanfic world into chaos",
-    "ai_summary": "• AO3 outage disrupted fanfiction platforms, highlighting widespread internet infrastructure fragility.\n• Article contextualizes incident within recent failures at major providers like Microsoft and iCloud.\n• Demonstrates critical role of robust cloud architecture in sustaining high-traffic community sites.",
-    "student_angle": "",
-    "link": "https://www.theverge.com/column/1042107/ao3-outage-fanfic",
-    "published": "2026-11-29T08:00:00-05:00",
-    "category": "Tech Trends",
-    "tags": "Cloud & DevOps"
-  },
-  {
-    "source": "The Verge",
-    "title": "The best Cyber Monday deals you can already shop",
-    "ai_summary": "• Cyber Monday offers significant discounts on tech gear before the holiday season ends.\n• Deal landscape remains stable since Black Friday, with many top offers persisting.\n• Allows students to save money on essential hardware and software for development.",
-    "student_angle": "",
-    "link": "https://www.theverge.com/gadgets/1045423/best-early-cyber-monday-2026-deals-tech-gadgets-gift-ideas",
-    "published": "2026-11-29T07:21:28-05:00",
-    "category": "Tech Trends",
-    "tags": "Software Engineering"
-  },
-  {
-    "source": "The Verge",
-    "title": "Govee’s smart outdoor lights are 30 percent off just in time for the holidays",
-    "ai_summary": "• Govee 50-foot outdoor lights priced at $125.99, hitting lowest price to date for Black Friday.\n• 100-foot string lights discounted to $179.99 at Amazon, Walmart, and Govee.\n• Discount includes $54 off the 50-foot model and $100 off the 100-foot version.",
-    "student_angle": "",
-    "link": "https://www.theverge.com/gadgets/1044073/govee-permanent-outdoor-lights-2-black-friday-2026-deal-sale",
-    "published": "2026-11-28T16:15:00-05:00",
-    "category": "Industry News",
-    "tags": "Product & PM"
-  },
-  {
-    "source": "The Verge",
-    "title": "A tech girlie’s Black Friday guide to fabulous nails",
-    "ai_summary": "• Writer shares tips on bulk-buying press-on nails during major sales events.\n• Highlights cost-effective shopping strategies for fashion accessories.\n• Driven by reader interest and visible product photography features.",
-    "student_angle": "",
-    "link": "https://www.theverge.com/gadgets/1045324/tech-girlies-press-on-nail-sets-accessories-black-friday",
-    "published": "2026-11-28T15:15:00-05:00",
-    "category": "Tech Trends",
-    "tags": "Product & PM"
-  },
-  {
-    "source": "The Verge",
-    "title": "People are pissed about Shrek 5’s new look",
-    "ai_summary": "• Shrek 5 teaser sparks fan backlash over modern animation style changes.\n• Extended cast visuals intensify criticism of character design tweaks.\n• Audience reception highlights risks of altering beloved franchise aesthetics.",
-    "student_angle": "",
-    "link": "https://www.theverge.com/entertainment/1045450/people-are-pissed-about-shrek-5s-new-look",
-    "published": "2026-11-28T15:04:57-05:00",
-    "category": "Industry News",
-    "tags": "Product & PM"
+    "tags": ""
   }
 ]
