@@ -1,202 +1,202 @@
 [
   {
     "source": "HackerNews",
-    "title": "I built an LLM where Gemini 4 wrote the initial weights as code (97% of bytes)",
-    "ai_summary": "• Developer used Gemini 4 to generate 97% of LLM initial weights via code.\n• Demonstrates large language models effectively coding low-level system components and neural structures.\n• Highlights the growing capability of AI to bootstrap complex software and model infrastructure autonomously.",
-    "student_angle": "Learn LLM internals and coding patterns; companies increasingly hire engineers who understand AI-generated systems.",
-    "link": "https://weights-as-code.pages.dev/",
-    "published": "Mon, 30 Nov 2026 13:00:19 +0000",
-    "category": "Tech Trends",
-    "tags": "AI & ML"
-  },
-  {
-    "source": "HackerNews",
-    "title": "Roc version 0.1.0, eight years in the making",
-    "ai_summary": "• Roc 0.1.0 released after eight years of development.\n• New functional language focuses on high performance and ease of use.\n• Designed for safe, compiled software with ergonomic syntax.",
+    "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography (CIRG)",
+    "ai_summary": "• Initial Assessment of Anthropic's Findings on Lattice Cryptography (CIRG)",
     "student_angle": "",
-    "link": "https://rtfeldman.com/roc-0.1.0",
-    "published": "Mon, 30 Nov 2026 12:15:41 +0000",
-    "category": "Tech Trends",
-    "tags": "Software Engineering"
-  },
-  {
-    "source": "HackerNews",
-    "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
-    "ai_summary": "• Clean-room project recreates Nvidia Linux GPU driver.\n• Written entirely in Rust for enhanced memory safety.\n• Open-source initiative aims to replace proprietary NVIDIA drivers.",
-    "student_angle": "Learn Rust; this signals strong industry demand for systems programming and driver development skills.",
-    "link": "https://github.com/QuixiAI/nvdriver",
-    "published": "Mon, 30 Nov 2026 12:24:47 +0000",
-    "category": "Tech Trends",
-    "tags": "Software Engineering, System Programming"
-  },
-  {
-    "source": "HackerNews",
-    "title": "Ask HN: Apple suspended my dev account 69 days ago and no human will respond",
-    "ai_summary": "• Developer reports 69-day suspension with zero human customer support response.\n• Incident highlights severe accessibility issues in Apple's developer account management.\n• Forum post illustrates the high risk of opaque corporate processes for creators.",
-    "student_angle": "Irrelevant to hiring; do not let this infrastructure drama impact your internship search directly.",
-    "link": "https://news.ycombinator.com/item?id=50697631",
-    "published": "Mon, 30 Nov 2026 09:28:41 +0000",
+    "link": "https://cirg.org/statements/1/?dedupe",
+    "published": "Mon, 30 Nov 2026 22:55:32 +0000",
     "category": "Industry News",
-    "tags": "Product & PM"
+    "tags": ""
   },
   {
     "source": "HackerNews",
-    "title": "Show HN: gh-stats – one self-hostable SVG card for a GitHub profile README",
-    "ai_summary": "• Free, self-hosted tool generates SVG cards for GitHub profile READMEs.\n• Helps developers showcase specific GitHub stats like stars or languages visually.\n• Open source project likely available for students to contribute to easily.",
-    "student_angle": "Good portfolio addition; contributes to dev ops skills but niche for internships.",
-    "link": "https://gh-stats.com/",
-    "published": "Mon, 30 Nov 2026 13:05:36 +0000",
-    "category": "Tech Trends",
-    "tags": "Software Engineering"
+    "title": "Best Buy will officially sell physical media in stores again",
+    "ai_summary": "• Best Buy will officially sell physical media in stores again",
+    "student_angle": "",
+    "link": "https://media4k.pages.dev/best-buy-will-officially-sell-physical-media-in-stores-again/",
+    "published": "Mon, 30 Nov 2026 22:58:26 +0000",
+    "category": "Industry News",
+    "tags": ""
   },
   {
     "source": "HackerNews",
-    "title": "Zen of Palm (2003) [pdf]",
-    "ai_summary": "• Historical perspective on early mobile development philosophy and constraints.\n• Overviews fundamental principles of coding for efficient, resource-limited environments.\n• Provides context on the evolution from Palm OS to modern mobile computing.",
+    "title": "Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]",
+    "ai_summary": "• Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]",
     "student_angle": "",
-    "link": "https://aresluna.org/ui-style-guides/Palm%20OS/Zen%20of%20Palm%20(2003).pdf",
-    "published": "Sat, 28 Nov 2026 20:57:03 +0000",
-    "category": "Tech Trends",
-    "tags": "Software Engineering"
+    "link": "https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf",
+    "published": "Mon, 30 Nov 2026 23:00:42 +0000",
+    "category": "Industry News",
+    "tags": ""
   },
   {
     "source": "HackerNews",
-    "title": "Sudoku's Hidden Rule",
-    "ai_summary": "• Sudoku logic reveals hidden constraints often overlooked in standard solving algorithms.\n• Understanding these rules improves efficiency in constraint satisfaction problems for developers.\n• Puzzles serve as practical exercises for optimizing search algorithms and backtracking techniques.",
-    "student_angle": "Learn constraint satisfaction logic; it strengthens problem-solving skills valued in backend and systems engineering internships.",
-    "link": "https://cyrusjavan.com/posts/solving-with-uniqueness/",
-    "published": "Mon, 30 Nov 2026 03:49:48 +0000",
-    "category": "Tech Trends",
-    "tags": "Software Engineering"
+    "title": "CrowdGPT – A Collaboratively Trained AI",
+    "ai_summary": "• CrowdGPT – A Collaboratively Trained AI",
+    "student_angle": "",
+    "link": "https://www.crowdgpt.net/",
+    "published": "Mon, 30 Nov 2026 19:48:01 +0000",
+    "category": "Industry News",
+    "tags": ""
   },
   {
     "source": "HackerNews",
-    "title": "Open-source, GPU-first EM simulation and automated meshing for KiCad",
-    "ai_summary": "• Open-source electromagnetic simulation tool integrates directly into the KiCad workflow.\n• Utilizes GPU-first architecture to significantly accelerate complex computational tasks.\n• Features automated meshing to simplify geometry preparation for engineering analysis.",
-    "student_angle": "Learn GPU acceleration; it is a highly sought-after skill for high-performance computing roles.",
-    "link": "https://github.com/0xSufi/fieldforge",
-    "published": "Mon, 30 Nov 2026 12:05:44 +0000",
-    "category": "Tech Trends",
-    "tags": "Software Engineering"
-  },
-  {
-    "source": "TechCrunch",
-    "title": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google",
-    "ai_summary": "• AWS launched AI-native Quick Docs, Sheets, and Slides within its Quick workspace.\n• These apps target Microsoft and Google by integrating agentic AI directly into productivity tasks.\n• The launch underscores a shift from passive tools to proactive, autonomous document creation.",
+    "title": "Red heads are linked to a mutation that makes them resistant to anesthesia (2024)",
+    "ai_summary": "• Red heads are linked to a mutation that makes them resistant to anesthesia (2024)",
     "student_angle": "",
-    "link": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
-    "published": "Mon, 30 Nov 2026 13:47:50 +0000",
-    "category": "Company Updates",
-    "tags": "AI & ML, Cloud & DevOps"
-  },
-  {
-    "source": "TechCrunch",
-    "title": "India’s Astrobase raises $75M to build SpaceX-style reusable rockets",
-    "ai_summary": "• Astrobase raised $75 million to develop reusable rockets for the commercial space market.\n• Targeting a 2029 orbital launch with an engine using SpaceX's Raptor combustion cycle.\n• The Bengaluru-based startup aims to become a major player in India's space sector.",
-    "student_angle": "",
-    "link": "https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/",
-    "published": "Mon, 30 Nov 2026 00:00:00 +0000",
-    "category": "Company Updates",
-    "tags": "AI & ML"
-  },
-  {
-    "source": "TechCrunch",
-    "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
-    "ai_summary": "• Startups embed electronics directly into contact lenses and bandages for enhanced wearable tech\n• Wearables now penetrate the skin and eye, marking a shift from external to implantable devices\n• These innovations aim to deliver seamless, real-time health monitoring intimately integrated with the body",
-    "student_angle": "High-growth area for embedded systems and hardware-software internships; consider pursuing roles in biomechatronics or IoT wearables.",
-    "link": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
-    "published": "Sun, 29 Nov 2026 21:54:57 +0000",
-    "category": "Tech Trends",
-    "tags": "Software Engineering, Product & PM"
-  },
-  {
-    "source": "TechCrunch",
-    "title": "Whatever you do with AI, don’t use it to secretly record your dates",
-    "ai_summary": "• Hedge fund manager used AI to secretly record romantic interactions with dates.\n• This misuse of surveillance technology violates privacy and legal boundaries.\n• Highlight risks of unethical AI application in personal contexts.",
-    "student_angle": "",
-    "link": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
-    "published": "Sun, 29 Nov 2026 21:29:31 +0000",
+    "link": "https://health.clevelandclinic.org/why-do-redheads-need-more-anesthesia",
+    "published": "Tue, 01 Dec 2026 00:50:51 +0000",
     "category": "Industry News",
-    "tags": "AI & ML"
+    "tags": ""
   },
   {
-    "source": "TechCrunch",
-    "title": "Is the newsletter business slowing down?",
-    "ai_summary": "• Newsletter platforms face saturated inboxes and maturing revenue models.\n• AI integration is reshaping content creation workflows for publishers.\n• Crowded market forces strict adherence to audience retention metrics.",
+    "source": "HackerNews",
+    "title": "Usb2shell: Root on Linux from a USB Plug-In",
+    "ai_summary": "• Usb2shell: Root on Linux from a USB Plug-In",
     "student_angle": "",
-    "link": "https://techcrunch.com/2026/11/29/is-the-newsletter-business-slowing-down/",
-    "published": "Sun, 29 Nov 2026 20:20:12 +0000",
+    "link": "https://usb2shell.com/",
+    "published": "Mon, 30 Nov 2026 21:26:04 +0000",
     "category": "Industry News",
-    "tags": "Product & PM"
+    "tags": ""
   },
   {
-    "source": "TechCrunch",
-    "title": "SpaceX denies that Starlink was used by Iranian military against U.S.",
-    "ai_summary": "• SpaceX denies Starlink infrastructure was utilized by Iranian military forces against U.S. targets.\n• Reportedly, the unauthorized usage caused significant frustration for CEO Elon Musk.\n• The incident highlights critical security vulnerabilities in satellite-based internet infrastructure.",
+    "source": "HackerNews",
+    "title": "Advent of Puzzles – An advent calendar with 25 logic puzzles",
+    "ai_summary": "• Advent of Puzzles – An advent calendar with 25 logic puzzles",
     "student_angle": "",
-    "link": "https://techcrunch.com/2026/11/29/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
-    "published": "Sun, 29 Nov 2026 19:46:59 +0000",
-    "category": "Company Updates",
-    "tags": "Security"
-  },
-  {
-    "source": "TechCrunch",
-    "title": "Trump-backed crypto token takes another dive",
-    "ai_summary": "• Trump-backed WLFI crypto token drops over 90% from its all-time high in value.\n• Significant price decline highlights extreme volatility in presidential political cryptocurrency ventures.\n• Investor confidence plummets as the token fails to sustain market interest.",
-    "student_angle": "",
-    "link": "https://techcrunch.com/2026/11/29/trump-backed-crypto-token-takes-another-dive/",
-    "published": "Sun, 29 Nov 2026 18:38:49 +0000",
+    "link": "https://adventofpuzzles.io/",
+    "published": "Tue, 01 Dec 2026 00:01:11 +0000",
     "category": "Industry News",
-    "tags": "Product & PM"
+    "tags": ""
   },
   {
-    "source": "TechCrunch",
-    "title": "QuietOn 4 noise cancellation buds work well in India’s loud surroundings, but I have one big gripe",
-    "ai_summary": "• QuietOn 4 earbuds effectively cancel noise in loud Indian environments.\n• The device costs over $300, making it a pricey consumer purchase.\n• User experience is strong despite one significant unspecified criticism.",
+    "source": "HackerNews",
+    "title": "Post-quantum cryptography is still safe",
+    "ai_summary": "• Post-quantum cryptography is still safe",
     "student_angle": "",
-    "link": "https://techcrunch.com/2026/11/29/quieton-4-noise-cancellation-buds-work-well-in-indias-loud-surroundings-but-i-have-one-big-gripe/",
-    "published": "Sun, 29 Nov 2026 18:00:00 +0000",
+    "link": "https://blog.cloudflare.com/pq-is-still-safe/",
+    "published": "Tue, 01 Dec 2026 01:34:31 +0000",
     "category": "Industry News",
-    "tags": "Product & PM"
+    "tags": ""
   },
   {
-    "source": "TechCrunch",
-    "title": "The Cadillac Vistiq is a luxuriously good deal, but maybe not for long",
-    "ai_summary": "• Cadillac Vistiq offers luxury at a surprisingly reasonable price point.\n• This price advantage may not last long due to market dynamics.\n• The EV represents a competitive entry in the premium SUV segment.",
+    "source": "HackerNews",
+    "title": "Cloudflare Clairic System One Extraction Models Are Now Open-Weight",
+    "ai_summary": "• Cloudflare Clairic System One Extraction Models Are Now Open-Weight",
     "student_angle": "",
-    "link": "https://techcrunch.com/2026/11/29/the-cadillac-vistiq-is-a-luxuriously-good-deal-but-maybe-not-for-long/",
-    "published": "Sun, 29 Nov 2026 17:35:00 +0000",
+    "link": "https://blog.cloudflare.com/open-clairic/",
+    "published": "Tue, 01 Dec 2026 03:08:58 +0000",
     "category": "Industry News",
-    "tags": "Product & PM"
+    "tags": ""
+  },
+  {
+    "source": "HackerNews",
+    "title": "Satmux: 3.6x faster inflight Wi-Fi via BBR TCP multiplexing",
+    "ai_summary": "• Satmux: 3.6x faster inflight Wi-Fi via BBR TCP multiplexing",
+    "student_angle": "",
+    "link": "https://github.com/Th0rgal/satmux",
+    "published": "Sun, 29 Nov 2026 09:50:16 +0000",
+    "category": "Industry News",
+    "tags": ""
   },
   {
     "source": "TechCrunch",
-    "title": "TechCrunch Mobility: Uber and Nuro enter Waymo’s turf",
-    "ai_summary": "• Uber and Nuro will directly compete with Waymo in the autonomous ride-hailing market.\n• This partnership expands Nuro’s software capabilities by integrating Uber’s ride-hailing infrastructure.\n• AI plays a critical role in advancing the future of autonomous transportation systems.",
+    "title": "Allstate’s tech outage enters second week as some systems come back online",
+    "ai_summary": "• Employees are turning to Reddit for tech support as the insurer has yet to publicly explain what caused the outage.",
     "student_angle": "",
-    "link": "https://techcrunch.com/2026/11/29/techcrunch-mobility-uber-and-nuro-enter-waymos-turf/",
-    "published": "Sun, 29 Nov 2026 17:06:00 +0000",
-    "category": "Company Updates",
-    "tags": "AI & ML"
+    "link": "https://techcrunch.com/2026/11/30/allstates-tech-outage-enters-second-week-as-some-systems-come-back-online/",
+    "published": "Mon, 30 Nov 2026 23:27:25 +0000",
+    "category": "Industry News",
+    "tags": ""
   },
   {
-    "source": "The Verge",
-    "title": "Inside the Amazon warehouse where 4,000 robots are stress-testing your Eeros",
-    "ai_summary": "• Amazon deploys 4,000 robots to stress-test Eeros autonomous mobile robots in real-world warehouse environments.\n• The system validates robot reliability, navigation, and operational efficiency against high-volume e-commerce demands.\n• This infrastructure supports Amazon’s broader strategy of automation and labor cost reduction in logistics.",
-    "student_angle": "Amazon’s heavy automation investment signals stable demand for robotics and internships in distributed systems.",
-    "link": "https://www.theverge.com/report/1045994/eero-enterprise-amazon-warehouse-robots-wifi",
-    "published": "2026-11-30T09:00:00-05:00",
-    "category": "Company Updates",
-    "tags": "AI & ML, Software Engineering"
+    "source": "TechCrunch",
+    "title": "Nine European gadgets worth gifting this holiday season",
+    "ai_summary": "• While browsing the aisles of consumer gadgets show IFA Berlin, we found some very cool European gadgets that would make great gifts for the tech lovers in your life.",
+    "student_angle": "",
+    "link": "https://techcrunch.com/2026/11/30/nine-european-gadgets-worth-gifting-this-holiday-season/",
+    "published": "Mon, 30 Nov 2026 22:40:40 +0000",
+    "category": "Industry News",
+    "tags": ""
   },
   {
-    "source": "The Verge",
-    "title": "GTA VI just got a gigantic update with all kinds of fixes",
-    "ai_summary": "• Rockstar shipped a major GTA VI patch week one post-launch with numerous critical bug fixes.\n• The update specifically targets an Xbox glitch that inadvertently unlocked variable frame rates.\n• Fixes cover nearly every gameplay aspect, aiming to stabilize the high-profile release experience.",
-    "student_angle": "Internship opportunities in AAA game engineering are growing due to this major launch.",
-    "link": "https://www.theverge.com/entertainment/1046322/gta-6-update-november-30",
-    "published": "2026-11-30T08:40:28-05:00",
-    "category": "Company Updates",
-    "tags": "Software Engineering"
+    "source": "TechCrunch",
+    "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
+    "ai_summary": "• A few hours after Anthropic's Dario Amodei proposed laws to pace AI, OpenAI's Sam Altman and Greg Brockman called for limits on superintelligence but offered no government role or enforcement.",
+    "student_angle": "",
+    "link": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
+    "published": "Mon, 30 Nov 2026 21:17:40 +0000",
+    "category": "Industry News",
+    "tags": ""
+  },
+  {
+    "source": "TechCrunch",
+    "title": "Nvidia is reportedly considering ‘sweeping changes’ to its board following the Jensen Huang crisis",
+    "ai_summary": "• The chipmaker's reported decision to make big changes to its board takes place in the wake of the scandal involving its CEO and Alice Huang, a woman accused of being a Chinese spy.",
+    "student_angle": "",
+    "link": "https://techcrunch.com/2026/11/30/nvidia-is-reportedly-considering-sweeping-changes-to-its-board-following-the-jensen-huang-crisis/",
+    "published": "Mon, 30 Nov 2026 20:59:55 +0000",
+    "category": "Industry News",
+    "tags": ""
+  },
+  {
+    "source": "TechCrunch",
+    "title": "OpenAI’s latest model cracked a  historical mystery. That’s a warning for the future.",
+    "ai_summary": "• OpenAI's latest model found the obscure French nobleman behind an anonymous 1808 sketchbook.",
+    "student_angle": "",
+    "link": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
+    "published": "Mon, 30 Nov 2026 20:09:28 +0000",
+    "category": "Industry News",
+    "tags": ""
+  },
+  {
+    "source": "TechCrunch",
+    "title": "Automattic’s troubles continue with more layoffs, sources say",
+    "ai_summary": "• Sources tell TechCrunch that Automattic let go of north of 30 employees in November, following an earlier round of cuts in October.",
+    "student_angle": "",
+    "link": "https://techcrunch.com/2026/11/30/automattics-troubles-continue-with-more-layoffs-sources-say/",
+    "published": "Mon, 30 Nov 2026 19:14:57 +0000",
+    "category": "Industry News",
+    "tags": ""
+  },
+  {
+    "source": "TechCrunch",
+    "title": "UK says cyberattack on pensions department was ‘AI-enabled’",
+    "ai_summary": "• British prime minister Andy Burnham told lawmakers that the hack targeting the U.K. welfare department was a \"serious incident.\"",
+    "student_angle": "",
+    "link": "https://techcrunch.com/2026/11/30/uk-says-cyberattack-on-welfare-department-was-ai-enabled/",
+    "published": "Mon, 30 Nov 2026 17:28:24 +0000",
+    "category": "Industry News",
+    "tags": ""
+  },
+  {
+    "source": "TechCrunch",
+    "title": "New AI-driven chemistry discovery points the way to ‘alien science’",
+    "ai_summary": "• Google and Molecule.one used AI to discover a commercially relevant chemical reaction, showing the potential for automated laboratories to upend everything from drug discovery to materials science.",
+    "student_angle": "",
+    "link": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
+    "published": "Mon, 30 Nov 2026 17:00:00 +0000",
+    "category": "Industry News",
+    "tags": ""
+  },
+  {
+    "source": "TechCrunch",
+    "title": "Google backtracks on controversial AI training policy",
+    "ai_summary": "• The reversal follows criticism from consumer advocates and a law firm's investigation into Google's AI training practices.",
+    "student_angle": "",
+    "link": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
+    "published": "Mon, 30 Nov 2026 16:44:41 +0000",
+    "category": "Industry News",
+    "tags": ""
+  },
+  {
+    "source": "TechCrunch",
+    "title": "Nvidia tightens chip controls with new hires and tracking requirements",
+    "ai_summary": "• \"We look forward to working with Congress and the Administration to combat smuggling and diversion,\" the company said.",
+    "student_angle": "",
+    "link": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
+    "published": "Mon, 30 Nov 2026 16:15:45 +0000",
+    "category": "Industry News",
+    "tags": ""
   }
 ]
