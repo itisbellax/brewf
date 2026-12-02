@@ -2,201 +2,201 @@
   {
     "source": "HackerNews",
     "title": "CellGemma – Model built to help accelerate discovery of new cancer therapies",
-    "ai_summary": "• CellGemma – Model built to help accelerate discovery of new cancer therapies",
-    "student_angle": "",
+    "ai_summary": "• CellGemma is a new AI model designed to accelerate cancer therapy discovery.\n• The tool aims to speed up scientific research through advanced machine learning.\n• This breakthrough targets significant gaps in current biomedical research workflows.",
+    "student_angle": "Worth learning, as domain-specific LLMs are rapidly becoming high-value skills for technical internships.",
     "link": "https://deepmind.google/models/gemma/cellgemma/",
     "published": "Wed, 02 Dec 2026 08:41:23 +0000",
-    "category": "Industry News",
-    "tags": ""
+    "category": "Tech Trends",
+    "tags": "AI & ML"
   },
   {
     "source": "HackerNews",
     "title": "Amazon Ergo: A fast, cost-effective open-weights model",
-    "ai_summary": "• Amazon Ergo: A fast, cost-effective open-weights model",
-    "student_angle": "",
+    "ai_summary": "• Amazon releases Ergo, a fast and cost-effective open-weights language model.\n• The model focuses on efficiency to lower inference costs for developers.\n• Open weights allow companies to deploy and fine-tune the model easily.",
+    "student_angle": "Learn open-weight LLM skills; they are increasingly vital for modern AI engineering internships.",
     "link": "https://www.aboutamazon.com/amazon-ergo",
     "published": "Tue, 01 Dec 2026 17:52:30 +0000",
+    "category": "Company Updates",
+    "tags": "AI & ML"
+  },
+  {
+    "source": "HackerNews",
+    "title": "Don't Trust People Who Talk Like This",
+    "ai_summary": "• Misleading communication styles in tech leadership often signal deeper organizational dysfunction and lack.\n• Recognizing verbose or evasive language helps candidates identify toxic work environments during interviews.\n• Trustworthy engineers and managers communicate with clarity, precision, and transparency in high-stakes situations.",
+    "student_angle": "",
+    "link": "https://www.honest-broker.com/p/dont-trust-people-who-talk-like-this",
+    "published": "Wed, 02 Dec 2026 12:37:23 +0000",
     "category": "Industry News",
-    "tags": ""
+    "tags": "Product & PM"
   },
   {
     "source": "HackerNews",
     "title": "TinyGo 0.45.0",
-    "ai_summary": "• TinyGo 0.45.0",
-    "student_angle": "",
+    "ai_summary": "• TinyGo 0.45.0 release adds new language support and compiler improvements.\n• Focuses on efficient code generation for constrained hardware environments.\n• Enhances integration for embedded systems and microcontroller development.",
+    "student_angle": "Learn it if targeting embedded roles; demonstrates modern Go applications on low-resource devices.",
     "link": "https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0",
     "published": "Wed, 02 Dec 2026 03:49:59 +0000",
-    "category": "Industry News",
-    "tags": ""
+    "category": "Tech Trends",
+    "tags": "Software Engineering"
   },
   {
     "source": "HackerNews",
-    "title": "Code-driven AI illustrations are more useful than images from image models",
-    "ai_summary": "• Code-driven AI illustrations are more useful than images from image models",
-    "student_angle": "",
-    "link": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
-    "published": "Wed, 02 Dec 2026 01:56:11 +0000",
-    "category": "Industry News",
-    "tags": ""
+    "title": "The Bitter Lesson Ate Your AI Factory",
+    "ai_summary": "• Generalization beats specialized hand-crafted approaches in AI development.\n• Computational scale now outweighs human expertise for significant model gains.\n• Hardware advancements drive progress more than specific high-level optimizations.",
+    "student_angle": "Master scaling principles over niche heuristics to stay relevant for AI internship roles.",
+    "link": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/",
+    "published": "Wed, 02 Dec 2026 11:52:13 +0000",
+    "category": "Tech Trends",
+    "tags": "AI & ML"
   },
   {
     "source": "HackerNews",
     "title": "OpenMono: The open-source mono font",
-    "ai_summary": "• OpenMono: The open-source mono font",
+    "ai_summary": "• OpenMono is a new open-source monospaced font designed for developers.\n• Prioritizes readability and distinctive character shapes for coding environments.\n• Freely available for use in personal and commercial software projects.",
     "student_angle": "",
     "link": "https://openmono.com/",
     "published": "Wed, 02 Dec 2026 02:50:06 +0000",
-    "category": "Industry News",
-    "tags": ""
+    "category": "Tech Trends",
+    "tags": "Software Engineering"
   },
   {
     "source": "HackerNews",
-    "title": "Autostep (YC P26) Is Hiring – AI/Software Engineering Contractor",
-    "ai_summary": "• Autostep (YC P26) Is Hiring – AI/Software Engineering Contractor",
-    "student_angle": "",
-    "link": "https://jobs.dover.com/autostep/6464a6d6-7483-4496-83c3-4e373e7b9244",
-    "published": "Wed, 02 Dec 2026 12:00:58 +0000",
-    "category": "Industry News",
-    "tags": ""
+    "title": "Code-driven AI illustrations are more useful than images from image models",
+    "ai_summary": "• Code-generated diagrams outperform static AI images in technical clarity and adaptability.\n• Developers can easily edit code-based illustrations to match specific project contexts.\n• This approach bridges the gap between rapid prototyping and precise documentation needs.",
+    "student_angle": "Learn code-based visualization libraries; highly valuable for technical documentation roles and internships.",
+    "link": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+    "published": "Wed, 02 Dec 2026 01:56:11 +0000",
+    "category": "Tech Trends",
+    "tags": "AI & ML, Software Engineering"
   },
   {
     "source": "HackerNews",
     "title": "Bacteria linked to inflammatory bowel disease identified with help from gamers",
-    "ai_summary": "• Bacteria linked to inflammatory bowel disease identified with help from gamers",
+    "ai_summary": "• Gamers assisted scientists in identifying bacteria linked to inflammatory bowel disease.\n• Crowd-sourcing gaming mechanics effectively tackled complex biological classification tasks.\n• This collaboration highlights new potential for human-computer interaction in scientific research.",
     "student_angle": "",
     "link": "https://today.ucsd.edu/story/bacteria-linked-to-inflammatory-bowel-disease-identified-with-help-from-millions-of-gamers",
     "published": "Tue, 01 Dec 2026 20:39:45 +0000",
-    "category": "Industry News",
-    "tags": ""
+    "category": "Tech Trends",
+    "tags": "Data Science"
+  },
+  {
+    "source": "HackerNews",
+    "title": "Autostep (YC P26) Is Hiring – AI/Software Engineering Contractor",
+    "ai_summary": "• Autostep, a YC P26 startup, is actively hiring for software engineering roles.\n• The open position focuses specifically on AI and software engineering contractors.",
+    "student_angle": "Worth applying to; YC backing adds prestige and potential for future internship conversions.",
+    "link": "https://jobs.dover.com/autostep/6464a6d6-7483-4496-83c3-4e373e7b9244",
+    "published": "Wed, 02 Dec 2026 12:00:58 +0000",
+    "category": "Company Updates",
+    "tags": "AI & ML, Software Engineering"
   },
   {
     "source": "HackerNews",
     "title": "Ty 1.0: Fast Python type checker and language server",
-    "ai_summary": "• Ty 1.0: Fast Python type checker and language server",
-    "student_angle": "",
+    "ai_summary": "• Ty 1.0 introduces a significantly faster Python type checker.\n• The tool functions as a complete language server for IDEs.\n• It aims to improve developer productivity through speed.",
+    "student_angle": "Learn it to boost Python development speed and understanding of static analysis.",
     "link": "https://astral.sh/blog/ty-1.0",
     "published": "Tue, 01 Dec 2026 16:55:20 +0000",
-    "category": "Industry News",
-    "tags": ""
+    "category": "Tech Trends",
+    "tags": "Software Engineering"
   },
   {
-    "source": "HackerNews",
-    "title": "Michael Levin's \"Platonic Space Hypothesis\" aims to explain emergent behavior",
-    "ai_summary": "• Michael Levin's \"Platonic Space Hypothesis\" aims to explain emergent behavior",
+    "source": "TechCrunch",
+    "title": "AWS is making Anthropic Claude available on-premises for the first time",
+    "ai_summary": "• Anthropic Claude becomes available on-premises via AWS managed AI Factories infrastructure.\n• This marks the first time Claude can run directly within customer data centers.\n• AWS offers fully managed AI infrastructure for enterprise-grade local AI deployment.",
     "student_angle": "",
-    "link": "https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/",
-    "published": "Tue, 01 Dec 2026 18:05:55 +0000",
-    "category": "Industry News",
-    "tags": ""
+    "link": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+    "published": "Wed, 02 Dec 2026 14:00:00 +0000",
+    "category": "Tech Trends",
+    "tags": "AI & ML, Cloud & DevOps"
   },
   {
-    "source": "HackerNews",
-    "title": "Show HN: Code like a Viking (Hávamál programming language)",
-    "ai_summary": "• Show HN: Code like a Viking (Hávamál programming language)",
-    "student_angle": "",
-    "link": "https://joisig.com/code-like-a-viking",
-    "published": "Wed, 02 Dec 2026 10:27:45 +0000",
+    "source": "TechCrunch",
+    "title": "Ambani’s Jio takes aim at the U.S. enterprise AI market in $480M venture with Accenture",
+    "ai_summary": "• Jio and Accenture launch $480M venture targeting U.S. enterprise AI market.\n• Uses Reliance businesses for AI product development and testing.\n• Leverages Accenture’s global customer base for product sales distribution.",
+    "student_angle": "Growing tech partnerships may create remote internship opportunities in enterprise AI product management.",
+    "link": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/",
+    "published": "Wed, 02 Dec 2026 13:01:50 +0000",
     "category": "Industry News",
-    "tags": ""
+    "tags": "AI & ML, Product & PM"
+  },
+  {
+    "source": "TechCrunch",
+    "title": "Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents",
+    "ai_summary": "• Ora secured $75M in funding, reaching a $435M valuation just six months post-founding.\n• The company collaborates directly with Google, Anthropic, and OpenAI on advancing AI agent research.\n• Ora aims to build infrastructure making the modern web compatible with autonomous AI agents.",
+    "student_angle": "Worth applying to; high valuation and top-tier collaborations signal strong growth and learning potential.",
+    "link": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
+    "published": "Wed, 02 Dec 2026 13:00:00 +0000",
+    "category": "Industry News",
+    "tags": "AI & ML, Software Engineering"
+  },
+  {
+    "source": "TechCrunch",
+    "title": "Spotify Wrapped 2026 introduces Audio Twins, artist trading cards, and a Time Machine",
+    "ai_summary": "• Spotify Wrapped 2026 features new Audio Twins for personalized listening insights.\n• Users can now collect and trade unique artist digital trading cards.\n• A Time Machine feature allows deep dives into past listening years.",
+    "student_angle": "Internship opportunities in personalization and digital product strategy are likely expanding with these feature launches.",
+    "link": "https://techcrunch.com/2026/12/02/spotify-wrapped-2026-introduces-audio-twins-artist-trading-cards-and-a-time-machine/",
+    "published": "Wed, 02 Dec 2026 13:00:00 +0000",
+    "category": "Company Updates",
+    "tags": "Product & PM"
+  },
+  {
+    "source": "TechCrunch",
+    "title": "Motional goes driverless in Las Vegas",
+    "ai_summary": "• Motional launched a fully driverless robotaxi service in Las Vegas.\n• The service operates through the Uber platform for passengers.\n• Motional is majority-owned by Hyundai Motor Group.",
+    "student_angle": "",
+    "link": "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/",
+    "published": "Wed, 02 Dec 2026 13:00:00 +0000",
+    "category": "Industry News",
+    "tags": "AI & ML"
   },
   {
     "source": "TechCrunch",
     "title": "Europe’s Planet A looks beyond climate tech with new $215M fund",
-    "ai_summary": "• Planet A is no longer a climate-specific fund. With a new, bigger fund, it now plans to invest in early stage European startups working on tech that are good for society as well as the planet.",
+    "ai_summary": "• Planet A launched a $215M fund expanding beyond climate tech to broader societal impact.\n• Investment focus now includes early-stage European startups with positive social and environmental effects.\n• The fund targets companies addressing planetary health while delivering measurable social benefits.",
     "student_angle": "",
     "link": "https://techcrunch.com/2026/12/01/europes-planet-a-looks-beyond-climate-tech-with-new-215m-fund/",
     "published": "Wed, 02 Dec 2026 07:00:00 +0000",
     "category": "Industry News",
-    "tags": ""
+    "tags": "Product & PM"
   },
   {
     "source": "TechCrunch",
     "title": "The unfolding Jensen Huang scandal: a timeline",
-    "ai_summary": "• Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
+    "ai_summary": "• Details Jensen Huang's resignation and subsequent reinstatement at Nvidia.\n• Provides a comprehensive timeline of events surrounding this executive scandal.\n• Highlights unusual corporate governance issues for a major AI chip leader.",
     "student_angle": "",
     "link": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
     "published": "Tue, 01 Dec 2026 23:45:58 +0000",
-    "category": "Industry News",
-    "tags": ""
+    "category": "Company Updates",
+    "tags": "AI & ML, Product & PM"
   },
   {
     "source": "TechCrunch",
     "title": "You can now use Claude by talking to your Apple Watch",
-    "ai_summary": "• A new dedicated Claude app for Apple Watch means users can connect with their chatbot through simple verbal commands.",
+    "ai_summary": "• Anthropic launches dedicated Claude app for Apple Watch.\n• Users access chatbot via simple verbal commands on wrist.\n• Expands AI assistant utility beyond traditional smartphone screens.",
     "student_angle": "",
     "link": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
     "published": "Tue, 01 Dec 2026 23:25:16 +0000",
-    "category": "Industry News",
-    "tags": ""
+    "category": "Product & PM",
+    "tags": "AI & ML"
   },
   {
     "source": "TechCrunch",
     "title": "Tariffs and taxes push battery prices up, but maybe not for long",
-    "ai_summary": "• Lithium-ion battery prices rose 5% this year, but they're still down 92% since 2010, a trend that has reshaped energy markets worldwide.",
+    "ai_summary": "• Lithium-ion battery prices increased by roughly five percent this year.\n• Prices remain down ninety-two percent since 2010 despite recent tariff pressures.\n• This long-term cost reduction has fundamentally reshaped global energy markets.",
     "student_angle": "",
     "link": "https://techcrunch.com/2026/12/01/tariffs-and-taxes-push-battery-prices-up-but-maybe-not-for-long/",
     "published": "Tue, 01 Dec 2026 23:00:00 +0000",
     "category": "Industry News",
-    "tags": ""
+    "tags": "Data Science"
   },
   {
     "source": "TechCrunch",
     "title": "Bolt moves in as Bird pulls scooters from dozens of cities",
-    "ai_summary": "• Bolt, the Estonian transportation company, appears to be stepping in and taking over some of Bird's permits in several U.S. cities.",
-    "student_angle": "",
+    "ai_summary": "• Bolt is acquiring Bird's micro-mobility permits in multiple U.S. cities.\n• This move allows Bolt to expand its scooter fleet without new regulatory hurdles.\n• Bird is scaling back operations while Bolt consolidates market share in key urban areas.",
+    "student_angle": "Limited direct internships; tech roles focus on mobility software, not scooters themselves.",
     "link": "https://techcrunch.com/2026/12/01/bolt-moves-in-as-bird-pulls-scooters-from-dozens-of-cities/",
     "published": "Tue, 01 Dec 2026 21:34:28 +0000",
-    "category": "Industry News",
-    "tags": ""
-  },
-  {
-    "source": "TechCrunch",
-    "title": "SpaceX is planning to launch $19 billion of chips into space every year",
-    "ai_summary": "• SpaceX and Nvidia revealed the chip configuration for Elon Musk's future Starmind constellation.",
-    "student_angle": "",
-    "link": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
-    "published": "Tue, 01 Dec 2026 21:31:12 +0000",
-    "category": "Industry News",
-    "tags": ""
-  },
-  {
-    "source": "TechCrunch",
-    "title": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
-    "ai_summary": "• Forty-two state attorneys general are trying to block Character.AI's data sales deal, arguing that the buyer would not be obligated to honor the chatbot's privacy policy.",
-    "student_angle": "",
-    "link": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
-    "published": "Tue, 01 Dec 2026 21:21:29 +0000",
-    "category": "Industry News",
-    "tags": ""
-  },
-  {
-    "source": "TechCrunch",
-    "title": "There’s a lot of open-source robotics data all of a sudden",
-    "ai_summary": "• One nugget of data stood out from Hugging Face's semi-annual State of Open Source report: a giant rise in people sharing data from their robots.",
-    "student_angle": "",
-    "link": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/",
-    "published": "Tue, 01 Dec 2026 20:50:04 +0000",
-    "category": "Industry News",
-    "tags": ""
-  },
-  {
-    "source": "TechCrunch",
-    "title": "SpaceX wants to power Starmind data center by skirting major source air pollution regulations",
-    "ai_summary": "• SpaceX will buy more than 13,000 Bloom fuel cells to power Starmind, but air pollution regulations could stymie the plans.",
-    "student_angle": "",
-    "link": "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/",
-    "published": "Tue, 01 Dec 2026 20:16:23 +0000",
-    "category": "Industry News",
-    "tags": ""
-  },
-  {
-    "source": "TechCrunch",
-    "title": "Meta’s Muse Charm is officially on sale",
-    "ai_summary": "• The social media giant's new line of AI wearables is officially on the market as one of this year's more expensive stocking stuffers.",
-    "student_angle": "",
-    "link": "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/",
-    "published": "Tue, 01 Dec 2026 20:11:18 +0000",
-    "category": "Industry News",
-    "tags": ""
+    "category": "Company Updates",
+    "tags": "Product & PM"
   }
 ]
