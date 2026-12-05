@@ -1,202 +1,202 @@
 [
   {
     "source": "HackerNews",
-    "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
-    "ai_summary": "• Did AI rediscover a cryptographic attack NSA had known since 2015?",
+    "title": "Attention Costs $100k",
+    "ai_summary": "• High operational costs of AI attention mechanisms can reach $100k per month.\n• Optimizing inference costs is critical for scalable LLM deployment strategies.\n• Developers must prioritize efficiency to keep AI products commercially viable.",
     "student_angle": "",
+    "link": "https://tornikeo.com/your-attention-costs-100k/",
+    "published": "Sat, 05 Dec 2026 10:41:53 +0000",
+    "category": "Tech Trends",
+    "tags": "AI & ML"
+  },
+  {
+    "source": "HackerNews",
+    "title": "Why not rewrite ESLint in Rust?",
+    "ai_summary": "• Explores the performance benefits of replacing the JavaScript-based ESLint with a Rust implementation.\n• Discusses how Rust's speed and memory safety address current linting bottlenecks in large-scale projects.\n• Highlights ongoing community discussions about migrating established JavaScript tools to high-performance native languages.",
+    "student_angle": "Learn Rust, as performance-critical tooling skills are becoming highly valued in backend engineering roles.",
+    "link": "https://github.com/eslint/eslint/discussions/21626",
+    "published": "Sat, 05 Dec 2026 13:19:55 +0000",
+    "category": "Tech Trends",
+    "tags": "Software Engineering"
+  },
+  {
+    "source": "HackerNews",
+    "title": "Google Play Integrity locks out alternative operating systems",
+    "ai_summary": "• Google Play Integrity API restricts access to non-standard Android environments.\n• Developers must now enforce strict hardware and software compliance for their apps.\n• Alternative operating systems remain excluded from official Google Play Store distribution.",
+    "student_angle": "",
+    "link": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
+    "published": "Sat, 05 Dec 2026 06:44:19 +0000",
+    "category": "Industry News",
+    "tags": "Product & PM"
+  },
+  {
+    "source": "HackerNews",
+    "title": "California to require businesses to provide customers with human support",
+    "ai_summary": "• California mandates human customer support options for businesses operating within the state.\n• Companies must provide clear avenues for customers to reach human representatives.\n• This regulation aims to prevent excessive reliance on automated chatbots for complex issues.",
+    "student_angle": "Products requiring human oversight will grow faster than fully automated solutions.",
+    "link": "https://calmatters.digitaldemocracy.org/bills/b-29278",
+    "published": "Sat, 05 Dec 2026 08:00:58 +0000",
+    "category": "Industry News",
+    "tags": "Product & PM"
+  },
+  {
+    "source": "HackerNews",
+    "title": "My OpenAI Dot made a discovery without me asking",
+    "ai_summary": "• AI agents demonstrated unexpected autonomous discovery capabilities during routine operations.\n• This highlights the potential for unsupervised learning and proactive problem-solving in LLMs.\n• Developments suggest increasing agency in generative AI tools beyond simple prompt-response interactions.",
+    "student_angle": "Learn agentic AI patterns; understanding autonomous loops is critical for modern LLM engineering internships.",
+    "link": "https://echo.ls/dots-cwc/",
+    "published": "Sat, 05 Dec 2026 00:32:42 +0000",
+    "category": "Tech Trends",
+    "tags": "AI & ML"
+  },
+  {
+    "source": "HackerNews",
+    "title": "My second-hand 5G router came with a Tailscale backdoor named after me",
+    "ai_summary": "• Second-hand 5G router discovered with unauthorized Tailscale tailnet access.\n• Pre-installed secret service was cleverly named after the new owner.\n• Highlights critical need to wipe and audit used network hardware.",
+    "student_angle": "Learn secure development practices. This incident underscores why understanding network security is vital for modern tech roles.",
+    "link": "https://blog.euhe.eu/posts/second-hand-router-backdoor/",
+    "published": "Sat, 05 Dec 2026 10:43:18 +0000",
+    "category": "Tech Trends",
+    "tags": "Security, Cloud & DevOps"
+  },
+  {
+    "source": "HackerNews",
+    "title": "BetterSPICE is a free, open-source SPICE circuit simulator",
+    "ai_summary": "• BetterSPICE is a free, open-source SPICE circuit simulator.\n• It provides accessibility for electronic design automation tasks.\n• Open-source nature fosters contribution and community collaboration.",
+    "student_angle": "Useful for hardware/software engineering roles; demonstrates embedded systems competence.",
+    "link": "https://bspicesim.com/",
+    "published": "Sat, 05 Dec 2026 04:52:49 +0000",
+    "category": "Tech Trends",
+    "tags": "Software Engineering"
+  },
+  {
+    "source": "HackerNews",
+    "title": "Show HN: Post-quantum secure boot for the ESP32 and Pico 2",
+    "ai_summary": "• Implements post-quantum secure boot for ESP32 and Pico 2 microcontrollers.\n• Addresses emerging quantum threats to embedded device integrity.\n• Open-source solution for securing hardware supply chains.",
+    "student_angle": "Learn this to understand embedded security and post-quantum cryptography trends.",
+    "link": "https://github.com/microtun/microtun-boot",
+    "published": "Sat, 05 Dec 2026 12:50:49 +0000",
+    "category": "Tech Trends",
+    "tags": "Security"
+  },
+  {
+    "source": "HackerNews",
+    "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+    "ai_summary": "• AI independently rediscovered a cryptographic attack known to the NSA since 2015.\n• Demonstrates autonomous AI capability in identifying complex security vulnerabilities without prior human guidance.\n• Highlights potential for automated discovery of previously hidden flaws in cryptographic protocols.",
+    "student_angle": "Learn formal verification and security testing; AI integration is maximizing demand for secure software development skills.",
     "link": "https://an.dywa.ng/ecc.html",
     "published": "Fri, 04 Dec 2026 16:00:11 +0000",
-    "category": "Industry News",
-    "tags": ""
+    "category": "Tech Trends",
+    "tags": "AI & ML, Security"
   },
   {
     "source": "HackerNews",
-    "title": "Claude still falls for old jailbreak exploits",
-    "ai_summary": "• Claude still falls for old jailbreak exploits",
-    "student_angle": "",
-    "link": "https://spectrum.ieee.org/anthropic-ipo-security",
-    "published": "Fri, 04 Dec 2026 18:03:19 +0000",
-    "category": "Industry News",
-    "tags": ""
+    "title": "What broke when I enabled PQC for Git and SSH",
+    "ai_summary": "• Post-quantum cryptography implementation revealed unexpected compatibility issues.\n• Git and SSH integrations faced significant breaking changes during testing.\n• Real-world deployment highlights challenges beyond theoretical cryptographic advancements.",
+    "student_angle": "Learn this emerging security standard; it signals future career growth in post-quantum defense roles.",
+    "link": "https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f",
+    "published": "Sat, 05 Dec 2026 04:34:53 +0000",
+    "category": "Tech Trends",
+    "tags": "Security"
   },
   {
-    "source": "HackerNews",
-    "title": "Rare books destroyed in truck crash, upending Oakland man's future",
-    "ai_summary": "• Rare books destroyed in truck crash, upending Oakland man's future",
+    "source": "TechCrunch",
+    "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+    "ai_summary": "• Nvidia delayed its quarterly report due to internal governance issues.\n• The company cited a failed \"tone at the top\" control in its filing.\n• This disclosure highlights ongoing scrutiny regarding Jensen Huang’s conduct.",
     "student_angle": "",
-    "link": "https://oaklandside.org/2026/11/25/pratum-rare-books-big-rig-crash-wuum/",
-    "published": "Fri, 04 Dec 2026 17:56:12 +0000",
-    "category": "Industry News",
-    "tags": ""
+    "link": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+    "published": "Sat, 05 Dec 2026 01:29:08 +0000",
+    "category": "Company Updates",
+    "tags": "Product & PM"
   },
   {
-    "source": "HackerNews",
-    "title": "Into which trinitarian heresy hath ye fallen?",
-    "ai_summary": "• Into which trinitarian heresy hath ye fallen?",
-    "student_angle": "",
-    "link": "https://blesswrong.com",
-    "published": "Fri, 04 Dec 2026 17:48:54 +0000",
-    "category": "Industry News",
-    "tags": ""
+    "source": "TechCrunch",
+    "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+    "ai_summary": "• OpenAI's annualized revenue is reported to have hovered near the $50 billion mark.\n• Quarterly revenue growth stalled, though ad monetization metrics show signs of improvement.\n• A billing glitch affected pricing and reporting for the company's new frontier AI models.",
+    "student_angle": "High growth justifies applying; revenue scaling signals continued hiring despite billing hiccups.",
+    "link": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+    "published": "Sat, 05 Dec 2026 00:14:47 +0000",
+    "category": "Company Updates",
+    "tags": "AI & ML, Software Engineering"
   },
   {
-    "source": "HackerNews",
-    "title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
-    "ai_summary": "• CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
+    "source": "TechCrunch",
+    "title": "Yo is back to remind us of a time when the internet was fun",
+    "ai_summary": "• Yo relaunches with end-to-end encryption and modern UI widgets.\n• The app aims to recapture 2014's minimalist, one-word messaging charm.\n• Security enhancements address previous privacy concerns of the original release.",
     "student_angle": "",
-    "link": "https://cleanyour.tv",
-    "published": "Fri, 04 Dec 2026 15:44:29 +0000",
-    "category": "Industry News",
-    "tags": ""
+    "link": "https://techcrunch.com/2026/12/04/yo-is-back-to-remind-us-of-a-time-when-the-internet-was-fun/",
+    "published": "Fri, 04 Dec 2026 22:22:13 +0000",
+    "category": "Product & PM",
+    "tags": "Product & PM"
   },
   {
-    "source": "HackerNews",
-    "title": "Measuring model capabilities for pacing the frontier",
-    "ai_summary": "• Measuring model capabilities for pacing the frontier",
-    "student_angle": "",
-    "link": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
-    "published": "Fri, 04 Dec 2026 19:32:35 +0000",
-    "category": "Industry News",
-    "tags": ""
-  },
-  {
-    "source": "HackerNews",
-    "title": "Our next chapter: Thunderbird Technologies Corporation",
-    "ai_summary": "• Our next chapter: Thunderbird Technologies Corporation",
-    "student_angle": "",
-    "link": "https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation/",
-    "published": "Fri, 04 Dec 2026 18:12:51 +0000",
-    "category": "Industry News",
-    "tags": ""
-  },
-  {
-    "source": "HackerNews",
-    "title": "Open Source Volumetric Capture",
-    "ai_summary": "• Open Source Volumetric Capture",
-    "student_angle": "",
-    "link": "https://ritmps.github.io/chumps/",
-    "published": "Fri, 04 Dec 2026 18:01:59 +0000",
-    "category": "Industry News",
-    "tags": ""
-  },
-  {
-    "source": "HackerNews",
-    "title": "Darling: Steam, WebKit and the Road to Mac OS 9",
-    "ai_summary": "• Darling: Steam, WebKit and the Road to Mac OS 9",
-    "student_angle": "",
-    "link": "https://blog.darlinghq.org/2026/12/03/steam-webkit-and-the-road-to-mac-os-9/",
-    "published": "Fri, 04 Dec 2026 18:28:08 +0000",
-    "category": "Industry News",
-    "tags": ""
-  },
-  {
-    "source": "HackerNews",
-    "title": "C64 3D first person game written in assembly by an LLM",
-    "ai_summary": "• C64 3D first person game written in assembly by an LLM",
-    "student_angle": "",
-    "link": "https://github.com/needlestack/lest-c64",
-    "published": "Fri, 04 Dec 2026 19:33:25 +0000",
-    "category": "Industry News",
-    "tags": ""
+    "source": "TechCrunch",
+    "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+    "ai_summary": "• TSMC commits an additional $100 billion to its Arizona manufacturing facility.\n• The massive investment signals sustained global demand for advanced semiconductor production.\n• This expansion strengthens the US domestic supply chain for critical chip technologies.",
+    "student_angle": "High-value target for hardware and EDA roles; expanded site means more internship openings.",
+    "link": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+    "published": "Fri, 04 Dec 2026 22:07:35 +0000",
+    "category": "Company Updates",
+    "tags": "Cloud & DevOps"
   },
   {
     "source": "TechCrunch",
     "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
-    "ai_summary": "• OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
+    "ai_summary": "• OpenAI’s pilot for hosting independent evaluators faces initial internal complaints.\n• Independent safety researchers criticise potential conflicts of interest in this new model.\n• This practice aims to strengthen AI safety assessments through direct lab integration.",
     "student_angle": "",
     "link": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
     "published": "Fri, 04 Dec 2026 21:02:42 +0000",
     "category": "Industry News",
-    "tags": ""
+    "tags": "AI & ML, Security"
   },
   {
     "source": "TechCrunch",
     "title": "India gives global startup investors a clearer tax playbook after Tiger Global setback",
-    "ai_summary": "• Months of industry lobbying have led to clarity on how overseas investors claim tax treaty benefits in India.",
+    "ai_summary": "• India clarified tax treaty rules for overseas investors after prolonged industry lobbying efforts.\n• The new playbook provides greater certainty for global startup capital entering the Indian market.\n• This regulatory clarity aims to restore investor confidence following the Tiger Global setback.",
     "student_angle": "",
     "link": "https://techcrunch.com/2026/12/04/india-gives-global-startup-investors-a-clearer-tax-playbook-after-tiger-global-setback/",
     "published": "Fri, 04 Dec 2026 20:51:06 +0000",
     "category": "Industry News",
-    "tags": ""
+    "tags": "Product & PM"
   },
   {
     "source": "TechCrunch",
     "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
-    "ai_summary": "• Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect.",
+    "ai_summary": "• Jensen Hill testimony failed to stop chip smuggles, worsening Nvidia's situation instead.\n• Congressional scrutiny exposes internal flaws in Nvidia’s export control compliance.\n• Regulatory risks may hinder Nvidia's global business expansion and strategy.",
     "student_angle": "",
     "link": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
     "published": "Fri, 04 Dec 2026 18:52:15 +0000",
     "category": "Industry News",
-    "tags": ""
+    "tags": "AI & ML"
   },
   {
     "source": "TechCrunch",
     "title": "No, Amazon didn’t lay off Goodreads’ entire engineering team (just some of them)",
-    "ai_summary": "• The layoffs at the popular book-tracking app have reignited longtime fears that Amazon will eventually abandon Goodreads.",
-    "student_angle": "",
+    "ai_summary": "• Amazon reduced Goodreads engineering staff, but not the entire team as rumored.\n• Layoffs fuel persistent fears that Amazon may eventually abandon the platform.\n• The move impacts employee stability and raises questions about long-term support.",
+    "student_angle": "Limited direct impact on entry-level roles, but signals Amazon’s reduced investment and contraction.",
     "link": "https://techcrunch.com/2026/12/04/no-amazon-didnt-lay-off-goodreads-entire-engineering-team-just-some-of-them/",
     "published": "Fri, 04 Dec 2026 14:29:53 +0000",
     "category": "Industry News",
-    "tags": ""
+    "tags": "Software Engineering, Product & PM"
   },
   {
     "source": "TechCrunch",
     "title": "Data centers and startups face big changes with new permitting bill",
-    "ai_summary": "• The newly enacted Bipartisan American Affordability and Jobs Act (BAAJA) promises to dramatically change the permitting landscape for data centers and startups alike.",
+    "ai_summary": "• New BAAJA bill significantly alters data center permitting rules.\n• Regulatory changes impact startup infrastructure deployment and planning.\n• Major legislative shift affects tech infrastructure business operations.",
     "student_angle": "",
     "link": "https://techcrunch.com/2026/12/04/data-centers-and-startups-face-big-changes-with-new-permitting-bill/",
     "published": "Fri, 04 Dec 2026 14:14:01 +0000",
     "category": "Industry News",
-    "tags": ""
+    "tags": "Cloud & DevOps"
   },
   {
-    "source": "TechCrunch",
-    "title": "The biggest obstacle to runaway AI is paying for compute",
-    "ai_summary": "• A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.",
+    "source": "The Verge",
+    "title": "Solitaire is having a moment",
+    "ai_summary": "• Solitaire remains a ubiquitous classic, making it an ideal candidate for modern reinvention.\n• Developers are exploring new twists on traditional card mechanics to refresh user engagement.\n• Contrast exists between complex virtual worlds and the enduring appeal of simple gameplay.",
     "student_angle": "",
-    "link": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
-    "published": "Fri, 04 Dec 2026 13:00:00 +0000",
-    "category": "Industry News",
-    "tags": ""
-  },
-  {
-    "source": "TechCrunch",
-    "title": "A former textile factory in Lithuania aims to become Europe’s largest tech campus",
-    "ai_summary": "• Tech Zity Vilnius has officially opened its first two buildings in a former textile factory, as Lithuania's startup scene produces bigger companies in need of room to grow.",
-    "student_angle": "",
-    "link": "https://techcrunch.com/2026/12/04/a-former-textile-factory-in-lithuania-aims-to-become-europes-largest-tech-campus/",
-    "published": "Fri, 04 Dec 2026 08:50:43 +0000",
-    "category": "Industry News",
-    "tags": ""
-  },
-  {
-    "source": "TechCrunch",
-    "title": "T. Rowe Price raises $880M for late-stage startups",
-    "ai_summary": "• T. Rowe Price, the 89-year-old firm best known for mutual funds, just raised about $880 million to buy into big startups like Anthropic and Databricks before they go public.",
-    "student_angle": "",
-    "link": "https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/",
-    "published": "Fri, 04 Dec 2026 00:38:56 +0000",
-    "category": "Industry News",
-    "tags": ""
-  },
-  {
-    "source": "TechCrunch",
-    "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
-    "ai_summary": "• Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive.",
-    "student_angle": "",
-    "link": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
-    "published": "Fri, 04 Dec 2026 00:35:52 +0000",
-    "category": "Industry News",
-    "tags": ""
-  },
-  {
-    "source": "TechCrunch",
-    "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
-    "ai_summary": "• The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution.",
-    "student_angle": "",
-    "link": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
-    "published": "Fri, 04 Dec 2026 00:14:12 +0000",
-    "category": "Industry News",
-    "tags": ""
+    "link": "https://www.theverge.com/entertainment/1050453/solitaire-games-2026",
+    "published": "2026-12-05T08:00:00-05:00",
+    "category": "Tech Trends",
+    "tags": "Product & PM"
   }
 ]
