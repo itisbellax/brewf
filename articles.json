@@ -1,202 +1,202 @@
 [
   {
     "source": "HackerNews",
+    "title": "Making open-source models reliable research assistants for mathematicians",
+    "ai_summary": "• Making open-source models reliable research assistants for mathematicians",
+    "student_angle": "",
+    "link": "https://hy.tencent.ai/research/hymath?langVersion=en",
+    "published": "Sun, 06 Dec 2026 16:04:41 +0000",
+    "category": "Industry News",
+    "tags": ""
+  },
+  {
+    "source": "HackerNews",
+    "title": "Cracking the cryptogram in a Zürich law firm's window",
+    "ai_summary": "• Cracking the cryptogram in a Zürich law firm's window",
+    "student_angle": "",
+    "link": "https://www.dogatekin.com/blog/zurich-cryptogram/",
+    "published": "Sun, 06 Dec 2026 16:20:37 +0000",
+    "category": "Industry News",
+    "tags": ""
+  },
+  {
+    "source": "HackerNews",
+    "title": "How fast can you break an elliptic curve?",
+    "ai_summary": "• How fast can you break an elliptic curve?",
+    "student_angle": "",
+    "link": "https://ecdlp.live/",
+    "published": "Sun, 06 Dec 2026 17:44:04 +0000",
+    "category": "Industry News",
+    "tags": ""
+  },
+  {
+    "source": "HackerNews",
+    "title": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
+    "ai_summary": "• Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
+    "student_angle": "",
+    "link": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
+    "published": "Sun, 06 Dec 2026 20:21:36 +0000",
+    "category": "Industry News",
+    "tags": ""
+  },
+  {
+    "source": "HackerNews",
+    "title": "Learnings from running an LLM honeypot network",
+    "ai_summary": "• Learnings from running an LLM honeypot network",
+    "student_angle": "",
+    "link": "https://vectoral.com/blog/llm-honeypot-network",
+    "published": "Sun, 06 Dec 2026 20:02:17 +0000",
+    "category": "Industry News",
+    "tags": ""
+  },
+  {
+    "source": "HackerNews",
+    "title": "Mt. Gox still hasn't finished paying creditors, 12 years on",
+    "ai_summary": "• Mt. Gox still hasn't finished paying creditors, 12 years on",
+    "student_angle": "",
+    "link": "https://blog.everstrike.io/mt-gox-repayment-timeline/",
+    "published": "Sun, 06 Dec 2026 14:28:54 +0000",
+    "category": "Industry News",
+    "tags": ""
+  },
+  {
+    "source": "HackerNews",
+    "title": "LLM UI Smells and How to Avoid Them",
+    "ai_summary": "• LLM UI Smells and How to Avoid Them",
+    "student_angle": "",
+    "link": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+    "published": "Sun, 06 Dec 2026 13:36:11 +0000",
+    "category": "Industry News",
+    "tags": ""
+  },
+  {
+    "source": "HackerNews",
+    "title": "Using Kindle Paperwhite first gen (5th gen) in 2026",
+    "ai_summary": "• Using Kindle Paperwhite first gen (5th gen) in 2026",
+    "student_angle": "",
+    "link": "https://issei.space/blog/kindle-paperwhite-5th-gen-2026/",
+    "published": "Sun, 06 Dec 2026 16:38:31 +0000",
+    "category": "Industry News",
+    "tags": ""
+  },
+  {
+    "source": "HackerNews",
+    "title": "Robotic Dog Designed to Scare Off Bears, Research Team in Akita, Japan",
+    "ai_summary": "• Robotic Dog Designed to Scare Off Bears, Research Team in Akita, Japan",
+    "student_angle": "",
+    "link": "https://japannews.yomiuri.co.jp/science-nature/technology/20261018-354306/",
+    "published": "Sun, 06 Dec 2026 18:38:33 +0000",
+    "category": "Industry News",
+    "tags": ""
+  },
+  {
+    "source": "HackerNews",
     "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
-    "ai_summary": "• OpenSSH natively supports hybrid post-quantum and classical digital signatures.\n• Combines ML-DSA 87 with ECDSA p384 for enhanced cryptographic security.\n• Protects against future quantum computing threats to current encryption standards.",
-    "student_angle": "Learn post-quantum cryptography to stay relevant in evolving security landscape.",
+    "ai_summary": "• OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
+    "student_angle": "",
     "link": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
     "published": "Sun, 06 Dec 2026 05:37:18 +0000",
-    "category": "Security",
-    "tags": "Security, Software Engineering"
-  },
-  {
-    "source": "HackerNews",
-    "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
-    "ai_summary": "• Introduces MAI Transcribe 2.5 as a significant advance in speech recognition capabilities.\n• Positions the model as the new frontier for accurate audio-to-text conversion.\n• Highlighted as a next-generation tool for processing spoken language data.",
-    "student_angle": "",
-    "link": "https://microsoft.ai/news/mai-transcribe-2-5/",
-    "published": "Sun, 06 Dec 2026 04:03:56 +0000",
-    "category": "Tech Trends",
-    "tags": "AI & ML"
-  },
-  {
-    "source": "HackerNews",
-    "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-    "ai_summary": "• Anthropic and OpenAI jointly issued a statement regarding recent advancements in cryptographic techniques.\n• The collaboration highlights shared industry interest in emerging security protocols and standards.\n• This move suggests coordinated efforts among major AI labs to address security challenges.",
-    "student_angle": "Study cryptographic fundamentals as AI security roles increase, but focus on core security skills for internships.",
-    "link": "https://www.anthropic.com/news/joint-statement-cryptography",
-    "published": "Sat, 05 Dec 2026 17:22:31 +0000",
     "category": "Industry News",
-    "tags": "Security, AI & ML"
+    "tags": ""
   },
   {
-    "source": "HackerNews",
-    "title": "Intel confirms Hyper-Threading flaw in several CPUs",
-    "ai_summary": "• Intel confirmed hardware flaw in Hyper-Threading affects certain CPU models.\n• Vulnerability leaks sensitive data, impacting cloud and server environments.\n• Patches are rolling out to mitigate information disclosure risks.",
-    "student_angle": "None",
-    "link": "https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m",
-    "published": "Sun, 06 Dec 2026 07:53:47 +0000",
+    "source": "TechCrunch",
+    "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+    "ai_summary": "• This was probably inevitable.",
+    "student_angle": "",
+    "link": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
+    "published": "Sun, 06 Dec 2026 21:03:40 +0000",
     "category": "Industry News",
-    "tags": "Security"
+    "tags": ""
   },
   {
-    "source": "HackerNews",
-    "title": "Minisign 2 Is Here",
-    "ai_summary": "• Minisign 2 releases with enhanced cryptographic security features.\n• Critical update for end-to-end signed archive integrity.\n• Addresses known vulnerabilities in previous iteration.",
+    "source": "TechCrunch",
+    "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+    "ai_summary": "• The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.",
     "student_angle": "",
-    "link": "https://00f.net/2026/12/04/minisign2/",
-    "published": "Sun, 06 Dec 2026 06:49:14 +0000",
-    "category": "Company Updates",
-    "tags": "Security"
-  },
-  {
-    "source": "HackerNews",
-    "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
-    "ai_summary": "• ESA's Gaia mission mapped two billion stars in the Milky Way and beyond.\n• The precise astrometric data reveals detailed galactic structure and stellar kinematics.\n• This catalog supports research on dark matter distribution and galactic evolution history.",
-    "student_angle": "",
-    "link": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
-    "published": "Sun, 06 Dec 2026 02:14:12 +0000",
+    "link": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+    "published": "Sun, 06 Dec 2026 20:29:22 +0000",
     "category": "Industry News",
-    "tags": "Data Science"
+    "tags": ""
   },
   {
-    "source": "HackerNews",
-    "title": "The bitter lesson for agent memory",
-    "ai_summary": "• Scaled approaches outperform handcrafted knowledge in long-term agent memory systems.\n• General-purpose learning beats specialized domain rules for robust agent performance.\n• Prioritize scalable data retention over manually curated context for better results.",
+    "source": "TechCrunch",
+    "title": "TechCrunch Mobility: Motional CEO on Zoox, AI, and Hyundai’s role in scaling robotaxis",
+    "ai_summary": "• Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.",
     "student_angle": "",
-    "link": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
-    "published": "Sun, 06 Dec 2026 00:06:28 +0000",
-    "category": "Tech Trends",
-    "tags": "AI & ML"
+    "link": "https://techcrunch.com/2026/12/06/techcrunch-mobility-motional-ceo-on-zoox-ai-and-hyundais-role-in-scaling-robotaxis/",
+    "published": "Sun, 06 Dec 2026 17:05:00 +0000",
+    "category": "Industry News",
+    "tags": ""
   },
   {
-    "source": "HackerNews",
-    "title": "The Busy Beaver Frontier (2020) [pdf]",
-    "ai_summary": "• Maps computability limits through optimal halting functions.\n• Demonstrates deep connections between proof theory and algorithmic complexity.\n• Highlights frontier challenges in automated theorem proving and logic.",
+    "source": "TechCrunch",
+    "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+    "ai_summary": "• Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”",
     "student_angle": "",
-    "link": "https://www.scottaaronson.com/papers/bb.pdf",
-    "published": "Fri, 04 Dec 2026 19:27:47 +0000",
-    "category": "Tech Trends",
-    "tags": "AI & ML"
+    "link": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+    "published": "Sun, 06 Dec 2026 16:32:36 +0000",
+    "category": "Industry News",
+    "tags": ""
   },
   {
-    "source": "HackerNews",
-    "title": "OpenBridge, a modern standard for industrial UIs",
-    "ai_summary": "• OpenBridge establishes a modern, open standard for consistent industrial user interfaces.\n• Aimed at simplifying HMI setup across diverse industrial hardware and systems.\n• Promotes interoperability and reduces vendor lock-in in industrial software applications.",
-    "student_angle": "Learn it if pursuing IIoT roles; niche but valuable for modern factory automation.",
-    "link": "https://www.openbridge.no",
-    "published": "Sat, 05 Dec 2026 21:31:51 +0000",
-    "category": "Tech Trends",
-    "tags": "Software Engineering"
-  },
-  {
-    "source": "HackerNews",
-    "title": "The need for at least a third mobile OS option",
-    "ai_summary": "• Mobile market dominance by iOS and Android limits consumer choice and innovation.\n• A third viable OS option could break the duopoly and encourage competitive features.\n• Developers benefit from diverse platforms, reducing reliance on single vendor ecosystems.",
+    "source": "TechCrunch",
+    "title": "Done obsessing over Spotify Wrapped? Meet the copycats",
+    "ai_summary": "• Once you're done obsessing over Spotify Wrapped 2026, and that mysterious audio twin of yours, here are other copycats to check out.",
     "student_angle": "",
-    "link": "https://blog.ovalerio.net/archives/3359",
-    "published": "Sat, 05 Dec 2026 19:30:07 +0000",
-    "category": "Tech Trends",
-    "tags": "Software Engineering"
+    "link": "https://techcrunch.com/2026/12/06/done-obsessing-over-spotify-wrapped-meet-the-copycats/",
+    "published": "Sun, 06 Dec 2026 16:00:00 +0000",
+    "category": "Industry News",
+    "tags": ""
   },
   {
     "source": "TechCrunch",
     "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
-    "ai_summary": "• OpenAI and Anthropic issued a joint statement about recent cryptography vulnerabilities.\n• The joint statement asserts these specific cryptographic issues are not an immediate threat.\n• Recent research findings reportedly caused concern among federal security agencies.",
+    "ai_summary": "• OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
     "student_angle": "",
     "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
     "published": "Sat, 05 Dec 2026 20:22:40 +0000",
     "category": "Industry News",
-    "tags": "AI & ML, Security"
+    "tags": ""
   },
   {
     "source": "TechCrunch",
     "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
-    "ai_summary": "• YouTube pauses payouts for fully AI-generated tracks to maintain human creator standards.\n• The platform avoids a blanket ban on AI music, offering a middle-ground approach.\n• This move signals stricter enforcement against low-effort, high-volume automated content farming.",
-    "student_angle": "MONITOR updates; AI content moderation roles are emerging, though few entry-level positions exist directly in policy enforcement.",
+    "ai_summary": "• YouTube stopped short of removing or fully demonetizing AI-generated music.",
+    "student_angle": "",
     "link": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
     "published": "Sat, 05 Dec 2026 18:51:03 +0000",
-    "category": "Company Updates",
-    "tags": "AI & ML, Product & PM"
+    "category": "Industry News",
+    "tags": ""
   },
   {
     "source": "TechCrunch",
     "title": "XGIMI Elfin Flip 4K projector review: Impressive  picture quality in a compact package",
-    "ai_summary": "• XGIMI Elfin Flip 4K offers impressive picture quality in a compact design.\n• Device is more affordable than most other 4K triple-laser projector options.\n• Positioned as an entry-level option for consumers new to laser projection tech.",
+    "ai_summary": "• The Elfin Flip 4K is cheaper than most 4K triple-laser projectors, which I think makes it a great option for those just getting started with laser projectors.",
     "student_angle": "",
     "link": "https://techcrunch.com/2026/12/05/xgimi-elfin-flip-4k-projector-review-impressive-picture-quality-in-a-compact-package/",
     "published": "Sat, 05 Dec 2026 17:00:00 +0000",
-    "category": "Company Updates",
-    "tags": "Product & PM"
+    "category": "Industry News",
+    "tags": ""
   },
   {
     "source": "TechCrunch",
     "title": "Jensen Huang does not recall",
-    "ai_summary": "• Jensen Huang’s congressional testimony featured 138 instances of “I do not recall.”\n• The Nvidia CEO also stated “I don’t know” 122 times during proceedings.\n• The closed-door session raised questions about executive transparency regarding AI usage.",
+    "ai_summary": "• Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
     "student_angle": "",
     "link": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
     "published": "Sat, 05 Dec 2026 16:45:11 +0000",
     "category": "Industry News",
-    "tags": "AI & ML"
+    "tags": ""
   },
   {
     "source": "TechCrunch",
     "title": "Pebble’s $75 ring puts AI agents at your fingertips",
-    "ai_summary": "• Pebble launches Index 01 ring with AI agent capabilities.\n• Device offers useful note-taking and reminders without relying on AI.\n• Hardware focuses on wearability and seamless agent interaction integration.",
+    "ai_summary": "• Pebble's Index 01 can take good notes and reminders, even if you don't use AI.",
     "student_angle": "",
     "link": "https://techcrunch.com/2026/12/05/pebbles-75-ring-puts-ai-agents-at-your-fingertips/",
     "published": "Sat, 05 Dec 2026 16:15:00 +0000",
-    "category": "Tech Trends",
-    "tags": "AI & ML, Software Engineering"
-  },
-  {
-    "source": "TechCrunch",
-    "title": "8 more iPhone Duo apps that put its foldable screen to good use",
-    "ai_summary": "• 400,000 apps are now optimized for the iPhone Duo's foldable screen.\n• Indie developers are creating innovative features specifically for the dual-display layout.\n• The article highlights eight specific apps maximizing the new hardware's capabilities.",
-    "student_angle": "",
-    "link": "https://techcrunch.com/2026/12/05/8-more-iphone-duo-apps-that-put-its-foldable-screen-to-good-use/",
-    "published": "Sat, 05 Dec 2026 15:18:36 +0000",
-    "category": "Tech Trends",
-    "tags": "Software Engineering"
-  },
-  {
-    "source": "The Verge",
-    "title": "Framework’s Laptop 12 is still flawed but it’s more fun with Linux",
-    "ai_summary": "• Framework Laptop 12 remains flawed but offers superior fun with Linux.\n• Windows 11 oversaturation is reduced by switching to open-source systems.\n• Modular hardware design supports easy repairs and user upgrades.",
-    "student_angle": "Understanding embedded Linux is valuable for hardware-adjacent internship opportunities.",
-    "link": "https://www.theverge.com/tech/1050996/framework-laptop-12-fedora-linux-intel-wildcat-lake-8gb-review",
-    "published": "2026-12-06T09:00:00-05:00",
-    "category": "Tech Trends",
-    "tags": "Software Engineering"
-  },
-  {
-    "source": "The Verge",
-    "title": "There are too many yearly app recaps",
-    "ai_summary": "• Year-end app recap trends originated outside Spotify, challenging common industry assumptions.\n• Editorial analysis questions the saturation and cultural impact of annual engagement metrics.\n• Newsletter format focuses on breaking down essential tech stories for subscribers.",
-    "student_angle": "",
-    "link": "https://www.theverge.com/column/1050556/year-recaps-spotify-apple-dunkin-too-many",
-    "published": "2026-12-06T08:00:00-05:00",
-    "category": "Tech Trends",
-    "tags": "Product & PM"
-  },
-  {
-    "source": "The Verge",
-    "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
-    "ai_summary": "• Pioneer Works faced severe backlash for hosting a Palantir holiday party.\n• Resident artists, including DJ Haram, publicly condemned the venue's decision.\n• The venue canceled a literary festival and issued a public apology.",
-    "student_angle": "",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
-    "published": "2026-12-05T17:46:47-05:00",
-    "category": "Company Updates",
-    "tags": "Security"
-  },
-  {
-    "source": "The Verge",
-    "title": "Yo, one of the most pointless apps ever, is back",
-    "ai_summary": "• The minimalist \"Yo\" app returns a decade after its original shutdown and obscurity.\n• It originally allowed users to send only the word \"yo\" to friends.\n• The article notes the app eventually added minor features before disappearing.",
-    "student_angle": "",
-    "link": "https://www.theverge.com/tech/1050940/yo-social-app-back",
-    "published": "2026-12-05T15:55:57-05:00",
-    "category": "Company Updates",
-    "tags": "Product & PM"
+    "category": "Industry News",
+    "tags": ""
   }
 ]
