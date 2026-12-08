@@ -1,202 +1,202 @@
 [
   {
     "source": "HackerNews",
-    "title": "RCE Exploit in TeamViewer",
-    "ai_summary": "• Critical RCE vulnerability discovered in TeamViewer allows unauthorized remote code execution.\n• Attackers can exploit the flaw to bypass security controls on affected systems.\n• Urgent patch is recommended to prevent potential compromise of sensitive corporate data.",
-    "student_angle": "Highlights the critical importance of understanding software security during your internship search.",
-    "link": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
-    "published": "Mon, 07 Dec 2026 11:35:17 +0000",
-    "category": "Tech Trends",
-    "tags": "Security"
-  },
-  {
-    "source": "HackerNews",
-    "title": "No Internet, No Problem: LoRa for an Off-Grid Alpine Hut",
-    "ai_summary": "• LoRa enables reliable communication in remote alpine areas without standard cellular infrastructure coverage.\n• The solution connects off-grid huts, demonstrating low-power wide-area network capabilities for IoT.\n• This approach highlights practical applications of LPWAN for connectivity in harsh, isolated environments.",
-    "student_angle": "Learn LoRa and embedded systems; it’s a niche but valuable skill for IoT roles.",
-    "link": "https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/",
-    "published": "Mon, 07 Dec 2026 10:46:20 +0000",
-    "category": "Tech Trends",
-    "tags": "Cloud & DevOps"
-  },
-  {
-    "source": "HackerNews",
-    "title": "The smooth 4D Poincaré conjecture is false",
-    "ai_summary": "• Smooth 4D Poincaré conjecture proven false.\n• Highlights topological differences between dimensions 4 and others.\n• Significant breakthrough in algebraic topology research.",
+    "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
+    "ai_summary": "• Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
     "student_angle": "",
-    "link": "https://kim-em.github.io/blog/2026-12-5-the-smooth-4d-poincar-conjecture-is-apparently-false/",
-    "published": "Mon, 07 Dec 2026 11:53:21 +0000",
-    "category": "Tech Trends",
-    "tags": "Data Science"
-  },
-  {
-    "source": "HackerNews",
-    "title": "Android 17 running in a browser tab on Linux compiled to WebAssembly (unkernel)",
-    "ai_summary": "• Android 17 operates within a browser tab on Linux using WebAssembly.\n• The unkernel project compiles the Android OS to run efficiently in web environments.\n• This approach eliminates the need for traditional virtual machines or hypervisors.",
-    "student_angle": "Learn WebAssembly; it bridges systems programming and web development, adding valuable portability skills to your resume.",
-    "link": "https://wasmdroid.dev/",
-    "published": "Mon, 07 Dec 2026 09:06:27 +0000",
-    "category": "Tech Trends",
-    "tags": "Software Engineering, Cloud & DevOps"
-  },
-  {
-    "source": "HackerNews",
-    "title": "Tesla, SpaceX Call Off Merger Talks",
-    "ai_summary": "• Tesla and SpaceX have officially terminated their merger discussions.\n• Both companies will remain separate independent entities.\n• No immediate operational changes are expected for employees.",
-    "student_angle": "",
-    "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-07-2026/card/tesla-spacex-call-off-merger-talks-ZLBQIjMhclrcAMynQJPV",
-    "published": "Mon, 07 Dec 2026 12:18:03 +0000",
-    "category": "Company Updates",
-    "tags": "Product & PM"
-  },
-  {
-    "source": "HackerNews",
-    "title": "FreeCAD 26.3 released, moving to three releases a year",
-    "ai_summary": "• FreeCAD 26.3 is now available to the public.\n• Release cadence shifts from annual to three releases per year.\n• This change aims to deliver features and fixes more frequently.",
-    "student_angle": "",
-    "link": "https://github.com/FreeCAD/FreeCAD/releases/tag/26.3",
-    "published": "Mon, 07 Dec 2026 03:31:52 +0000",
+    "link": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
+    "published": "Mon, 07 Dec 2026 21:06:26 +0000",
     "category": "Industry News",
-    "tags": "Software Engineering"
+    "tags": ""
   },
   {
     "source": "HackerNews",
-    "title": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
-    "ai_summary": "• Reveals how AI leverages sub-n-log-n multiplication for faster large-scale matrix operations.\n• Highlights advanced algorithmic optimizations critical for high-performance neural network training.\n• Demonstrates the intersection of theoretical number theory and practical deep learning infrastructure.",
-    "student_angle": "Learn optimization techniques; understanding low-level math boosts your edge in high-performance ML system design.",
-    "link": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
-    "published": "Mon, 07 Dec 2026 07:08:03 +0000",
-    "category": "Tech Trends",
-    "tags": "AI & ML, Data Science"
-  },
-  {
-    "source": "HackerNews",
-    "title": "So all software is free as in money now?",
-    "ai_summary": "• Discusses whether modern software distribution has shifted entirely to free pricing models.\n• Explores the distinction between open-source costs and traditional commercial licensing.\n• Analyzes the economic viability of business models where core software is free.",
+    "title": "Thank You HN: Six Years of Mathematics",
+    "ai_summary": "• Thank You HN: Six Years of Mathematics",
     "student_angle": "",
-    "link": "https://matduggan.com/so-all-software-is-free-as-in-money-now/",
-    "published": "Mon, 07 Dec 2026 08:43:46 +0000",
-    "category": "Tech Trends",
-    "tags": "Software Engineering"
-  },
-  {
-    "source": "HackerNews",
-    "title": "Show HN: Low-Poly Version of Helsinki",
-    "ai_summary": "• Showcase of low-poly 3D modeling applied to real-world city geography.\n• Demonstrates skill in efficient geometry optimization for web-based graphics applications.\n• Part of Hacker News culture where independent developers share creative technical projects.",
-    "student_angle": "None",
-    "link": "https://helsinki.catjam.fi/",
-    "published": "Mon, 07 Dec 2026 09:06:16 +0000",
-    "category": "Tech Trends",
-    "tags": "Software Engineering"
-  },
-  {
-    "source": "HackerNews",
-    "title": "NSA weighing restrictions on AI-powered cryptography work",
-    "ai_summary": "• NSA is considering new regulations for AI-driven cryptographic methods.\n• This signals a tightening of security standards for machine learning tools.\n• Future AI systems may require stricter oversight for cryptography tasks.",
-    "student_angle": "Learn secure coding for AI models, as this niche is gaining regulatory and industry attention.",
-    "link": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
-    "published": "Sun, 06 Dec 2026 20:29:13 +0000",
-    "category": "Tech Trends",
-    "tags": "AI & ML, Security"
-  },
-  {
-    "source": "TechCrunch",
-    "title": "QIZ Security raises $19 million Series A, promising better encryption in a time of cyber anxiety",
-    "ai_summary": "• QIZ Security raised $19 million in Series A funding.\n• The company focuses on enhancing online encryption security.\n• This investment aims to address growing cyber anxiety.",
-    "student_angle": "Yes, worth applying to well-funded security companies offering modern encryption roles.",
-    "link": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/",
-    "published": "Mon, 07 Dec 2026 13:00:00 +0000",
-    "category": "Company Updates",
-    "tags": "Security"
-  },
-  {
-    "source": "TechCrunch",
-    "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
-    "ai_summary": "• Anything shuts down its AI app builder one year post-launch.\n• The startup previously secured a $100 million valuation from investors.\n• Customers are advised to migrate their work to rival Replit.",
-    "student_angle": "",
-    "link": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
-    "published": "Sun, 06 Dec 2026 21:42:49 +0000",
-    "category": "Company Updates",
-    "tags": "AI & ML, Product & PM"
-  },
-  {
-    "source": "TechCrunch",
-    "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
-    "ai_summary": "• SNL mocks Jensen Huang’s Senate hearings with a satirical sketch.\n• Highlights the intense bipartisan reaction to Nvidia’s executive testimony.\n• Reflects the significant political and cultural footprint of AI leaders.",
-    "student_angle": "",
-    "link": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
-    "published": "Sun, 06 Dec 2026 21:03:40 +0000",
-    "category": "Company Updates",
-    "tags": "AI & ML"
-  },
-  {
-    "source": "TechCrunch",
-    "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
-    "ai_summary": "• U.S. Attorney General Todd Blanche defended Nvidia against alleged criminal misconduct.\n• Blanche appeared on multiple Sunday news programs to address recent government scrutiny.\n• The AG stated Nvidia did not commit any crimes according to available evidence.",
-    "student_angle": "None",
-    "link": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
-    "published": "Sun, 06 Dec 2026 20:29:22 +0000",
+    "link": "https://news.ycombinator.com/item?id=50798828",
+    "published": "Mon, 07 Dec 2026 18:46:09 +0000",
     "category": "Industry News",
-    "tags": "AI & ML"
+    "tags": ""
   },
   {
-    "source": "TechCrunch",
-    "title": "TechCrunch Mobility: Motional CEO on Zoox, AI, and Hyundai’s role in scaling robotaxis",
-    "ai_summary": "• Motional CEO discusses strategic differences between Motional, Zoox, and other autonomous vehicle competitors.\n• AI advancements significantly accelerate the timeline for safe, large-scale deployment of robotaxis.\n• Hyundai leverages its global manufacturing scale and resources to support Motional's commercialization efforts.",
+    "source": "HackerNews",
+    "title": "Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'",
+    "ai_summary": "• Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'",
     "student_angle": "",
-    "link": "https://techcrunch.com/2026/12/06/techcrunch-mobility-motional-ceo-on-zoox-ai-and-hyundais-role-in-scaling-robotaxis/",
-    "published": "Sun, 06 Dec 2026 17:05:00 +0000",
+    "link": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/",
+    "published": "Tue, 08 Dec 2026 01:43:08 +0000",
     "category": "Industry News",
-    "tags": "AI & ML, Product & PM"
+    "tags": ""
   },
   {
-    "source": "TechCrunch",
-    "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
-    "ai_summary": "• Pangram CEO admits AI text detectors are not infallible.\n• Treats AI detection tools as fallible rather than absolute truth.\n• Highlights limitations in current automated academic integrity systems.",
+    "source": "HackerNews",
+    "title": "Neural Deformable Optimizer: a learned iterative solver for cloth simulation",
+    "ai_summary": "• Neural Deformable Optimizer: a learned iterative solver for cloth simulation",
     "student_angle": "",
-    "link": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
-    "published": "Sun, 06 Dec 2026 16:32:36 +0000",
-    "category": "Tech Trends",
-    "tags": "AI & ML"
+    "link": "https://zhoujingyu.com/nedo/",
+    "published": "Tue, 08 Dec 2026 02:03:23 +0000",
+    "category": "Industry News",
+    "tags": ""
+  },
+  {
+    "source": "HackerNews",
+    "title": "21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6 packets",
+    "ai_summary": "• 21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6 packets",
+    "student_angle": "",
+    "link": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/",
+    "published": "Mon, 07 Dec 2026 21:20:41 +0000",
+    "category": "Industry News",
+    "tags": ""
+  },
+  {
+    "source": "HackerNews",
+    "title": "Ask HN: Is Learning a Waste of Time?",
+    "ai_summary": "• Ask HN: Is Learning a Waste of Time?",
+    "student_angle": "",
+    "link": "https://news.ycombinator.com/item?id=50797973",
+    "published": "Mon, 07 Dec 2026 17:37:36 +0000",
+    "category": "Industry News",
+    "tags": ""
+  },
+  {
+    "source": "HackerNews",
+    "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
+    "ai_summary": "• Cohere Transcribe 2: Open-Weight Speech Recognition",
+    "student_angle": "",
+    "link": "https://cohere.com/blog/transcribe-2",
+    "published": "Mon, 07 Dec 2026 19:49:54 +0000",
+    "category": "Industry News",
+    "tags": ""
+  },
+  {
+    "source": "HackerNews",
+    "title": "They are vibecoding in the field",
+    "ai_summary": "• They are vibecoding in the field",
+    "student_angle": "",
+    "link": "https://fig.blue/posts/they-are-vibecoding-in-the-field/",
+    "published": "Mon, 07 Dec 2026 17:00:54 +0000",
+    "category": "Industry News",
+    "tags": ""
+  },
+  {
+    "source": "HackerNews",
+    "title": "Beyond the Theorem Economy",
+    "ai_summary": "• Beyond the Theorem Economy",
+    "student_angle": "",
+    "link": "https://davidbessis.substack.com/p/beyond-the-theorem-economy",
+    "published": "Mon, 07 Dec 2026 23:56:19 +0000",
+    "category": "Industry News",
+    "tags": ""
+  },
+  {
+    "source": "HackerNews",
+    "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
+    "ai_summary": "• Ask HN: Is AI \"Skill\" Irrelevant?",
+    "student_angle": "",
+    "link": "https://news.ycombinator.com/item?id=50796504",
+    "published": "Mon, 07 Dec 2026 15:39:06 +0000",
+    "category": "Industry News",
+    "tags": ""
   },
   {
     "source": "TechCrunch",
-    "title": "Done obsessing over Spotify Wrapped? Meet the copycats",
-    "ai_summary": "• Spotify Wrapped 2026 inspires various competitors to launch their own personalized data visualization features.\n• Users are encouraged to explore alternative platforms offering similar year-end listening and usage summaries.\n• The article highlights how personalized data products have become a major retention strategy for streaming apps.",
-    "student_angle": "NICHE product roles are competitive, so focus on building strong case studies showcasing data-driven design skills.",
-    "link": "https://techcrunch.com/2026/12/06/done-obsessing-over-spotify-wrapped-meet-the-copycats/",
-    "published": "Sun, 06 Dec 2026 16:00:00 +0000",
-    "category": "Tech Trends",
-    "tags": "Product & PM"
+    "title": "Instinct and DoorDash team up for agent-led deliveries",
+    "ai_summary": "• Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery.",
+    "student_angle": "",
+    "link": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+    "published": "Mon, 07 Dec 2026 23:21:34 +0000",
+    "category": "Industry News",
+    "tags": ""
+  },
+  {
+    "source": "TechCrunch",
+    "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+    "ai_summary": "• DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.",
+    "student_angle": "",
+    "link": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+    "published": "Mon, 07 Dec 2026 21:23:35 +0000",
+    "category": "Industry News",
+    "tags": ""
+  },
+  {
+    "source": "TechCrunch",
+    "title": "Suno wants to redefine what counts as AI-generated music with new label",
+    "ai_summary": "• The new label doesn't indicate that there was no or minimal use of AI in the creation process.",
+    "student_angle": "",
+    "link": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
+    "published": "Mon, 07 Dec 2026 20:00:00 +0000",
+    "category": "Industry News",
+    "tags": ""
+  },
+  {
+    "source": "TechCrunch",
+    "title": "Meet the quantum diamond microscope — it could soon peer inside your brain",
+    "ai_summary": "• Lucid Matter is developing a quantum diamond microscope capable of detecting electrical signals inside the brain with unprecedented speed.",
+    "student_angle": "",
+    "link": "https://techcrunch.com/2026/12/07/meet-the-quantum-diamond-microscope-it-could-soon-peer-inside-your-brain/",
+    "published": "Mon, 07 Dec 2026 19:56:22 +0000",
+    "category": "Industry News",
+    "tags": ""
+  },
+  {
+    "source": "TechCrunch",
+    "title": "Wing and DoorDash ramp up as drone delivery goes mainstream",
+    "ai_summary": "• Alphabet-owned Wing and DoorDash are expanding their drone delivery partnership once again — this time announcing plans to launch in 50 communities across 10 major U.S. metropolitan areas in 2027.",
+    "student_angle": "",
+    "link": "https://techcrunch.com/2026/12/07/wing-and-doordash-ramp-up-as-drone-delivery-goes-mainstream/",
+    "published": "Mon, 07 Dec 2026 18:39:09 +0000",
+    "category": "Industry News",
+    "tags": ""
+  },
+  {
+    "source": "TechCrunch",
+    "title": "Bezos’ Blue Origin raises $10B from a who’s who of Silicon Valley and Wall Street",
+    "ai_summary": "• This is the first external round for Blue Origin that included lead backers Jeff Bezos and Coatue and included Nvidia, OpenAI, and major investment banks and venture firms.",
+    "student_angle": "",
+    "link": "https://techcrunch.com/2026/12/07/bezos-blue-origin-raises-10b-from-a-whos-who-of-silicon-valley-and-wall-street/",
+    "published": "Mon, 07 Dec 2026 18:37:57 +0000",
+    "category": "Industry News",
+    "tags": ""
+  },
+  {
+    "source": "TechCrunch",
+    "title": "The plummeting price of bitcoin has put Trump Media in a difficult spot",
+    "ai_summary": "• TMTG borrowed $450 million from Coinbase and Blockchain.com earlier this year, backed by the company's bitcoin stockpile. Now the price of bitcoin has fallen far enough to trigger a margin call — essentially forcing TMTG to pay up.",
+    "student_angle": "",
+    "link": "https://techcrunch.com/2026/12/07/the-plummeting-price-of-bitcoin-has-put-trump-media-in-a-difficult-spot/",
+    "published": "Mon, 07 Dec 2026 17:00:03 +0000",
+    "category": "Industry News",
+    "tags": ""
+  },
+  {
+    "source": "TechCrunch",
+    "title": "Reddit tightens teens’ access to chat, mature content, and more",
+    "ai_summary": "• The social platform is disabling teens' access to public profiles and followers and will now only allow teens to initiate chat requests and prevent them from receiving requests from other users.",
+    "student_angle": "",
+    "link": "https://techcrunch.com/2026/12/07/reddit-tightens-teens-access-to-certain-features-and-mature-content/",
+    "published": "Mon, 07 Dec 2026 17:00:00 +0000",
+    "category": "Industry News",
+    "tags": ""
+  },
+  {
+    "source": "TechCrunch",
+    "title": "Kindle books are getting their own version of a director’s commentary with ‘Author Notes’",
+    "ai_summary": "• Colleen Hoover is among the authors embracing Kindle’s new Author Notes feature, which offers readers insights into their favorite books.",
+    "student_angle": "",
+    "link": "https://techcrunch.com/2026/12/07/kindle-books-are-getting-their-own-version-of-a-directors-commentary-with-author-notes/",
+    "published": "Mon, 07 Dec 2026 16:46:51 +0000",
+    "category": "Industry News",
+    "tags": ""
   },
   {
     "source": "The Verge",
-    "title": "The New York Times is buying Letterboxd for $330 million",
-    "ai_summary": "• NYT acquires Letterboxd for $330 million, keeping the platform free for users.\n• Letterboxd operates as a standalone entity with its existing leadership team retained.\n• The deal integrates social film tracking into the major media company’s portfolio.",
+    "title": "Lego is beginning to ship 3D-printed parts, like this working clock gearbox",
+    "ai_summary": "• The Lego Smart Brick might not be the true technological marvel that The Lego Group's rolling out this year. The company's beginning to produce new Lego bricks that contain tiny working mechanisms - by 3D-printing them out of plastic reportedly fused together with lasers! Today it revealed the third 3D-printed element it's ever shipped at [&#8230;]",
     "student_angle": "",
-    "link": "https://www.theverge.com/entertainment/1051175/new-york-times-letterboxd-acquisition",
-    "published": "2026-12-07T08:38:39-05:00",
+    "link": "https://www.theverge.com/gadgets/1051747/lego-is-beginning-to-ship-3d-printed-parts-like-this-working-clock-gearbox",
+    "published": "2026-12-07T19:40:03-05:00",
     "category": "Industry News",
-    "tags": "Product & PM"
-  },
-  {
-    "source": "The Verge",
-    "title": "Wing and DoorDash are expanding drone delivery to seven new cities in 2027",
-    "ai_summary": "• Wing and DoorDash expand drone delivery to seven new cities in 2027.\n• Operations scale to 50 communities across 10 major metro areas.\n• New cities include Houston, Detroit, Phoenix, and Philadelphia.",
-    "student_angle": "",
-    "link": "https://www.theverge.com/tech/1051170/wing-doordash-drone-delivery-expansion-2027-cities",
-    "published": "2026-12-07T08:36:48-05:00",
-    "category": "Company Updates",
-    "tags": "Product & PM"
-  },
-  {
-    "source": "The Verge",
-    "title": "2026 was the make-or-break year for foldable phones",
-    "ai_summary": "• Foldable phones matured significantly in 2026, changing shape and potentially going mainstream due to Apple entry.\n• Apple's arrival was the primary catalyst for the market's stability and widespread consumer adoption shift.\n• Long-term dominance remains uncertain, but 2026 marks the definitive turning point for form factors.",
-    "student_angle": "Hardware-focused internships are growing as foldables mature, but core software engineering roles remain essential regardless of device shape.",
-    "link": "https://www.theverge.com/tech/1043295/foldable-phones-changed-iphone-duo-passport-2026",
-    "published": "2026-12-07T08:00:00-05:00",
-    "category": "Tech Trends",
-    "tags": "Product & PM"
+    "tags": ""
   }
 ]
