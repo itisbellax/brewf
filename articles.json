@@ -1,202 +1,202 @@
 [
   {
     "source": "HackerNews",
-    "title": "HashiCorp Has Been Breached",
-    "ai_summary": "• HashiCorp suffers a breach involving unauthorized access to corporate accounts and systems.\n• The incident highlights risks in supply chain security for critical infrastructure tools.\n• Company investigates scope of data compromise and notifies affected customers.",
-    "student_angle": "Heightens demand for security-focused internships; security skills become crucial for cloud infrastructure roles.",
-    "link": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
-    "published": "Tue, 08 Dec 2026 12:57:15 +0000",
-    "category": "Security",
-    "tags": "Security, Cloud & DevOps"
-  },
-  {
-    "source": "HackerNews",
-    "title": "Ten years ago I asked HN for help",
-    "ai_summary": "• A ten-year retrospective on seeking career assistance via Hacker News.\n• Highlights the long-term community support available for junior developers.\n• Serves as a historical anecdote on tech career navigation strategies.",
+    "title": "After the Lead Detonation in Iowa",
+    "ai_summary": "• After the Lead Detonation in Iowa",
     "student_angle": "",
-    "link": "https://news.ycombinator.com/item?id=50805617",
-    "published": "Tue, 08 Dec 2026 08:17:34 +0000",
+    "link": "https://www.science.org/content/blog-post/after-lead-detonation-iowa",
+    "published": "Tue, 08 Dec 2026 20:58:32 +0000",
     "category": "Industry News",
-    "tags": "Software Engineering"
+    "tags": ""
   },
   {
     "source": "HackerNews",
-    "title": "'War Thunder' Forum, Famous for Leaking Government Secrets, Is Shutting Down",
-    "ai_summary": "• War Thunder forum shuts down after history of leaking sensitive government secrets.\n• Closure marks the end of a controversial platform known for data breaches.\n• Developers may lose access to community resources and code discussions.",
+    "title": "Nano Banana 3",
+    "ai_summary": "• Nano Banana 3",
     "student_angle": "",
-    "link": "https://warthunder.com/en/news/10366-the-war-thunder-forum-closure-en",
-    "published": "Tue, 08 Dec 2026 12:29:24 +0000",
-    "category": "Company Updates",
-    "tags": "Security"
-  },
-  {
-    "source": "HackerNews",
-    "title": "Thank You HN: Six Years of Mathematics",
-    "ai_summary": "• Reflective look at six years of mathematical study and its impact.\n• Gratitude expressed towards the Hacker News community over the decade.\n• Narrative on balancing rigorous mathematics with technical career development.",
-    "student_angle": "",
-    "link": "https://news.ycombinator.com/item?id=50798828",
-    "published": "Mon, 07 Dec 2026 18:46:09 +0000",
+    "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+    "published": "Tue, 08 Dec 2026 17:03:55 +0000",
     "category": "Industry News",
-    "tags": "Software Engineering"
+    "tags": ""
   },
   {
     "source": "HackerNews",
-    "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
-    "ai_summary": "• Linux kernels 4.11+ suffer critical TCP hijacking vulnerability.\n• Unprivileged users can exploit this to capture network traffic.\n• Requires specific kernel versions for successful port hijacking.",
+    "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+    "ai_summary": "• Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
     "student_angle": "",
-    "link": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
-    "published": "Mon, 07 Dec 2026 21:06:26 +0000",
-    "category": "Tech Trends",
-    "tags": "Security"
+    "link": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+    "published": "Tue, 08 Dec 2026 19:57:30 +0000",
+    "category": "Industry News",
+    "tags": ""
   },
   {
     "source": "HackerNews",
-    "title": "Ask HN: Is learning a waste of time?",
-    "ai_summary": "• Discusses the practicality of continuous learning in the tech industry.\n• Addresses common student anxieties about skill acquisition versus job results.\n• Emphasizes that skill development is not inherently a waste.",
-    "student_angle": "Persistent skill development remains essential for securing competitive internship roles.",
-    "link": "https://news.ycombinator.com/item?id=50797973",
-    "published": "Mon, 07 Dec 2026 17:37:36 +0000",
+    "title": "Vega",
+    "ai_summary": "• Vega",
+    "student_angle": "",
+    "link": "https://www.nianticspatial.com/blog/vega",
+    "published": "Tue, 08 Dec 2026 19:19:10 +0000",
     "category": "Industry News",
-    "tags": "Software Engineering"
+    "tags": ""
   },
   {
     "source": "HackerNews",
-    "title": "Jeveration: A frozen vision-language model –> 512 px image as one decision",
-    "ai_summary": "• Jeveration uses a frozen vision-language model to generate images.\n• The model produces a 512-pixel image in a single decision step.\n• This approach freezes parameters, eliminating the need for fine-tuning the backbone.",
-    "student_angle": "Learn this architecture; it represents critical trends in efficient inference and frozen-backbone adaptation.",
-    "link": "https://carol-lyh.github.io/Jeveration/",
-    "published": "Tue, 08 Dec 2026 07:54:20 +0000",
-    "category": "Tech Trends",
-    "tags": "AI & ML"
+    "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+    "ai_summary": "• On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+    "student_angle": "",
+    "link": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+    "published": "Tue, 08 Dec 2026 14:48:53 +0000",
+    "category": "Industry News",
+    "tags": ""
   },
   {
     "source": "HackerNews",
-    "title": "QuestDB (YC S20) Is Hiring a Core Database Engineer",
-    "ai_summary": "• QuestDB, a YC S20 database startup, is actively recruiting.\n• They seek a Core Database Engineer for their team.\n• The opportunity involves building high-performance data infrastructure.",
-    "student_angle": "Worth applying to for a full-time role, but not an internship.",
-    "link": "https://questdb.com/careers/core-database-engineer/",
-    "published": "Tue, 08 Dec 2026 12:02:17 +0000",
-    "category": "Company Updates",
-    "tags": "Software Engineering, Data Science"
+    "title": "State of AI, 2026",
+    "ai_summary": "• State of AI, 2026",
+    "student_angle": "",
+    "link": "https://openrouter.ai/state-of-ai/2026",
+    "published": "Tue, 08 Dec 2026 17:00:16 +0000",
+    "category": "Industry News",
+    "tags": ""
   },
   {
     "source": "HackerNews",
-    "title": "Nvidia legal chief distances himself from customer vetting over smuggling",
-    "ai_summary": "• Nvidia legal chief downplays involvement in customer vetting processes.\n• Comment addresses concerns regarding export control and smuggling risks.\n• Issue highlights complex compliance challenges in global tech hardware sales.",
+    "title": "The New Autodidacts",
+    "ai_summary": "• The New Autodidacts",
     "student_angle": "",
-    "link": "https://www.ft.com/content/6be18d8a-aa05-40f9-9189-b0620d50e2af",
-    "published": "Tue, 08 Dec 2026 12:56:20 +0000",
-    "category": "Company Updates",
-    "tags": "AI & ML, Security"
+    "link": "https://yalereview.org/article/charlie-tyson-new-autodidacts",
+    "published": "Tue, 08 Dec 2026 05:33:10 +0000",
+    "category": "Industry News",
+    "tags": ""
   },
   {
     "source": "HackerNews",
-    "title": "Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'",
-    "ai_summary": "• Allstate CEO claims widespread tech outage was intentional and necessary for business operations.\n• The incident highlights potential trade-offs between system availability and internal corporate objectives.\n• This event raises questions about risk management and system resilience in major tech providers.",
+    "title": "Life has seven secrets but I can only remember one at a time",
+    "ai_summary": "• Life has seven secrets but I can only remember one at a time",
     "student_angle": "",
-    "link": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/",
-    "published": "Tue, 08 Dec 2026 01:43:08 +0000",
+    "link": "https://www.experimental-history.com/p/life-has-seven-secrets-but-i-can",
+    "published": "Tue, 08 Dec 2026 16:36:12 +0000",
     "category": "Industry News",
-    "tags": "Cloud & DevOps, Product & PM"
+    "tags": ""
   },
   {
-    "source": "TechCrunch",
-    "title": "Grubhub co-founder’s AI-native food ordering startup Bites raises $6 million",
-    "ai_summary": "• Bites raises $6 million to disrupt food delivery with AI-native ordering.\n• App connects users directly to restaurants, bypassing third-party marketplaces.\n• Leverages AI assistants like ChatGPT for seamless, personalized food ordering experiences.",
-    "student_angle": "Early-stage startup; monitor careers page for foundational AI or product engineering roles.",
-    "link": "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/",
-    "published": "Tue, 08 Dec 2026 14:00:00 +0000",
-    "category": "Company Updates",
-    "tags": "AI & ML, Product & PM"
-  },
-  {
-    "source": "TechCrunch",
-    "title": "The Commodore Callback is the coolest and most functional flip phone",
-    "ai_summary": "• Commodore revives its brand with the new Callback 8020 flip phone.\n• The device targets users overburdened by the demands of constant digital connection.\n• Under new ownership, the company aims to simplify mobile communication with a functional design.",
+    "source": "HackerNews",
+    "title": "Local LLM development is here?",
+    "ai_summary": "• Local LLM development is here?",
     "student_angle": "",
-    "link": "https://techcrunch.com/2026/12/08/the-commodore-callback-is-the-coolest-and-most-functional-flip-phone/",
-    "published": "Tue, 08 Dec 2026 13:00:00 +0000",
-    "category": "Company Updates",
-    "tags": "Product & PM"
-  },
-  {
-    "source": "TechCrunch",
-    "title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
-    "ai_summary": "• Inco raised $45 million to use AI agents for accelerating AI inference efficiency.\n• The startup relies on strong engineering know-how since its core research is open-source.\n• Six-month-old Inco faces challenges due to high costs of required specialized hardware.",
-    "student_angle": "",
-    "link": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
-    "published": "Tue, 08 Dec 2026 11:00:00 +0000",
-    "category": "Company Updates",
-    "tags": "AI & ML, Software Engineering"
-  },
-  {
-    "source": "TechCrunch",
-    "title": "Move over lithium-ion. Thermal batteries are heating up.",
-    "ai_summary": "• EarthEn's thermal batteries claim cost parity with lithium-ion for industry and data centers.\n• The technology offers a potential solution to heat management in high-density computing environments.\n• This development could reduce operational costs for large-scale data infrastructure providers.",
-    "student_angle": "Monitor hardware innovation trends; relevant for cloud infrastructure roles but no immediate action needed.",
-    "link": "https://techcrunch.com/2026/12/08/move-over-lithium-ion-thermal-batteries-are-heating-up/",
-    "published": "Tue, 08 Dec 2026 11:00:00 +0000",
-    "category": "Company Updates",
-    "tags": "Cloud & DevOps"
-  },
-  {
-    "source": "TechCrunch",
-    "title": "Instinct and DoorDash team up for agent-led deliveries",
-    "ai_summary": "• Instinct partners with DoorDash to enable AI agents for automated food ordering.\n• The collaboration introduces agent-led workflows to streamline customer delivery interactions.\n• This move signals increasing integration of autonomous AI in everyday consumer services.",
-    "student_angle": "Internship opportunities in AI agent development are growing rapidly with major corporate partnerships.",
-    "link": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
-    "published": "Mon, 07 Dec 2026 23:21:34 +0000",
+    "link": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
+    "published": "Tue, 08 Dec 2026 11:43:29 +0000",
     "category": "Industry News",
-    "tags": "AI & ML"
+    "tags": ""
   },
   {
-    "source": "TechCrunch",
-    "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
-    "ai_summary": "• DeepSeek used Nvidia technology via secret deal to train frontier LLM.\n• Secret agreement between Nvidia and Beijing regulators facilitated this access.\n• This partnership allowed Chinese AI labs to maintain competitive momentum.",
-    "student_angle": "Study US-China chip export controls and their impact on AI development capabilities.",
-    "link": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
-    "published": "Mon, 07 Dec 2026 21:23:35 +0000",
+    "source": "HackerNews",
+    "title": "Ask HN: I'm burned out",
+    "ai_summary": "• Ask HN: I'm burned out",
+    "student_angle": "",
+    "link": "https://news.ycombinator.com/item?id=50808749",
+    "published": "Tue, 08 Dec 2026 14:25:02 +0000",
     "category": "Industry News",
-    "tags": "AI & ML"
+    "tags": ""
   },
   {
     "source": "TechCrunch",
-    "title": "Suno wants to redefine what counts as AI-generated music with new label",
-    "ai_summary": "• Suno introduces a new label to signal significant AI usage in music creation.\n• This label clarifies that the track involves extensive AI generation processes.\n• It aims to redefine industry standards for identifying AI-generated audio content.",
+    "title": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
+    "ai_summary": "• A whole list of reasons killed the merger. Even so, these companies will continue to get closer.",
     "student_angle": "",
-    "link": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
-    "published": "Mon, 07 Dec 2026 20:00:00 +0000",
+    "link": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/",
+    "published": "Tue, 08 Dec 2026 23:54:44 +0000",
     "category": "Industry News",
-    "tags": "AI & ML, Product & PM"
+    "tags": ""
   },
   {
     "source": "TechCrunch",
-    "title": "Meet the quantum diamond microscope — it could soon peer inside your brain",
-    "ai_summary": "• Lucid Matter develops a quantum diamond microscope for fast brain signal detection.\n• The technology offers unprecedented speed for detecting electrical signals in the brain.\n• This advancement could enable high-resolution imaging for understanding brain activity.",
+    "title": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
+    "ai_summary": "• Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand. It is calling for immediate regulation of AI labs building dangerous models.",
     "student_angle": "",
-    "link": "https://techcrunch.com/2026/12/07/meet-the-quantum-diamond-microscope-it-could-soon-peer-inside-your-brain/",
-    "published": "Mon, 07 Dec 2026 19:56:22 +0000",
-    "category": "Tech Trends",
-    "tags": "AI & ML"
-  },
-  {
-    "source": "TechCrunch",
-    "title": "Wing and DoorDash ramp up as drone delivery goes mainstream",
-    "ai_summary": "• Wing and DoorDash expand drone delivery to 50 communities.\n• Launch planned for ten major U.S. metropolitan areas.\n• Expansion targets implementation throughout 2027.",
-    "student_angle": "",
-    "link": "https://techcrunch.com/2026/12/07/wing-and-doordash-ramp-up-as-drone-delivery-goes-mainstream/",
-    "published": "Mon, 07 Dec 2026 18:39:09 +0000",
+    "link": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+    "published": "Tue, 08 Dec 2026 23:06:51 +0000",
     "category": "Industry News",
-    "tags": "Product & PM, Cloud & DevOps"
+    "tags": ""
   },
   {
-    "source": "The Verge",
-    "title": "Roblox’s AI game-making tool is rolling out in the US",
-    "ai_summary": "• Roblox rolls out AI-powered Build feature for US mobile users.\n• Access restricted to age-verified players aged nine and older.\n• Tool enables game creation via simple AI prompts on mobile.",
+    "source": "TechCrunch",
+    "title": "Robotics startup Mecka raises $126M at $1.4B valuation just 2 months after last round",
+    "ai_summary": "• Mecka, which sells data to AI labs that helps them better design models that run robots, is on a fundraising tear.",
     "student_angle": "",
-    "link": "https://www.theverge.com/games/1051753/roblox-build-ai-game-making-tool-us",
-    "published": "2026-12-08T09:00:00-05:00",
-    "category": "Company Updates",
-    "tags": "AI & ML, Product & PM"
+    "link": "https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/",
+    "published": "Tue, 08 Dec 2026 22:54:27 +0000",
+    "category": "Industry News",
+    "tags": ""
+  },
+  {
+    "source": "TechCrunch",
+    "title": "Vevo is shutting down in 2027",
+    "ai_summary": "• Artists’ music videos will continue to be accessible through their official YouTube channels.",
+    "student_angle": "",
+    "link": "https://techcrunch.com/2026/12/08/vevo-is-shutting-down-in-2027/",
+    "published": "Tue, 08 Dec 2026 21:26:35 +0000",
+    "category": "Industry News",
+    "tags": ""
+  },
+  {
+    "source": "TechCrunch",
+    "title": "Making sense of Silicon Valley’s fears of broken web encryption",
+    "ai_summary": "• Terrible messaging and a vacuum of information sparked a flood of fears that online encryption was broken. The threat is far more nuanced, and still likely still a distance away.",
+    "student_angle": "",
+    "link": "https://techcrunch.com/2026/12/08/making-sense-of-silicon-valleys-fears-of-broken-web-encryption/",
+    "published": "Tue, 08 Dec 2026 21:20:00 +0000",
+    "category": "Industry News",
+    "tags": ""
+  },
+  {
+    "source": "TechCrunch",
+    "title": "Concept raises $18M to teach AI agents how to be good coworkers",
+    "ai_summary": "• “When you imagine an employee joining a company or a business, they understand the company's mission, their goals, and their scope and role within the business,” Kong told TechCrunch. “And we think that's a huge missing link within agents today”",
+    "student_angle": "",
+    "link": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
+    "published": "Tue, 08 Dec 2026 20:32:13 +0000",
+    "category": "Industry News",
+    "tags": ""
+  },
+  {
+    "source": "TechCrunch",
+    "title": "Interesting fact: Nvidia took Enron’s place on the S&P 500",
+    "ai_summary": "• For those who can't help comparing the Nvidia scandal to the Enron scandal of yesteryear, there's an interesting intersection between the two companies.",
+    "student_angle": "",
+    "link": "https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/",
+    "published": "Tue, 08 Dec 2026 20:08:46 +0000",
+    "category": "Industry News",
+    "tags": ""
+  },
+  {
+    "source": "TechCrunch",
+    "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+    "ai_summary": "• Anthropic has introduced guardrails designed to stop Claude users from researching ways to try to break widely used encryption algorithms.",
+    "student_angle": "",
+    "link": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+    "published": "Tue, 08 Dec 2026 19:45:07 +0000",
+    "category": "Industry News",
+    "tags": ""
+  },
+  {
+    "source": "TechCrunch",
+    "title": "Quiver debuts a newsreader that uses AI to organize articles by topic",
+    "ai_summary": "• Quiver's new app brings news, podcasts, videos, and social media posts into a single timeline, using on-device AI to help you filter content by topic.",
+    "student_angle": "",
+    "link": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/",
+    "published": "Tue, 08 Dec 2026 18:04:02 +0000",
+    "category": "Industry News",
+    "tags": ""
+  },
+  {
+    "source": "TechCrunch",
+    "title": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
+    "ai_summary": "• Canva is hoping to attract more users with its Cora assistant after growth slowdown",
+    "student_angle": "",
+    "link": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
+    "published": "Tue, 08 Dec 2026 18:00:00 +0000",
+    "category": "Industry News",
+    "tags": ""
   }
 ]
