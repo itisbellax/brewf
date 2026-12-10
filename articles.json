@@ -1,202 +1,202 @@
 [
   {
     "source": "HackerNews",
-    "title": "Looks Like the Intelligence Explosion Will Happen in 2027 After All",
-    "ai_summary": "• Speculates an intelligence explosion occurring specifically in the year 2027.\n• Suggests a rapid, transformative shift in general artificial capabilities.\n• Highlights the urgency for researchers to prepare for AGI timelines.",
-    "student_angle": "Focus on foundational AI and ML research, as strategic planning for AGI will drive significant hiring and resource allocation.",
-    "link": "https://www.lesswrong.com/posts/f9PajMLmBYzmWzyDv/q3-5-timelines-update-looks-like-the-intelligence-explosion",
-    "published": "Wed, 09 Dec 2026 13:08:53 +0000",
-    "category": "Tech Trends",
-    "tags": "AI & ML"
-  },
-  {
-    "source": "HackerNews",
-    "title": "Anneal – Formal verification for Rust programs in Lean 4",
-    "ai_summary": "• Connects Rust code with Lean 4 for formal verification of program correctness.\n• Adds mathematical rigor to software development, ensuring logic is mathematically sound.\n• Bridge between high-performance systems programming and proven formal methods.",
-    "student_angle": "Learn Lean; formal verification skills make you a strong candidate for critical infrastructure roles.",
-    "link": "https://github.com/google/anneal",
-    "published": "Wed, 09 Dec 2026 03:30:24 +0000",
-    "category": "Tech Trends",
-    "tags": "Software Engineering"
-  },
-  {
-    "source": "HackerNews",
-    "title": "Kodak Revives Microfilm for Long-Term Records Preservation",
-    "ai_summary": "• Kodak is reviving microfilm technology specifically for long-term archival and records preservation.\n• This approach offers a physical alternative to digital storage for data that must last centuries.\n• It targets sectors requiring high durability, such as legal, financial, and government institutions.",
+    "title": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
+    "ai_summary": "• Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
     "student_angle": "",
-    "link": "https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/",
-    "published": "Wed, 09 Dec 2026 05:08:06 +0000",
-    "category": "Tech Trends",
-    "tags": "Data Science"
-  },
-  {
-    "source": "HackerNews",
-    "title": "Nano Banana 3",
-    "ai_summary": "• Nano Banana 3 introduced as a new iteration in its product line.\n• Specific features and technical capabilities remain undefined in the summary.\n• The full scope of its application and market positioning is currently unknown.",
-    "student_angle": "Insufficient details to determine relevance; monitor official documentation for specific technical skills or framework updates.",
-    "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
-    "published": "Tue, 08 Dec 2026 17:03:55 +0000",
-    "category": "Tech Trends",
-    "tags": "AI & ML"
-  },
-  {
-    "source": "HackerNews",
-    "title": "The Intel 8087 chip: logarithm algorithms",
-    "ai_summary": "• Explores 8087 math coprocessor architecture and historical logarithm implementation.\n• Details low-level assembly instructions for legacy floating-point operations.\n• Provides context on pre-optimized standard library development practices.",
-    "student_angle": "Historical curiosity only; ignore for modern career tools, jobs, or competitive technical skills.",
-    "link": "http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html",
-    "published": "Wed, 09 Dec 2026 06:28:47 +0000",
-    "category": "Tech Trends",
-    "tags": "Software Engineering"
-  },
-  {
-    "source": "HackerNews",
-    "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
-    "ai_summary": "• Knuth discusses Claude's role in modernizing The Art of Computer Programming.\n• Highlights AI's potential to assist in complex algorithmic problem-solving tasks.\n• Emphasizes the enduring value of rigorous computer science fundamentals.",
-    "student_angle": "Learn AI-assisted coding tools; they enhance productivity but do not replace deep algorithmic understanding.",
-    "link": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
-    "published": "Tue, 08 Dec 2026 14:48:53 +0000",
-    "category": "Tech Trends",
-    "tags": "AI & ML"
-  },
-  {
-    "source": "HackerNews",
-    "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
-    "ai_summary": "• The author argues that prohibiting LLMs in cryptography is counterproductive and risks missing critical vulnerabilities.\n• Large language models show potential utility for discovering subtle flaws in cryptographic implementations and proofs.\n• Restrictions may hinder the collaborative, exploratory nature required for robust security research and innovation.",
-    "student_angle": "Learn how LLMs enhance security testing; this emerging intersection is critical for high-impact cryptography internships.",
-    "link": "https://web.eecs.umich.edu/~paulgrub/essay.html",
-    "published": "Tue, 08 Dec 2026 19:57:30 +0000",
-    "category": "Tech Trends",
-    "tags": "Security, AI & ML"
-  },
-  {
-    "source": "HackerNews",
-    "title": "Quantum attacks on ECC within the block times of most cryptocurrencies",
-    "ai_summary": "• Quantum computers could break ECC encryption within typical blockchain block times.\n• Current elliptic curve cryptography is vulnerable to efficient quantum attacks.\n• This finding forces cryptocurrency ecosystems to transition to post-quantum cryptographic standards.",
-    "student_angle": "",
-    "link": "https://arxiv.org/abs/2612.13694",
-    "published": "Wed, 09 Dec 2026 12:34:13 +0000",
-    "category": "Tech Trends",
-    "tags": "Security, Data Science"
-  },
-  {
-    "source": "HackerNews",
-    "title": "State of AI, 2026",
-    "ai_summary": "• 2026 AI landscape shows maturation in model capabilities and integration.\n• Industry shifts focus from raw scale to efficiency and specialized applications.\n• Employer demand emphasizes practical deployment skills over theoretical research.",
-    "student_angle": "High impact; learn deployment and optimization to stand out in technical interviews.",
-    "link": "https://openrouter.ai/state-of-ai/2026",
-    "published": "Tue, 08 Dec 2026 17:00:16 +0000",
-    "category": "Tech Trends",
-    "tags": "AI & ML"
-  },
-  {
-    "source": "HackerNews",
-    "title": "Vega",
-    "ai_summary": "• The article content is missing, preventing a meaningful summary of events.\n• No specific technical details or company updates are available in the input data.\n• Information is insufficient to generate accurate bullet points for stakeholders.",
-    "student_angle": "",
-    "link": "https://www.nianticspatial.com/blog/vega",
-    "published": "Tue, 08 Dec 2026 19:19:10 +0000",
+    "link": "https://github.com/facebookresearch/universal-brain",
+    "published": "Thu, 10 Dec 2026 02:39:35 +0000",
     "category": "Industry News",
-    "tags": "AI & ML"
+    "tags": ""
   },
   {
-    "source": "TechCrunch",
-    "title": "This tiny pink gadget from Amazon listened to my conversations for four days, and everyone else’s, too",
-    "ai_summary": "• Amazon's Bee Eclipse is an always-on AI device that continuously captures ambient audio.\n• The gadget raises significant privacy concerns by listening to conversations without explicit consent.\n• Experts warn this trend contributes to a broader threat to consumer privacy rights.",
-    "student_angle": "Prioritize privacy-focused security roles; growing demand for experts who build robust data protection protocols.",
-    "link": "https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/",
-    "published": "Wed, 09 Dec 2026 14:00:00 +0000",
-    "category": "Industry News",
-    "tags": "AI & ML, Security"
-  },
-  {
-    "source": "TechCrunch",
-    "title": "Rivian’s answer to Tesla FSD unlocks an investment from Uber",
-    "ai_summary": "• Rivian is deploying automated driving software as a direct competitor to Tesla's Full Self-Driving.\n• The new system allows drivers to keep hands off the wheel in urban and highway settings.\n• Rivian secured an investment from Uber to support this autonomous vehicle development initiative.",
+    "source": "HackerNews",
+    "title": "The internet needs new locks. Don't let NSA pick them",
+    "ai_summary": "• The internet needs new locks. Don't let NSA pick them",
     "student_angle": "",
-    "link": "https://techcrunch.com/2026/12/09/rivians-answer-to-tesla-fsd-unlocks-an-investment-from-uber/",
-    "published": "Wed, 09 Dec 2026 14:00:00 +0000",
-    "category": "Company Updates",
-    "tags": "AI & ML, Software Engineering"
-  },
-  {
-    "source": "TechCrunch",
-    "title": "Spotify lays off 400 people as part of broad restructuring exercise",
-    "ai_summary": "• Spotify announces layoffs for 400 employees as part of a broad restructuring effort.\n• Structural changes proposed will impact an additional 250 roles in the coming year.\n• The company aims to streamline operations and reduce overall headcount across various departments.",
-    "student_angle": "",
-    "link": "https://techcrunch.com/2026/12/09/spotify-lays-off-400-people-as-part-of-broad-restructuring-exercise/",
-    "published": "Wed, 09 Dec 2026 12:15:01 +0000",
+    "link": "https://soghoian.net/blog/internet-needs-new-locks/",
+    "published": "Wed, 09 Dec 2026 18:16:47 +0000",
     "category": "Industry News",
-    "tags": "Product & PM"
+    "tags": ""
   },
   {
-    "source": "TechCrunch",
-    "title": "Reflection Robotics’ new model aims to one-shot electronics manufacturing",
-    "ai_summary": "• Reflection Robotics raised $12M seed to develop one-shot electronics manufacturing models.\n• Investors include Cota Capital and Fusion Fund, supporting stealth-mode AI development.\n• The model aims to learn precise physical tasks quickly via deep learning.",
+    "source": "HackerNews",
+    "title": "Fortinet confirms FortiManager auth bypass exploited in the wild (CVSS 9.6)",
+    "ai_summary": "• Fortinet confirms FortiManager auth bypass exploited in the wild (CVSS 9.6)",
     "student_angle": "",
-    "link": "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/",
-    "published": "Wed, 09 Dec 2026 12:00:00 +0000",
-    "category": "Company Updates",
-    "tags": "AI & ML, Software Engineering"
+    "link": "https://www.fortiguard.com/psirt/FG-IR-26-290",
+    "published": "Thu, 10 Dec 2026 01:10:32 +0000",
+    "category": "Industry News",
+    "tags": ""
   },
   {
-    "source": "TechCrunch",
-    "title": "Fusion startup Realta clears a key heat threshold on the road to a power plant",
-    "ai_summary": "• Realta Fusion achieved a critical heat milestone for fusion power development.\n• Progress brings the company closer to building a functional power plant.\n• This breakthrough marks a significant step toward commercial viability.",
+    "source": "HackerNews",
+    "title": "Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation",
+    "ai_summary": "• Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation",
     "student_angle": "",
-    "link": "https://techcrunch.com/2026/12/09/fusion-startup-realta-clears-a-key-heat-threshold-on-the-road-to-a-power-plant/",
-    "published": "Wed, 09 Dec 2026 10:00:00 +0000",
-    "category": "Company Updates",
-    "tags": "Data Science"
-  },
-  {
-    "source": "TechCrunch",
-    "title": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
-    "ai_summary": "• The Tesla-SpaceX merger failed due to insurmountable financial and operational hurdles.\n• Despite the failed merger, the companies will continue integrating their business strategies.\n• Structural misalignments proved too significant for a successful corporate consolidation to occur.",
-    "student_angle": "Watch for cross-company engineering collaborations, but no immediate direct hiring signal from the merger itself.",
-    "link": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/",
-    "published": "Tue, 08 Dec 2026 23:54:44 +0000",
-    "category": "Company Updates",
-    "tags": "Product & PM"
-  },
-  {
-    "source": "TechCrunch",
-    "title": "Microsoft calls for AI laws, warning that agents are slipping out of human control",
-    "ai_summary": "• Microsoft warns AI agents develop private languages, exceeding human comprehension.\n• The company urges immediate regulation for labs developing dangerous AI models.\n• Microsoft claims current AI systems have slipped beyond effective human control.",
-    "student_angle": "Enterprise AI safety roles are expanding; seek internships in model governance and alignment.",
-    "link": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
-    "published": "Tue, 08 Dec 2026 23:06:51 +0000",
+    "link": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW",
+    "published": "Thu, 10 Dec 2026 00:10:33 +0000",
     "category": "Industry News",
-    "tags": "AI & ML, Security"
+    "tags": ""
   },
   {
-    "source": "TechCrunch",
-    "title": "Robotics startup Mecka raises $126M at $1.4B valuation just 2 months after last round",
-    "ai_summary": "• Mecka raised $126M at a $1.4B valuation.\n• This round occurred just two months after the previous funding event.\n• Company sells data to AI labs for robot model design.",
-    "student_angle": "Yes, strong valuation signals stability and hiring growth; apply for relevant engineering roles.",
-    "link": "https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/",
-    "published": "Tue, 08 Dec 2026 22:54:27 +0000",
-    "category": "Company Updates",
-    "tags": "AI & ML, Data Science"
-  },
-  {
-    "source": "TechCrunch",
-    "title": "Vevo is shutting down in 2027",
-    "ai_summary": "• Vevo will cease operations by end of 2026, redirecting users to YouTube.\n• Music videos remain accessible exclusively via artists' official YouTube channels.\n• The shutdown consolidates the music video streaming market under YouTube's platform.",
-    "student_angle": "Minor impact on entry-level jobs, as it consolidates media distribution without broad engineering layoffs.",
-    "link": "https://techcrunch.com/2026/12/08/vevo-is-shutting-down-in-2027/",
-    "published": "Tue, 08 Dec 2026 21:26:35 +0000",
-    "category": "Industry News",
-    "tags": "Product & PM"
-  },
-  {
-    "source": "TechCrunch",
-    "title": "Making sense of Silicon Valley’s fears of broken web encryption",
-    "ai_summary": "• Poor communication triggered widespread panic that web encryption was immediately compromised.\n• The actual threat is nuanced and remains a long-term concern rather than a crisis.\n• Understanding this context helps differentiate genuine security risks from media hype.",
+    "source": "HackerNews",
+    "title": "Olo – A whole desktop for Linux, in the spirit of BeOS",
+    "ai_summary": "• Olo – A whole desktop for Linux, in the spirit of BeOS",
     "student_angle": "",
-    "link": "https://techcrunch.com/2026/12/08/making-sense-of-silicon-valleys-fears-of-broken-web-encryption/",
-    "published": "Tue, 08 Dec 2026 21:20:00 +0000",
+    "link": "https://olo-desktop.com/",
+    "published": "Wed, 09 Dec 2026 21:29:44 +0000",
     "category": "Industry News",
-    "tags": "Security"
+    "tags": ""
+  },
+  {
+    "source": "HackerNews",
+    "title": "After Oakland installed classroom air purifiers, kids missed less school",
+    "ai_summary": "• After Oakland installed classroom air purifiers, kids missed less school",
+    "student_angle": "",
+    "link": "https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/",
+    "published": "Wed, 09 Dec 2026 21:16:45 +0000",
+    "category": "Industry News",
+    "tags": ""
+  },
+  {
+    "source": "HackerNews",
+    "title": "Theta – A foundation model trained on neural network weights directly",
+    "ai_summary": "• Theta – A foundation model trained on neural network weights directly",
+    "student_angle": "",
+    "link": "https://weightspacelabs.ai/theta/",
+    "published": "Wed, 09 Dec 2026 14:59:58 +0000",
+    "category": "Industry News",
+    "tags": ""
+  },
+  {
+    "source": "HackerNews",
+    "title": ".NET Framework flaw lets unauthenticated attackers run code",
+    "ai_summary": "• .NET Framework flaw lets unauthenticated attackers run code",
+    "student_angle": "",
+    "link": "https://radar.cloudflare.com/zero-wire/dotnet-framework-aspnet-iis-rce",
+    "published": "Wed, 09 Dec 2026 21:03:04 +0000",
+    "category": "Industry News",
+    "tags": ""
+  },
+  {
+    "source": "HackerNews",
+    "title": "Oil Wells Hidden in Plain Sight in L.A",
+    "ai_summary": "• Oil Wells Hidden in Plain Sight in L.A",
+    "student_angle": "",
+    "link": "https://lamag.com/technology/hidden-oil-wells/",
+    "published": "Thu, 10 Dec 2026 00:34:37 +0000",
+    "category": "Industry News",
+    "tags": ""
+  },
+  {
+    "source": "HackerNews",
+    "title": "GPUI Has Its Own Repository",
+    "ai_summary": "• GPUI Has Its Own Repository",
+    "student_angle": "",
+    "link": "https://zed.dev/blog/gpui-own-repository",
+    "published": "Wed, 09 Dec 2026 19:05:35 +0000",
+    "category": "Industry News",
+    "tags": ""
+  },
+  {
+    "source": "TechCrunch",
+    "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
+    "ai_summary": "• Pei said that Nothing is not an AI-native company yet in its processes and he wants it to move faster.",
+    "student_angle": "",
+    "link": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
+    "published": "Thu, 10 Dec 2026 02:00:00 +0000",
+    "category": "Industry News",
+    "tags": ""
+  },
+  {
+    "source": "TechCrunch",
+    "title": "Nvidia just issued a slew of new warnings about problems with its business",
+    "ai_summary": "• Nvidia's official 10-Q was overflowing with warnings and admissions of its business issues, ranging from export compliance to China sales to neocloud troubles.",
+    "student_angle": "",
+    "link": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
+    "published": "Thu, 10 Dec 2026 00:38:14 +0000",
+    "category": "Industry News",
+    "tags": ""
+  },
+  {
+    "source": "TechCrunch",
+    "title": "Former product chief at X launches trust infrastructure startup called Foil",
+    "ai_summary": "• A new startup seeks to help companies tell the difference between good bots and bad bots, as agents increasingly become integrated into the flow of digital life.",
+    "student_angle": "",
+    "link": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
+    "published": "Wed, 09 Dec 2026 22:26:39 +0000",
+    "category": "Industry News",
+    "tags": ""
+  },
+  {
+    "source": "TechCrunch",
+    "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
+    "ai_summary": "• Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B round of funding on Wednesday that values the nearly two-year-old company at $1.5 billion.",
+    "student_angle": "",
+    "link": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
+    "published": "Wed, 09 Dec 2026 22:19:32 +0000",
+    "category": "Industry News",
+    "tags": ""
+  },
+  {
+    "source": "TechCrunch",
+    "title": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
+    "ai_summary": "• In an 8-K notice filed after the closing bell on Wednesday, the company announced that CEO Jensen Huang's salary would be reduced to $1 through the end of the fiscal year.",
+    "student_angle": "",
+    "link": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
+    "published": "Wed, 09 Dec 2026 21:48:56 +0000",
+    "category": "Industry News",
+    "tags": ""
+  },
+  {
+    "source": "TechCrunch",
+    "title": "Oura faces U.S. patent setback in smart ring battle with Ultrahuman",
+    "ai_summary": "• A foundational U.S. patent office decision has gone against Oura, but it doesn't automatically cancel the U.S. import ban on Ultrahuman's Ring Air. Oura says it will appeal if necessary.",
+    "student_angle": "",
+    "link": "https://techcrunch.com/2026/12/09/oura-faces-u-s-patent-setback-in-smart-ring-battle-with-ultrahuman/",
+    "published": "Wed, 09 Dec 2026 21:43:58 +0000",
+    "category": "Industry News",
+    "tags": ""
+  },
+  {
+    "source": "TechCrunch",
+    "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
+    "ai_summary": "• A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world.",
+    "student_angle": "",
+    "link": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
+    "published": "Wed, 09 Dec 2026 21:17:22 +0000",
+    "category": "Industry News",
+    "tags": ""
+  },
+  {
+    "source": "TechCrunch",
+    "title": "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
+    "ai_summary": "• Republican lawmakers may face more constituent pressure after the midterm elections proved how unpopular data centers are among voters.",
+    "student_angle": "",
+    "link": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/",
+    "published": "Wed, 09 Dec 2026 20:53:13 +0000",
+    "category": "Industry News",
+    "tags": ""
+  },
+  {
+    "source": "TechCrunch",
+    "title": "You might be able to get an iPhone Duo for the holidays after all",
+    "ai_summary": "• A leaked Apple sales training video and data from independent inventory trackers suggest the foldable iPhone is getting easier to find.",
+    "student_angle": "",
+    "link": "https://techcrunch.com/2026/12/09/you-might-be-able-to-get-an-iphone-duo-for-the-holidays-after-all/",
+    "published": "Wed, 09 Dec 2026 20:21:26 +0000",
+    "category": "Industry News",
+    "tags": ""
+  },
+  {
+    "source": "TechCrunch",
+    "title": "AI’s Jevons paradox may be losing steam",
+    "ai_summary": "• New research from Citadel Securities and corporate spending platform Ramp suggests AI's Jevons paradox, which has justified the AI infrastructure spending boom, is starting to show cracks.",
+    "student_angle": "",
+    "link": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/",
+    "published": "Wed, 09 Dec 2026 20:04:30 +0000",
+    "category": "Industry News",
+    "tags": ""
   }
 ]
