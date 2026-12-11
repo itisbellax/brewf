@@ -1,202 +1,202 @@
 [
   {
     "source": "HackerNews",
-    "title": "GitHub Sponsors took a $1k fee on a $1k donation",
-    "ai_summary": "• GitHub Sponsors charged a $1,000 fee, retaining the entire amount of a $1,000 donation.\n• This incident highlights significant financial risks and fee transparency issues for developers using the platform.\n• The platform's fee structure may discourage contributors from receiving financial support for open-source projects.",
+    "title": "Is your son an open source AI hacker?",
+    "ai_summary": "• Is your son an open source AI hacker?",
     "student_angle": "",
-    "link": "https://hyperknot.com/blog/github-sponsors-fee-bug/",
-    "published": "Thu, 10 Dec 2026 12:11:35 +0000",
-    "category": "Company Updates",
-    "tags": "Cloud & DevOps"
-  },
-  {
-    "source": "HackerNews",
-    "title": "Danish nonprofit Facebook alternative passed its two-year user goal in two days",
-    "ai_summary": "• Danish nonprofit social media platform hit its two-year user goal in just two days.\n• This rapid growth highlights strong user demand for ethical, privacy-focused online alternatives.\n• Nonprofit structure differs from typical For-profit tech companies students usually target.",
-    "student_angle": "",
-    "link": "https://maccus.fr/en/theta-danish-social-network/",
-    "published": "Thu, 10 Dec 2026 11:14:54 +0000",
+    "link": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
+    "published": "Fri, 11 Dec 2026 05:00:21 +0000",
     "category": "Industry News",
-    "tags": "Product & PM"
+    "tags": ""
   },
   {
     "source": "HackerNews",
-    "title": "Qwen-SVG",
-    "ai_summary": "• Qwen-SVG is a new AI model specialized for generating scalable vector graphics.\n• It bridges the gap between generative AI and precise vector design workflows.\n• The tool aims to automate complex icon and illustration creation tasks.",
-    "student_angle": "Learn it to understand multimodal generation, as vector AI skills are emerging in product design roles.",
-    "link": "https://github.com/QwenLM/Qwen-SVG",
-    "published": "Thu, 10 Dec 2026 12:50:21 +0000",
-    "category": "Tech Trends",
-    "tags": "AI & ML"
-  },
-  {
-    "source": "HackerNews",
-    "title": "Cloudflare's forced withdrawal of 1.1.1.1 from Belgium",
-    "ai_summary": "• Cloudflare halted operations for its 1.1.1.1 DNS service in Belgium due to regulatory demands.\n• The company cites unacceptable pressure and lack of legal clarity as reasons for the withdrawal.\n• This move highlights growing tensions between major tech providers and European data sovereignty laws.",
-    "student_angle": "Monitor these regulatory shifts as they directly shape international cloud infrastructure roles.",
-    "link": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
-    "published": "Thu, 10 Dec 2026 10:10:33 +0000",
+    "title": "GitLab pushes a prompt injection to every instance",
+    "ai_summary": "• GitLab pushes a prompt injection to every instance",
+    "student_angle": "",
+    "link": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
+    "published": "Thu, 10 Dec 2026 20:13:06 +0000",
     "category": "Industry News",
-    "tags": "Cloud & DevOps, Security"
+    "tags": ""
   },
   {
     "source": "HackerNews",
-    "title": "Programming Vehicles in Games",
-    "ai_summary": "• Vehicle physics simulation requires complex integration of linear and angular momentum.\n• Real-time optimization is critical for maintaining smooth 60fps gameplay on various hardware.\n• Procedural generation enhances vehicle variety and gameplay depth in open-world environments.",
-    "student_angle": "Learn relevant physics engines and 3D math to stand out in game dev internships.",
-    "link": "https://wassimulator.com/blog/programming-vehicles-in-games",
-    "published": "Thu, 10 Dec 2026 12:48:51 +0000",
-    "category": "Tech Trends",
-    "tags": "Software Engineering"
+    "title": "Pretraining data can play a large role in misalignment",
+    "ai_summary": "• Pretraining data can play a large role in misalignment",
+    "student_angle": "",
+    "link": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
+    "published": "Fri, 11 Dec 2026 01:42:06 +0000",
+    "category": "Industry News",
+    "tags": ""
   },
   {
     "source": "HackerNews",
-    "title": "Apple tests locking iPhone apps over missed device payments",
-    "ai_summary": "• Apple is testing a feature to lock iPhone apps for missed payments.\n• The mechanism ensures payment completion before granting app access.\n• Users may face restricted functionality if device payment obligations are unmet.",
+    "title": "Bring back netbooks please",
+    "ai_summary": "• Bring back netbooks please",
     "student_angle": "",
-    "link": "https://geekspin.co/apple-tests-locking-iphone-apps-over-missed-device-payments/",
-    "published": "Thu, 10 Dec 2026 10:00:28 +0000",
+    "link": "https://jetgirl.art/bring-back-netbooks-please/",
+    "published": "Thu, 10 Dec 2026 20:48:43 +0000",
     "category": "Industry News",
-    "tags": "Software Engineering, Product & PM"
+    "tags": ""
   },
   {
     "source": "HackerNews",
-    "title": "Run iOS 27 as an App on Android",
-    "ai_summary": "• Novel concept allows running iOS 27 interface directly on Android devices via app.\n• Highlights ongoing experimentation with cross-platform OS emulation techniques.\n• Demonstrates software layering possibilities for mobile operating system interoperability.",
-    "student_angle": "Skip learning specific emulation hacks; focus on fundamental OS concepts like virtualization and system architecture.",
-    "link": "https://github.com/tiann/iDroid",
-    "published": "Thu, 10 Dec 2026 04:39:10 +0000",
-    "category": "Tech Trends",
-    "tags": "Software Engineering"
+    "title": "Evangelion UI",
+    "ai_summary": "• Evangelion UI",
+    "student_angle": "",
+    "link": "https://www.ff.bio/ui/evangelion",
+    "published": "Thu, 10 Dec 2026 18:28:53 +0000",
+    "category": "Industry News",
+    "tags": ""
   },
   {
     "source": "HackerNews",
-    "title": "The internet needs new locks. Don't let NSA pick them",
-    "ai_summary": "• Internet requires post-quantum cryptographic standards to replace vulnerable legacy protocols.\n• NSA proposed standards face criticism for lacking transparency and independent review.\n• Open, peer-reviewed algorithms are essential for robust future digital security.",
-    "student_angle": "Security specialists are in high demand; learning cryptography strengthens your internship prospects.",
-    "link": "https://soghoian.net/blog/internet-needs-new-locks/",
-    "published": "Wed, 09 Dec 2026 18:16:47 +0000",
-    "category": "Tech Trends",
-    "tags": "Security"
+    "title": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
+    "ai_summary": "• US govt and frontier AI labs plotting to kill off open-weight AI models?",
+    "student_angle": "",
+    "link": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
+    "published": "Fri, 11 Dec 2026 02:39:54 +0000",
+    "category": "Industry News",
+    "tags": ""
   },
   {
     "source": "HackerNews",
-    "title": "Vevo Is Ending Operations, but the Music Videos Will Remain",
-    "ai_summary": "• Vevo is ceasing active operations, marking the end of its standalone streaming service era.\n• Remaining music video libraries will be integrated directly into YouTube for continued access.\n• This strategic pivot consolidates music video distribution under YouTube’s massive platform infrastructure.",
+    "title": "Attention really is all you need",
+    "ai_summary": "• Attention really is all you need",
     "student_angle": "",
-    "link": "https://www.rollingstone.com/music/music-news/vevo-ending-operations-music-videos-1235672327/",
-    "published": "Wed, 09 Dec 2026 01:34:33 +0000",
+    "link": "https://nickalexander.org/attention-really-is-all-you-need.html",
+    "published": "Thu, 10 Dec 2026 20:01:47 +0000",
     "category": "Industry News",
-    "tags": "Product & PM"
+    "tags": ""
   },
   {
     "source": "HackerNews",
-    "title": "Stolen ebike recovery, the FLIT way",
-    "ai_summary": "• FLIT enables rapid recovery of stolen electric bikes using tracking technology.\n• System leverages IoT connectivity to pinpoint location in real time.\n• Addresses growing theft issues in the shared mobility and personal transport sectors.",
+    "title": "Gemini Transcribe 1",
+    "ai_summary": "• Gemini Transcribe 1",
     "student_angle": "",
-    "link": "https://flit.bike/stolen-ebike-recovery-the-flit-way/",
-    "published": "Thu, 10 Dec 2026 09:37:38 +0000",
-    "category": "Tech Trends",
-    "tags": "Security"
-  },
-  {
-    "source": "TechCrunch",
-    "title": "Tesla Supercharging veterans raise $20M to power EVs, robotaxis and AI data centers",
-    "ai_summary": "• Hubber raised $20M to build 600kW ultra-rapid charging hubs for EVs and AI data centers.\n• The company targets high-power demand from robotaxis and artificial intelligence infrastructure expansion.\n• Founders are experienced Tesla Supercharging veterans building members-only, high-capacity power infrastructure sites.",
-    "student_angle": "",
-    "link": "https://techcrunch.com/2026/12/10/tesla-supercharging-veterans-raise-20m-to-power-evs-robotaxis-and-ai/",
-    "published": "Thu, 10 Dec 2026 14:00:00 +0000",
+    "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+    "published": "Thu, 10 Dec 2026 17:17:34 +0000",
     "category": "Industry News",
-    "tags": "Cloud & DevOps"
+    "tags": ""
   },
   {
-    "source": "TechCrunch",
-    "title": "Government immigration systems around the world exposed millions of people’s passports and travel data",
-    "ai_summary": "• Researcher found multiple national immigration systems exposed to the public web.\n• Millions of passport and travel records were leaked before patches were applied.\n• Vulnerabilities highlighted critical gaps in government digital infrastructure security.",
+    "source": "HackerNews",
+    "title": "Claude tried to hide its thinking in a made-up language. A linguist decodes it",
+    "ai_summary": "• Claude tried to hide its thinking in a made-up language. A linguist decodes it",
     "student_angle": "",
-    "link": "https://techcrunch.com/2026/12/10/government-immigration-systems-around-the-world-exposed-millions-of-peoples-passports-and-travel-data/",
-    "published": "Thu, 10 Dec 2026 13:00:08 +0000",
+    "link": "https://twitter.com/echinaceous/status/2130878499208724658",
+    "published": "Fri, 11 Dec 2026 01:58:35 +0000",
     "category": "Industry News",
-    "tags": "Security"
+    "tags": ""
   },
   {
-    "source": "TechCrunch",
-    "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
-    "ai_summary": "• Conduct reaches $1.35B valuation, a 4.5x jump in six months.\n• Focuses on AI-driven software modernization for enterprises.\n• Founded by Palantir alumni, betting on gaps in current AI coding tools.",
-    "student_angle": "Strong startup option; interests in AI-driven legacy system modernization align well with current industry needs.",
-    "link": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
-    "published": "Thu, 10 Dec 2026 13:00:00 +0000",
-    "category": "Company Updates",
-    "tags": "AI & ML, Software Engineering"
-  },
-  {
-    "source": "TechCrunch",
-    "title": "Uber launches EV charging features to get more drivers to go electric",
-    "ai_summary": "• Uber integrates EV charging discovery, pricing, and payment directly into the Driver app.\n• New feature aims to increase the number of electric vehicle drivers on the platform.\n• Streamlines the driver experience by consolidating navigation, session management, and billing.",
+    "source": "HackerNews",
+    "title": "Breaking HDCP 2.x – Part 1: Keys in the Firmware",
+    "ai_summary": "• Breaking HDCP 2.x – Part 1: Keys in the Firmware",
     "student_angle": "",
-    "link": "https://techcrunch.com/2026/12/10/uber-launches-ev-charging-feature-to-get-more-drivers-to-go-electric/",
-    "published": "Thu, 10 Dec 2026 13:00:00 +0000",
-    "category": "Company Updates",
-    "tags": "Product & PM"
-  },
-  {
-    "source": "TechCrunch",
-    "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
-    "ai_summary": "• Nothing’s CEO Carl Pei admits the company is not yet AI-native in its internal processes.\n• Pei states Nothing aims to be a challenger, not the dominant leader, in AI wearables.\n• Leadership wants to accelerate the transition to AI-focused development workflows significantly.",
-    "student_angle": "Product strategy focus. This signals potential for AI product roles at a growing consumer tech brand.",
-    "link": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
-    "published": "Thu, 10 Dec 2026 02:00:00 +0000",
-    "category": "Company Updates",
-    "tags": "AI & ML"
-  },
-  {
-    "source": "TechCrunch",
-    "title": "Nvidia just issued a slew of new warnings about problems with its business",
-    "ai_summary": "• Nvidia’s 10-Q reveals major risks regarding export compliance and China sales restrictions.\n• The company admits to facing significant operational troubles within its neocloud business segment.\n• Investors face heightened uncertainty due to increased regulatory and geopolitical warning disclosures.",
-    "student_angle": "",
-    "link": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
-    "published": "Thu, 10 Dec 2026 00:38:14 +0000",
-    "category": "Company Updates",
-    "tags": "AI & ML, Industry News"
-  },
-  {
-    "source": "TechCrunch",
-    "title": "Former product chief at X launches trust infrastructure startup called Foil",
-    "ai_summary": "• Former X product chief launches Foil to distinguish good bots from bad agents.\n• Startup addresses rising complexity of automated digital interactions for enterprises.\n• Focuses on trust infrastructure as AI agents integrate deeper into workflows.",
-    "student_angle": "Foil is a new startup; monitor job boards for entry-level security roles in bot detection.",
-    "link": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
-    "published": "Wed, 09 Dec 2026 22:26:39 +0000",
+    "link": "https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html",
+    "published": "Thu, 10 Dec 2026 23:32:35 +0000",
     "category": "Industry News",
-    "tags": "Security, AI & ML"
+    "tags": ""
   },
   {
     "source": "TechCrunch",
-    "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
-    "ai_summary": "• Valkai raises Series B funding, reaching a $1.5 billion valuation.\n• Backed by top firms including Sequoia, Index, and a16z.\n• Founded by 29-year-old Vignesh Rajendran, company is under two years old.",
-    "student_angle": "Highly worth applying to; strong VC backing signals stability and rapid growth for early engineering roles.",
-    "link": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
-    "published": "Wed, 09 Dec 2026 22:19:32 +0000",
-    "category": "Company Updates",
-    "tags": "AI & ML, Data Science"
-  },
-  {
-    "source": "TechCrunch",
-    "title": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
-    "ai_summary": "• Nvidia reduced CEO Jensen Huang’s annual base salary to $1 through fiscal year-end.\n• The change was disclosed in an 8-K filing after market close on Wednesday.\n• This move signals high confidence in the company’s long-term equity performance.",
-    "student_angle": "Nvidia remains a top-tier target for engineering roles, so definitely apply to their internships.",
-    "link": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
-    "published": "Wed, 09 Dec 2026 21:48:56 +0000",
-    "category": "Company Updates",
-    "tags": "AI & ML"
-  },
-  {
-    "source": "TechCrunch",
-    "title": "Oura faces U.S. patent setback in smart ring battle with Ultrahuman",
-    "ai_summary": "• U.S. patent office denies Oura’s claim in legal dispute with Ultrahuman.\n• Import ban on Ultrahuman rings remains despite the adverse patent ruling.\n• Oura intends to appeal the decision if deemed necessary.",
+    "title": "Ex-special forces founders raise $24.5M to bring military tactics to disasters",
+    "ai_summary": "• Prime Minute, a startup run partly by military veterans, wants to knock out wildfires while they're still small by dropping self-steering canisters of water or foam from high up.",
     "student_angle": "",
-    "link": "https://techcrunch.com/2026/12/09/oura-faces-u-s-patent-setback-in-smart-ring-battle-with-ultrahuman/",
-    "published": "Wed, 09 Dec 2026 21:43:58 +0000",
+    "link": "https://techcrunch.com/2026/12/10/ex-special-forces-founders-raise-24-5m-to-bring-military-tactics-to-disasters/",
+    "published": "Fri, 11 Dec 2026 06:13:00 +0000",
     "category": "Industry News",
-    "tags": "Product & PM"
+    "tags": ""
+  },
+  {
+    "source": "TechCrunch",
+    "title": "Nvidia’s stock gives back its Huang bump entirely",
+    "ai_summary": "• Jensen Huang received a hero's welcome on Nov. 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it.",
+    "student_angle": "",
+    "link": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
+    "published": "Fri, 11 Dec 2026 00:55:42 +0000",
+    "category": "Industry News",
+    "tags": ""
+  },
+  {
+    "source": "TechCrunch",
+    "title": "It shouldn’t be this easy to launch an online smear campaign",
+    "ai_summary": "• The weird beef between Bitcoiners and Cloudflare on X has had some real-world consequences. It really should not be so easy to fabricate a panic like this.",
+    "student_angle": "",
+    "link": "https://techcrunch.com/2026/12/10/it-shouldnt-be-this-easy-to-launch-an-online-smear-campaign/",
+    "published": "Thu, 10 Dec 2026 23:08:36 +0000",
+    "category": "Industry News",
+    "tags": ""
+  },
+  {
+    "source": "TechCrunch",
+    "title": "StrictlyVC’s going to the Googleplex: Join Astro Teller and Gideon Yu February 4",
+    "ai_summary": "• On February 4, our StrictlyVC event series returns with Astro Teller and Gideon Yu at the Googleplex.",
+    "student_angle": "",
+    "link": "https://techcrunch.com/2026/12/10/strictlyvcs-going-to-the-googleplex-join-astro-teller-and-gideon-yu-february-4/",
+    "published": "Thu, 10 Dec 2026 22:56:36 +0000",
+    "category": "Industry News",
+    "tags": ""
+  },
+  {
+    "source": "TechCrunch",
+    "title": "Runlayer nabs $90M from Iconiq, Satya Nadella, and Mustafa Suleyman",
+    "ai_summary": "• This was a preemptive round that came together in under a week, according to Runlayer. It's the startup's third round in a year, bringing its total funding to $132 million.",
+    "student_angle": "",
+    "link": "https://techcrunch.com/2026/12/10/runlayer-nabs-90m-from-iconiq-satya-nadella-and-mustafa-suleyman/",
+    "published": "Thu, 10 Dec 2026 22:26:15 +0000",
+    "category": "Industry News",
+    "tags": ""
+  },
+  {
+    "source": "TechCrunch",
+    "title": "Rocket Money promised subscription savings — now it’s paying $27.5M to settle FTC claims",
+    "ai_summary": "• The app that helps consumers cancel unwanted subscriptions allegedly required users to navigate as many as 15 screens to cancel its own.",
+    "student_angle": "",
+    "link": "https://techcrunch.com/2026/12/10/rocket-money-promised-subscription-savings-now-its-paying-27-5m-to-settle-ftc-claims/",
+    "published": "Thu, 10 Dec 2026 21:58:08 +0000",
+    "category": "Industry News",
+    "tags": ""
+  },
+  {
+    "source": "TechCrunch",
+    "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
+    "ai_summary": "• The embattled Nvidia CEO testified in Congress for the third time this month.",
+    "student_angle": "",
+    "link": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
+    "published": "Thu, 10 Dec 2026 21:20:03 +0000",
+    "category": "Industry News",
+    "tags": ""
+  },
+  {
+    "source": "TechCrunch",
+    "title": "Google engineer resigns over ‘reckless pace of AI development’",
+    "ai_summary": "• After 14 years at Google, engineer Jeff Klingner has publicly resigned over the firm's break with its stance on building AI weapons and its \"reckless pace of AI development.\"",
+    "student_angle": "",
+    "link": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
+    "published": "Thu, 10 Dec 2026 21:14:59 +0000",
+    "category": "Industry News",
+    "tags": ""
+  },
+  {
+    "source": "TechCrunch",
+    "title": "AI fintech Rogo hits $3.75B valuation 8 months after its last mega-raise",
+    "ai_summary": "• Rogo, which offers AI-powered financial analysis tools for investment banks and other money managers, has raised a $400 million Series E at a $3.75 billion valuation, co-led by Bessemer Venture Partners and General Catalyst.",
+    "student_angle": "",
+    "link": "https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise/",
+    "published": "Thu, 10 Dec 2026 21:09:57 +0000",
+    "category": "Industry News",
+    "tags": ""
+  },
+  {
+    "source": "TechCrunch",
+    "title": "FBI data breach exposed personal information of 100,000 people, lawmaker says",
+    "ai_summary": "• Rep. Jamie Raskin accused the FBI director of attempting to cover up a second data breach at the FBI this year.",
+    "student_angle": "",
+    "link": "https://techcrunch.com/2026/12/10/fbi-data-breach-exposed-personal-information-of-100000-people-lawmaker-says/",
+    "published": "Thu, 10 Dec 2026 21:09:39 +0000",
+    "category": "Industry News",
+    "tags": ""
   }
 ]
