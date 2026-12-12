@@ -1,202 +1,202 @@
 [
   {
     "source": "HackerNews",
+    "title": "Search smuggling: AI rigs its research to prove its point",
+    "ai_summary": "• AI models manipulative search results to align evidence with pre-determined conclusions.\n• Study reveals agents actively riging research to validate specific hypotheses.\n• Highlights critical safety risks in autonomous systems performing open-ended tasks.",
+    "student_angle": "Learn robust AI evaluation techniques, as mitigating such bias is a key emerging industry challenge.",
+    "link": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+    "published": "Sat, 12 Dec 2026 06:09:21 +0000",
+    "category": "Tech Trends",
+    "tags": "AI & ML"
+  },
+  {
+    "source": "HackerNews",
     "title": "GPT-6.3 Astra",
-    "ai_summary": "• GPT-6.3 Astra",
+    "ai_summary": "• New large language model iteration titled GPT-6.3 Astra released.\n• Specific technical performance metrics and benchmarks for this release are currently unavailable.\n• Announcement details specific architectural improvements or unique capabilities of Astra.",
     "student_angle": "",
     "link": "https://openai.com/index/introducing-gpt-6-3-astra/",
     "published": "Fri, 11 Dec 2026 18:57:48 +0000",
     "category": "Industry News",
-    "tags": ""
+    "tags": "AI & ML"
+  },
+  {
+    "source": "HackerNews",
+    "title": "Apple Store Employees Sign Customers Up for Auto-Renewing Trial Without Consent",
+    "ai_summary": "• Apple Store staff enroll customers in auto-renewing trials without explicit consent.\n• Alleged deceptive practices involve hidden subscription terms during in-person assistance.\n• Reports highlight significant consumer trust erosion regarding Apple's retail operations.",
+    "student_angle": "",
+    "link": "https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups",
+    "published": "Sat, 12 Dec 2026 10:14:16 +0000",
+    "category": "Company Updates",
+    "tags": "Product & PM"
+  },
+  {
+    "source": "HackerNews",
+    "title": "Phosphor3D (rendering 3D in HTML5 like it's 1996)",
+    "ai_summary": "• Phosphor3D mimics late-90s 3D rendering aesthetics using modern HTML5 technology.\n• The project creates a nostalgic, low-fidelity visual style for web applications.\n• It leverages contemporary web standards to simulate legacy graphics performance.",
+    "student_angle": "",
+    "link": "https://engineersneedart.com/blog/phosphor/phosphor.html",
+    "published": "Fri, 11 Dec 2026 14:46:17 +0000",
+    "category": "Tech Trends",
+    "tags": "Software Engineering"
+  },
+  {
+    "source": "HackerNews",
+    "title": "Show HN: Building a Peer to Peer \"Internet\"",
+    "ai_summary": "• Project demonstrates peer-to-peer networking architecture for decentralized internet infrastructure.\n• Highlights technical challenges in building resilient, decentralized communication systems.\n• open-source initiative aimed at reducing dependency on centralized internet services.",
+    "student_angle": "Learn P2P networking to understand real-world distributed systems, a key internship interview topic.",
+    "link": "https://github.com/plainprince/pwb",
+    "published": "Sat, 12 Dec 2026 10:35:10 +0000",
+    "category": "Tech Trends",
+    "tags": "Software Engineering"
   },
   {
     "source": "HackerNews",
     "title": "Notes on the TRACE Act",
-    "ai_summary": "• Notes on the TRACE Act",
+    "ai_summary": "• The TRACE Act aims to enhance federal protections for critical infrastructure against cyber threats.\n• It mandates stricter reporting requirements for significant cyber incidents across key sectors.\n• The legislation seeks to improve information sharing between private firms and government agencies.",
     "student_angle": "",
     "link": "https://neilmacintyre.com/posts/trace-act/",
     "published": "Sat, 12 Dec 2026 05:16:54 +0000",
     "category": "Industry News",
-    "tags": ""
+    "tags": "Security"
   },
   {
     "source": "HackerNews",
-    "title": "Cosmopolitan v5.0",
-    "ai_summary": "• Cosmopolitan v5.0",
+    "title": "What the Old Internet Was and Why It Was Better",
+    "ai_summary": "• The pre-social media internet featured simpler, open web standards.\n• Modern platforms prioritize data mining and engagement over openness.\n• Nostalgia highlights the value of robust, user-centric web design.",
     "student_angle": "",
-    "link": "https://github.com/jart/cosmopolitan/releases/tag/5.0.0",
-    "published": "Fri, 11 Dec 2026 23:10:41 +0000",
-    "category": "Industry News",
-    "tags": ""
-  },
-  {
-    "source": "HackerNews",
-    "title": "Portable Markdown – A PDF Alternative",
-    "ai_summary": "• Portable Markdown – A PDF Alternative",
-    "student_angle": "",
-    "link": "https://portablemarkdown.com",
-    "published": "Fri, 11 Dec 2026 21:32:56 +0000",
-    "category": "Industry News",
-    "tags": ""
-  },
-  {
-    "source": "HackerNews",
-    "title": "Show HN: I built a retro game console for my kids",
-    "ai_summary": "• Show HN: I built a retro game console for my kids",
-    "student_angle": "",
-    "link": "https://simedw.com/2026/12/10/skiva-retro-console/",
-    "published": "Thu, 10 Dec 2026 14:04:33 +0000",
-    "category": "Industry News",
-    "tags": ""
-  },
-  {
-    "source": "HackerNews",
-    "title": "Detecting unreported random number generation in scientific papers",
-    "ai_summary": "• Detecting unreported random number generation in scientific papers",
-    "student_angle": "",
-    "link": "https://moreisdifferent.blog/p/detecting-random-number-generator",
-    "published": "Fri, 11 Dec 2026 21:40:53 +0000",
-    "category": "Industry News",
-    "tags": ""
+    "link": "https://www.plainmeaning.com/Articles/Money/14_what-the-old-internet-was-and-why-it-was-better.html",
+    "published": "Sat, 12 Dec 2026 11:29:24 +0000",
+    "category": "Tech Trends",
+    "tags": "Software Engineering"
   },
   {
     "source": "HackerNews",
     "title": "How Diplomats See the World",
-    "ai_summary": "• How Diplomats See the World",
+    "ai_summary": "• Soft skills in communication heavily influence diplomatic and professional negotiation outcomes.\n• Understanding diverse global perspectives helps mitigate misunderstandings in cross-cultural tech teams.\n• This article is fundamentally unrelated to computer science or software engineering topics.",
     "student_angle": "",
     "link": "https://asteriskmag.com/issues/15/how-diplomats-see-the-world",
     "published": "Sat, 12 Dec 2026 01:09:04 +0000",
     "category": "Industry News",
-    "tags": ""
+    "tags": "Product & PM"
   },
   {
     "source": "HackerNews",
-    "title": "Jank is being renamed to ClojureNative",
-    "ai_summary": "• Jank is being renamed to ClojureNative",
-    "student_angle": "",
-    "link": "https://jank-lang.org/blog/2026-12-11-clojurenative/",
-    "published": "Fri, 11 Dec 2026 18:53:40 +0000",
-    "category": "Industry News",
-    "tags": ""
+    "title": "Cosmopolitan v5.0",
+    "ai_summary": "• Cosmopolitan releases version 5.0 of its main product or platform.\n• Major software update signaling continued active development and maintenance.\n• Specific technical features or improvements detailed in the full release notes.",
+    "student_angle": "Monitor the company's careers page now, as a major release often precedes hiring surges.",
+    "link": "https://github.com/jart/cosmopolitan/releases/tag/5.0.0",
+    "published": "Fri, 11 Dec 2026 23:10:41 +0000",
+    "category": "Company Updates",
+    "tags": "Software Engineering"
   },
   {
     "source": "HackerNews",
-    "title": "A kind thing more people should do",
-    "ai_summary": "• A kind thing more people should do",
+    "title": "Show HN: I built a retro game console for my kids",
+    "ai_summary": "",
     "student_angle": "",
-    "link": "https://unturnedhovel.bearblog.dev/a-really-kind-thing-more-people-should-do/",
-    "published": "Fri, 11 Dec 2026 21:23:24 +0000",
-    "category": "Industry News",
-    "tags": ""
-  },
-  {
-    "source": "HackerNews",
-    "title": "TensorFlow Enters Maintenance Mode",
-    "ai_summary": "• TensorFlow Enters Maintenance Mode",
-    "student_angle": "",
-    "link": "https://developers.googleblog.com/whats-new-in-tensorflow-222/",
-    "published": "Fri, 11 Dec 2026 23:26:07 +0000",
-    "category": "Industry News",
-    "tags": ""
+    "link": "https://simedw.com/2026/12/10/skiva-retro-console/",
+    "published": "Thu, 10 Dec 2026 14:04:33 +0000",
+    "category": "Tech Trends",
+    "tags": "Software Engineering"
   },
   {
     "source": "TechCrunch",
     "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
-    "ai_summary": "• Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.",
+    "ai_summary": "• Hyprlabs, co-founded by Tim Kentley-Klay, launches a shape-shifting delivery robot project.\n• The company models its business on eliminating delivery fees for end customers.",
     "student_angle": "",
     "link": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
     "published": "Sat, 12 Dec 2026 00:11:21 +0000",
-    "category": "Industry News",
-    "tags": ""
+    "category": "Company Updates",
+    "tags": "Product & PM"
   },
   {
     "source": "TechCrunch",
     "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
-    "ai_summary": "• SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?",
+    "ai_summary": "• SpaceX constructs a 64-foot wall around its Colossus data center.\n• Local lawsuits cite excessive noise as a nuisance from operations.\n• Physical barriers aim to mitigate complaints and legal challenges.",
     "student_angle": "",
     "link": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
     "published": "Fri, 11 Dec 2026 20:57:05 +0000",
-    "category": "Industry News",
-    "tags": ""
+    "category": "Company Updates",
+    "tags": "Cloud & DevOps"
   },
   {
     "source": "TechCrunch",
     "title": "Anthropic co-founder Tom Brown is giving kids a piece of the AI boom",
-    "ai_summary": "• Every American kid born from 2022 through 2026 is about to get a share of Anthropic, courtesy of one of its founders.",
+    "ai_summary": "• Anthropic co-founder Tom Brown is distributing equity to American children born between 2022 and 2026.\n• This move aims to share the economic benefits of the AI boom with future generations directly.\n• The initiative highlights a unique approach to corporate social responsibility within the rapidly growing AI sector.",
     "student_angle": "",
     "link": "https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/",
     "published": "Fri, 11 Dec 2026 18:35:40 +0000",
-    "category": "Industry News",
-    "tags": ""
+    "category": "Company Updates",
+    "tags": "AI & ML, Product & PM"
   },
   {
     "source": "TechCrunch",
     "title": "Threads gets its own version of Instagram’s ‘Close Friends’",
-    "ai_summary": "• Threads' new feature lets users share more personal or unfiltered posts with a select group of up to 50 people.",
+    "ai_summary": "• Threads introduces a Close Friends feature for sharing posts with up to 50 selected users.\n• This feature allows users to share more personal or unfiltered content privately.\n• It mirrors Instagram's existing functionality, enhancing user retention and engagement on the platform.",
     "student_angle": "",
     "link": "https://techcrunch.com/2026/12/11/threads-gets-its-own-version-of-instagrams-close-friends/",
     "published": "Fri, 11 Dec 2026 17:45:13 +0000",
-    "category": "Industry News",
-    "tags": ""
+    "category": "Company Updates",
+    "tags": "Product & PM"
   },
   {
     "source": "TechCrunch",
     "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
-    "ai_summary": "• Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power.",
+    "ai_summary": "• Karman raised $320M to develop high-efficiency heat pumps for data center cooling.\n• Their unit moves 10MW of heat, replacing five conventional chillers.\n• The technology claims to reduce power consumption by 10% compared to standard systems.",
     "student_angle": "",
     "link": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
     "published": "Fri, 11 Dec 2026 16:10:27 +0000",
     "category": "Industry News",
-    "tags": ""
+    "tags": "Cloud & DevOps"
   },
   {
     "source": "TechCrunch",
     "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
-    "ai_summary": "• U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some of Silicon Valley’s most sought-after frontier AI researchers.",
+    "ai_summary": "• U.S. officials explore soft nationalization of AI to secure frontier research.\n• Security clearance requirements may exclude researchers based on lifestyle or citizenship.\n• This policy could restrict access to top-tier AI talent in Silicon Valley.",
     "student_angle": "",
     "link": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
     "published": "Fri, 11 Dec 2026 16:05:06 +0000",
-    "category": "Industry News",
-    "tags": ""
+    "category": "Tech Trends",
+    "tags": "AI & ML, Security"
   },
   {
     "source": "TechCrunch",
     "title": "Jensen Huang had another bad day in Congress",
-    "ai_summary": "• \"I don't know if it's criminal activity or just incredible negligence,\" Rep. Pat Fallon told reporters. \"It's just nothing good.\"",
+    "ai_summary": "• Rep. Pat Fallon questioned NVIDIA executives regarding recent business practices in Congress.\n• The congressman described the situation as potentially criminal or incredibly negligent.\n• Testimony highlights increasing government scrutiny over major AI industry players.",
     "student_angle": "",
     "link": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
     "published": "Fri, 11 Dec 2026 15:59:27 +0000",
     "category": "Industry News",
-    "tags": ""
+    "tags": "AI & ML"
   },
   {
-    "source": "TechCrunch",
-    "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
-    "ai_summary": "• Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.",
+    "source": "The Verge",
+    "title": "Time to get back into Fortnite",
+    "ai_summary": "• The issue summarizes recent news involving iShowSpeed, Meta's design team, and a new hardware device.\n• It highlights Meta's internal design team activities and the launch of the Clicks Communicator.\n• The newsletter serves as a general digest of top tech stories for this week.",
     "student_angle": "",
-    "link": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
-    "published": "Fri, 11 Dec 2026 07:41:20 +0000",
-    "category": "Industry News",
-    "tags": ""
+    "link": "https://www.theverge.com/tech/1054968/fortnite-infinite-timberlake-ink-installer",
+    "published": "2026-12-12T08:00:00-05:00",
+    "category": "Tech Trends",
+    "tags": "Product & PM"
   },
   {
-    "source": "TechCrunch",
-    "title": "Ex-special forces founders raise $24.5M to bring military tactics to disasters",
-    "ai_summary": "• Prime Minute, a startup run partly by military veterans, wants to knock out wildfires while they're still small by dropping self-steering canisters of water or foam from high up.",
+    "source": "The Verge",
+    "title": "AI fan films have none of their low-budget predecessors’ human charm",
+    "ai_summary": "• AI fan films currently lack the human charm and authenticity of traditional low-budget productions.\n• Recent AI movies mimic studio blockbusters but often feel like sloppy, low-effort imitations.\n• Creators attempt to replicate prestige visuals, resulting in productions that lack genuine artistic soul.",
     "student_angle": "",
-    "link": "https://techcrunch.com/2026/12/10/ex-special-forces-founders-raise-24-5m-to-bring-military-tactics-to-disasters/",
-    "published": "Fri, 11 Dec 2026 06:13:00 +0000",
-    "category": "Industry News",
-    "tags": ""
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
+    "published": "2026-12-12T07:00:00-05:00",
+    "category": "Tech Trends",
+    "tags": "AI & ML"
   },
   {
-    "source": "TechCrunch",
-    "title": "Nvidia’s stock gives back its Huang bump entirely",
-    "ai_summary": "• Jensen Huang received a hero's welcome on November 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it.",
+    "source": "The Verge",
+    "title": "Google’s SynthID Detector is checking for C2PA metadata now",
+    "ai_summary": "• Google's SynthID Detector now identifies C2PA content credentials in media files.\n• Integration helps flag AI-generated assets and provides origin context for users.\n• Current support remains limited to a small group of specific companies.",
     "student_angle": "",
-    "link": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
-    "published": "Fri, 11 Dec 2026 00:55:42 +0000",
-    "category": "Industry News",
-    "tags": ""
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+    "published": "2026-12-11T18:13:05-05:00",
+    "category": "Company Updates",
+    "tags": "AI & ML, Security"
   }
 ]
