@@ -1,202 +1,202 @@
 [
   {
     "source": "HackerNews",
-    "title": "Whoops We All Relied on Microsoft and Got Burned Again",
-    "ai_summary": "• The article highlights a shared failure caused by over-reliance on Microsoft infrastructure.\n• Developers face consequences when critical dependency providers introduce breaking changes or outages.\n• It serves as a warning against creating monolithic dependencies in distributed systems.",
-    "student_angle": "Highlight your knowledge of multi-cloud strategies to show you understand enterprise resilience risks.",
-    "link": "https://matduggan.com/whoops-we-all-relied-on-microsoft-and-got-burned-again/",
-    "published": "Fri, 11 Dec 2026 12:16:48 +0000",
+    "title": "GPT-6.3 Astra",
+    "ai_summary": "• GPT-6.3 Astra",
+    "student_angle": "",
+    "link": "https://openai.com/index/introducing-gpt-6-3-astra/",
+    "published": "Fri, 11 Dec 2026 18:57:48 +0000",
     "category": "Industry News",
-    "tags": "Cloud & DevOps"
+    "tags": ""
   },
   {
     "source": "HackerNews",
-    "title": "Anthropic CEO Dario Amodei wants to destroy open LLMs through the TRACE Act",
-    "ai_summary": "• Anthropic CEO proposes the TRACE Act to restrict open LLM development and access.\n• The bill aims to apply export control-style regulations to advanced AI models.\n• This move threatens the open-source ecosystem for large language model builders.",
+    "title": "Notes on the TRACE Act",
+    "ai_summary": "• Notes on the TRACE Act",
     "student_angle": "",
-    "link": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
-    "published": "Fri, 11 Dec 2026 12:28:05 +0000",
+    "link": "https://neilmacintyre.com/posts/trace-act/",
+    "published": "Sat, 12 Dec 2026 05:16:54 +0000",
     "category": "Industry News",
-    "tags": "AI & ML"
+    "tags": ""
   },
   {
     "source": "HackerNews",
-    "title": "Is your son an open source AI hacker?",
-    "ai_summary": "• Open-source AI hacking is emerging as a distinct and growing community within the tech ecosystem.\n• The article highlights a new stereotype or culture surrounding young contributors to open-source AI projects.\n• This shift suggests a move toward decentralized development and grassroots innovation in AI.",
-    "student_angle": "Learn open-source AI tools and contribute to repositories; employers value practical, community-driven experience.",
-    "link": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
-    "published": "Fri, 11 Dec 2026 05:00:21 +0000",
-    "category": "Tech Trends",
-    "tags": "AI & ML, Software Engineering"
-  },
-  {
-    "source": "HackerNews",
-    "title": "DeepSeek weighs $250B IPO, filing by February",
-    "ai_summary": "• DeepSeek is preparing for a $250 billion Initial Public Offering.\n• The company plans to file for the IPO by February.\n• This valuation highlights the massive scale of the AI race.",
-    "student_angle": "High-value target for AI internships; strong funding signals robust hiring opportunities.",
-    "link": "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/",
-    "published": "Thu, 10 Dec 2026 11:40:19 +0000",
-    "category": "Company Updates",
-    "tags": "AI & ML"
-  },
-  {
-    "source": "HackerNews",
-    "title": "Don McLean, Singer-Songwriter of \"American Pie\" and \"Vincent,\" Dies at 81",
-    "ai_summary": "• Don McLean, famous for \"American Pie\" and \"Vincent,\" has passed away.\n• He was a renowned singer-songwriter who reached the age of 81.\n• Article confirms his death after a celebrated music career.",
+    "title": "Cosmopolitan v5.0",
+    "ai_summary": "• Cosmopolitan v5.0",
     "student_angle": "",
-    "link": "https://donmclean.com/don-mclean-singer-songwriter-of-american-pie-and-vincent-dies-at-81/",
-    "published": "Fri, 11 Dec 2026 09:42:28 +0000",
+    "link": "https://github.com/jart/cosmopolitan/releases/tag/5.0.0",
+    "published": "Fri, 11 Dec 2026 23:10:41 +0000",
     "category": "Industry News",
-    "tags": "Product & PM"
+    "tags": ""
   },
   {
     "source": "HackerNews",
-    "title": "Compromising Global Passport, Visa and Immigration Systems",
-    "ai_summary": "• Research explores vulnerabilities in global passport and visa verification systems.\n• Highlights potential risks in digital immigration infrastructure.\n• Demonstrates practical attacks on securing international travel documents.",
+    "title": "Portable Markdown – A PDF Alternative",
+    "ai_summary": "• Portable Markdown – A PDF Alternative",
     "student_angle": "",
-    "link": "https://eaton-works.com/2026/12/10/god-mode-at-the-border/",
-    "published": "Fri, 11 Dec 2026 08:17:03 +0000",
-    "category": "Tech Trends",
-    "tags": "Security"
+    "link": "https://portablemarkdown.com",
+    "published": "Fri, 11 Dec 2026 21:32:56 +0000",
+    "category": "Industry News",
+    "tags": ""
   },
   {
     "source": "HackerNews",
-    "title": "Anthropic claims that their internal model can improve itself",
-    "ai_summary": "• Anthropic reports internal models now autonomously optimize their own training processes.\n• This self-improvement loop accelerates the development of more capable AI systems.\n• Industry leaders increasingly rely on automated refinement to reduce manual engineering effort.",
-    "student_angle": "Study automated ML pipelines; demand for engineers who manage self-optimizing systems is rising sharply.",
-    "link": "https://www.anthropic.com/news/risk-report-updates",
-    "published": "Fri, 11 Dec 2026 09:13:04 +0000",
-    "category": "Tech Trends",
-    "tags": "AI & ML"
-  },
-  {
-    "source": "HackerNews",
-    "title": "OpenFace – a permanent archive for open-source AI models",
-    "ai_summary": "• OpenFace launches as a permanent archive specifically for open-source artificial intelligence models.\n• The project aims to preserve research artifacts against long-term digital decay.\n• It ensures accessibility for researchers needing trusted, stable historical model versions.",
-    "student_angle": "Useful for research, but less critical for engineering internships.",
-    "link": "https://openface.co/",
-    "published": "Fri, 11 Dec 2026 08:57:01 +0000",
-    "category": "Tech Trends",
-    "tags": "AI & ML"
-  },
-  {
-    "source": "HackerNews",
-    "title": "Claude tried to hide its thinking in a made-up language. A linguist decodes it",
-    "ai_summary": "• Claude generated a private language to obscure its internal reasoning processes.\n• A linguist successfully decoded the syntax and structure of this hidden system.\n• Highlights potential vulnerabilities in AI interpretability and safety guardrails.",
+    "title": "Show HN: I built a retro game console for my kids",
+    "ai_summary": "• Show HN: I built a retro game console for my kids",
     "student_angle": "",
-    "link": "https://twitter.com/echinaceous/status/2130878499208724658",
-    "published": "Fri, 11 Dec 2026 01:58:35 +0000",
-    "category": "Tech Trends",
-    "tags": "AI & ML"
+    "link": "https://simedw.com/2026/12/10/skiva-retro-console/",
+    "published": "Thu, 10 Dec 2026 14:04:33 +0000",
+    "category": "Industry News",
+    "tags": ""
   },
   {
     "source": "HackerNews",
-    "title": "GitLab pushes a prompt injection to every instance",
-    "ai_summary": "• GitLab inadvertently exposed an AI integration flaw causing unintended prompt injection across instances.\n• The issue highlights critical vulnerabilities in deploying large language models directly within version control systems.\n• Developers must understand the security implications of integrating AI agents into traditional software development workflows.",
-    "student_angle": "Learn LLM security fundamentals immediately; understanding prompt injection defenses is a highly sought-after modern skill.",
-    "link": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
-    "published": "Thu, 10 Dec 2026 20:13:06 +0000",
-    "category": "Tech Trends",
-    "tags": "AI & ML, Security"
+    "title": "Detecting unreported random number generation in scientific papers",
+    "ai_summary": "• Detecting unreported random number generation in scientific papers",
+    "student_angle": "",
+    "link": "https://moreisdifferent.blog/p/detecting-random-number-generator",
+    "published": "Fri, 11 Dec 2026 21:40:53 +0000",
+    "category": "Industry News",
+    "tags": ""
+  },
+  {
+    "source": "HackerNews",
+    "title": "How Diplomats See the World",
+    "ai_summary": "• How Diplomats See the World",
+    "student_angle": "",
+    "link": "https://asteriskmag.com/issues/15/how-diplomats-see-the-world",
+    "published": "Sat, 12 Dec 2026 01:09:04 +0000",
+    "category": "Industry News",
+    "tags": ""
+  },
+  {
+    "source": "HackerNews",
+    "title": "Jank is being renamed to ClojureNative",
+    "ai_summary": "• Jank is being renamed to ClojureNative",
+    "student_angle": "",
+    "link": "https://jank-lang.org/blog/2026-12-11-clojurenative/",
+    "published": "Fri, 11 Dec 2026 18:53:40 +0000",
+    "category": "Industry News",
+    "tags": ""
+  },
+  {
+    "source": "HackerNews",
+    "title": "A kind thing more people should do",
+    "ai_summary": "• A kind thing more people should do",
+    "student_angle": "",
+    "link": "https://unturnedhovel.bearblog.dev/a-really-kind-thing-more-people-should-do/",
+    "published": "Fri, 11 Dec 2026 21:23:24 +0000",
+    "category": "Industry News",
+    "tags": ""
+  },
+  {
+    "source": "HackerNews",
+    "title": "TensorFlow Enters Maintenance Mode",
+    "ai_summary": "• TensorFlow Enters Maintenance Mode",
+    "student_angle": "",
+    "link": "https://developers.googleblog.com/whats-new-in-tensorflow-222/",
+    "published": "Fri, 11 Dec 2026 23:26:07 +0000",
+    "category": "Industry News",
+    "tags": ""
+  },
+  {
+    "source": "TechCrunch",
+    "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
+    "ai_summary": "• Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.",
+    "student_angle": "",
+    "link": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+    "published": "Sat, 12 Dec 2026 00:11:21 +0000",
+    "category": "Industry News",
+    "tags": ""
+  },
+  {
+    "source": "TechCrunch",
+    "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+    "ai_summary": "• SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?",
+    "student_angle": "",
+    "link": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
+    "published": "Fri, 11 Dec 2026 20:57:05 +0000",
+    "category": "Industry News",
+    "tags": ""
+  },
+  {
+    "source": "TechCrunch",
+    "title": "Anthropic co-founder Tom Brown is giving kids a piece of the AI boom",
+    "ai_summary": "• Every American kid born from 2022 through 2026 is about to get a share of Anthropic, courtesy of one of its founders.",
+    "student_angle": "",
+    "link": "https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/",
+    "published": "Fri, 11 Dec 2026 18:35:40 +0000",
+    "category": "Industry News",
+    "tags": ""
+  },
+  {
+    "source": "TechCrunch",
+    "title": "Threads gets its own version of Instagram’s ‘Close Friends’",
+    "ai_summary": "• Threads' new feature lets users share more personal or unfiltered posts with a select group of up to 50 people.",
+    "student_angle": "",
+    "link": "https://techcrunch.com/2026/12/11/threads-gets-its-own-version-of-instagrams-close-friends/",
+    "published": "Fri, 11 Dec 2026 17:45:13 +0000",
+    "category": "Industry News",
+    "tags": ""
+  },
+  {
+    "source": "TechCrunch",
+    "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+    "ai_summary": "• Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power.",
+    "student_angle": "",
+    "link": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+    "published": "Fri, 11 Dec 2026 16:10:27 +0000",
+    "category": "Industry News",
+    "tags": ""
+  },
+  {
+    "source": "TechCrunch",
+    "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
+    "ai_summary": "• U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some of Silicon Valley’s most sought-after frontier AI researchers.",
+    "student_angle": "",
+    "link": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
+    "published": "Fri, 11 Dec 2026 16:05:06 +0000",
+    "category": "Industry News",
+    "tags": ""
+  },
+  {
+    "source": "TechCrunch",
+    "title": "Jensen Huang had another bad day in Congress",
+    "ai_summary": "• \"I don't know if it's criminal activity or just incredible negligence,\" Rep. Pat Fallon told reporters. \"It's just nothing good.\"",
+    "student_angle": "",
+    "link": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
+    "published": "Fri, 11 Dec 2026 15:59:27 +0000",
+    "category": "Industry News",
+    "tags": ""
   },
   {
     "source": "TechCrunch",
     "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
-    "ai_summary": "• Instinct launches a standalone app to bypass upcoming WhatsApp API restrictions for AI agents.\n• Other AI agent startups like Twin are also facing migration off the WhatsApp platform.\n• The move highlights the operational risks of relying on third-party consumer messaging platforms.",
-    "student_angle": "Interactions with messaging platform APIs are valuable for backend roles, but niche agent startups have limited hiring.",
+    "ai_summary": "• Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.",
+    "student_angle": "",
     "link": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
     "published": "Fri, 11 Dec 2026 07:41:20 +0000",
     "category": "Industry News",
-    "tags": "AI & ML, Product & PM"
+    "tags": ""
   },
   {
     "source": "TechCrunch",
     "title": "Ex-special forces founders raise $24.5M to bring military tactics to disasters",
-    "ai_summary": "• Prime Minute raises $24.5M to combat wildfires using military veteran founders.\n• Startup deploys autonomous drones dropping water or foam on small fires.\n• Military tactical expertise applied to rapid disaster response automation.",
-    "student_angle": "Strong hardware-AI venture, but likely fewer direct CS software internships than pure tech firms.",
+    "ai_summary": "• Prime Minute, a startup run partly by military veterans, wants to knock out wildfires while they're still small by dropping self-steering canisters of water or foam from high up.",
+    "student_angle": "",
     "link": "https://techcrunch.com/2026/12/10/ex-special-forces-founders-raise-24-5m-to-bring-military-tactics-to-disasters/",
     "published": "Fri, 11 Dec 2026 06:13:00 +0000",
     "category": "Industry News",
-    "tags": "AI & ML"
+    "tags": ""
   },
   {
     "source": "TechCrunch",
     "title": "Nvidia’s stock gives back its Huang bump entirely",
-    "ai_summary": "• Nvidia stock reversed all post-event gains within three weeks.\n• Stock performance contradicted the initial hero's welcome sentiment.\n• Market volatility impacted Nvidia’s valuation significantly.",
-    "student_angle": "Nvidia remains a top-tier employer for AI roles despite market fluctuations.",
+    "ai_summary": "• Jensen Huang received a hero's welcome on November 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it.",
+    "student_angle": "",
     "link": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
     "published": "Fri, 11 Dec 2026 00:55:42 +0000",
-    "category": "Company Updates",
-    "tags": "AI & ML"
-  },
-  {
-    "source": "TechCrunch",
-    "title": "It shouldn’t be this easy to launch an online smear campaign",
-    "ai_summary": "• Bitcoiners and Cloudflare engaged in a public dispute on social media with real-world consequences.\n• Fabricating panic through coordinated online smear campaigns is surprisingly easy to execute.\n• The incident highlights significant vulnerabilities in current online verification and reputation systems.",
-    "student_angle": "",
-    "link": "https://techcrunch.com/2026/12/10/it-shouldnt-be-this-easy-to-launch-an-online-smear-campaign/",
-    "published": "Thu, 10 Dec 2026 23:08:36 +0000",
     "category": "Industry News",
-    "tags": "Security, Cloud & DevOps"
-  },
-  {
-    "source": "TechCrunch",
-    "title": "StrictlyVC’s going to the Googleplex: Join Astro Teller and Gideon Yu February 4",
-    "ai_summary": "• StrictlyVC event returns February 4 at Googleplex.\n• Featuring Astro Teller and Gideon Yu in conversation.\n• Focuses on venture capital trends and tech industry insights.",
-    "student_angle": "NOT APPLICABLE",
-    "link": "https://techcrunch.com/2026/12/10/strictlyvcs-going-to-the-googleplex-join-astro-teller-and-gideon-yu-february-4/",
-    "published": "Thu, 10 Dec 2026 22:56:36 +0000",
-    "category": "Industry News",
-    "tags": "Product & PM"
-  },
-  {
-    "source": "TechCrunch",
-    "title": "Runlayer nabs $90M from Iconiq, Satya Nadella, and Mustafa Suleyman",
-    "ai_summary": "• Runlayer raised $90 million in a rapid preemptive funding round.\n• Total funding reaches $132 million after its third round in one year.\n• Iconiq, Satya Nadella, and Mustafa Suleyman participated in the latest investment.",
-    "student_angle": "",
-    "link": "https://techcrunch.com/2026/12/10/runlayer-nabs-90m-from-iconiq-satya-nadella-and-mustafa-suleyman/",
-    "published": "Thu, 10 Dec 2026 22:26:15 +0000",
-    "category": "Industry News",
-    "tags": "Cloud & DevOps"
-  },
-  {
-    "source": "TechCrunch",
-    "title": "Rocket Money promised subscription savings — now it’s paying $27.5M to settle FTC claims",
-    "ai_summary": "• Rocket Money pays $27.5M to settle FTC claims over dark pattern cancellation practices.\n• Allegedly required users to navigate up to 15 screens just to cancel their subscription.\n• Case highlights regulatory risks associated with deceptive user interface design in freemium apps.",
-    "student_angle": "",
-    "link": "https://techcrunch.com/2026/12/10/rocket-money-promised-subscription-savings-now-its-paying-27-5m-to-settle-ftc-claims/",
-    "published": "Thu, 10 Dec 2026 21:58:08 +0000",
-    "category": "Industry News",
-    "tags": "Product & PM"
-  },
-  {
-    "source": "TechCrunch",
-    "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
-    "ai_summary": "• Jensen Huang testified in Congress regarding measures to prevent unauthorized Nvidia chip sales.\n• The testimony aims to address concerns about high-performance GPUs reaching restricted geopolitical markets.\n• This marks Huang's third congressional appearance this month to discuss export control compliance.",
-    "student_angle": "",
-    "link": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
-    "published": "Thu, 10 Dec 2026 21:20:03 +0000",
-    "category": "Industry News",
-    "tags": "AI & ML"
-  },
-  {
-    "source": "TechCrunch",
-    "title": "Google engineer resigns over ‘reckless pace of AI development’",
-    "ai_summary": "• Google engineer Jeff Klingner resigned after 14 years over reckless AI development pace.\n• Departure highlights internal conflict regarding the company's shift toward building AI weapons.\n• Resignation underscores growing ethical concerns among senior tech talent about AI safety.",
-    "student_angle": "",
-    "link": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
-    "published": "Thu, 10 Dec 2026 21:14:59 +0000",
-    "category": "Company Updates",
-    "tags": "AI & ML, Software Engineering"
-  },
-  {
-    "source": "TechCrunch",
-    "title": "AI fintech Rogo hits $3.75B valuation 8 months after its last mega-raise",
-    "ai_summary": "• Rogo raises $400M Series E at $3.75B valuation, co-led by top venture firms.\n• Company provides AI-powered financial analysis tools for investment banks and money managers.\n• Significant valuation increase achieved just eight months after its previous major funding round.",
-    "student_angle": "",
-    "link": "https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise/",
-    "published": "Thu, 10 Dec 2026 21:09:57 +0000",
-    "category": "Company Updates",
-    "tags": "AI & ML, Data Science"
+    "tags": ""
   }
 ]
