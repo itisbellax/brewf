@@ -1,202 +1,202 @@
 [
   {
     "source": "HackerNews",
+    "title": "As medical bills crush Americans, healthcare CEOs take home $4.3B",
+    "ai_summary": "• Healthcare executives collected $4.3 billion in compensation last year.\n• Rising medical costs continue to strain American households significantly.\n• Income disparity persists within the major healthcare sector.",
+    "student_angle": "",
+    "link": "https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/",
+    "published": "Sun, 13 Dec 2026 13:10:05 +0000",
+    "category": "Industry News",
+    "tags": "Data Science"
+  },
+  {
+    "source": "HackerNews",
+    "title": "Disappearing White Christmas",
+    "ai_summary": "• Climate change science predicts decreasing frequency of traditional snowy Christmases in Europe and North America.\n• Temperature anomalies are disrupting historical winter weather patterns and seasonal expectations globally.\n• Scientific analysis confirms significant long-term shifts in global temperature and precipitation metrics.",
+    "student_angle": "",
+    "link": "https://www.adriankrebs.ch/blog/white-christmas/",
+    "published": "Sun, 13 Dec 2026 10:33:27 +0000",
+    "category": "Industry News",
+    "tags": "Data Science"
+  },
+  {
+    "source": "HackerNews",
+    "title": "Ask HN: What are you optimistic about?",
+    "ai_summary": "• Community shares personal optimism about technology's future direction.\n• Highlights positive aspects of engineering work and industry culture.\n• Offers a refreshing counter-narrative to typical tech pessimism.",
+    "student_angle": "",
+    "link": "https://news.ycombinator.com/item?id=50872798",
+    "published": "Sun, 13 Dec 2026 04:16:47 +0000",
+    "category": "Tech Trends",
+    "tags": "Software Engineering"
+  },
+  {
+    "source": "HackerNews",
+    "title": "Engineered fabric cools skin by up to 12°C in extreme heat",
+    "ai_summary": "• New fabric reduces skin temperature by twelve degrees in extreme heat.\n• Engineering advances focus on thermal management for human comfort.\n• Material science integrates computational design for heat dissipation.",
+    "student_angle": "",
+    "link": "https://www.kaust.edu.sa/en/news/engineered-fabric-cools-skin-by-up-to-12-degrees-celsius-in-extreme-heat",
+    "published": "Sun, 13 Dec 2026 11:30:43 +0000",
+    "category": "Tech Trends",
+    "tags": "AI & ML"
+  },
+  {
+    "source": "HackerNews",
+    "title": "Apple's password reset is offline with error 503",
+    "ai_summary": "• Apple's password reset service is currently experiencing widespread downtime.\n• Users report receiving error 503, indicating the server is unavailable.\n• The issue highlights dependency on third-party hosting infrastructure for critical services.",
+    "student_angle": "",
+    "link": "https://iforgot.apple.com/",
+    "published": "Sun, 13 Dec 2026 12:37:27 +0000",
+    "category": "Company Updates",
+    "tags": "Cloud & DevOps"
+  },
+  {
+    "source": "HackerNews",
+    "title": "Memory safe C and C++, checked at compile time",
+    "ai_summary": "• Introduces compile-time memory safety checks for existing C and C++ codebases.\n• Aims to eliminate common vulnerabilities without requiring a full language migration.\n• Enhances reliability and security in legacy systems used across industries.",
+    "student_angle": "Learn these verification techniques to understand emerging safety standards and boost your technical profile.",
+    "link": "https://safe-c-project.github.io/",
+    "published": "Sun, 13 Dec 2026 05:21:47 +0000",
+    "category": "Tech Trends",
+    "tags": "Software Engineering, Security"
+  },
+  {
+    "source": "HackerNews",
     "title": "I found re-used images in Alzheimer's papers",
-    "ai_summary": "• I found re-used images in Alzheimer's papers",
+    "ai_summary": "• Researchers identified reused images across multiple published Alzheimer’s disease research papers.\n• This integrity issue raises concerns about the validity of conclusions in biological studies.\n• The discovery highlights the urgent need for checks in scientific publishing processes.",
     "student_angle": "",
     "link": "https://science.caseyhandmer.com/alzheimers/",
     "published": "Sat, 12 Dec 2026 21:44:48 +0000",
     "category": "Industry News",
-    "tags": ""
+    "tags": "AI & ML, Data Science"
   },
   {
     "source": "HackerNews",
-    "title": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
-    "ai_summary": "• OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
+    "title": "The extended Riemann hypothesis",
+    "ai_summary": "•\n•\n•",
     "student_angle": "",
     "link": "https://math.mit.edu/~drew/erh/",
     "published": "Sat, 12 Dec 2026 22:48:46 +0000",
-    "category": "Industry News",
-    "tags": ""
+    "category": "None",
+    "tags": "None"
   },
   {
     "source": "HackerNews",
-    "title": "Extracting Smart Home Device Firmware with Electromagnetic Fault Injection",
-    "ai_summary": "• Extracting Smart Home Device Firmware with Electromagnetic Fault Injection",
+    "title": "Periodic Table of Endangered Elements",
+    "ai_summary": "• Visualizes chemical elements facing extinction in the wild.\n• Highlights the critical environmental crisis affecting biodiversity.\n• Serves as an educational tool for science communication.",
     "student_angle": "",
-    "link": "https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md",
-    "published": "Sun, 13 Dec 2026 04:34:55 +0000",
-    "category": "Industry News",
-    "tags": ""
+    "link": "https://www.acs.org/green-chemistry-sustainability/research-innovation/endangered-elements.html",
+    "published": "Fri, 11 Dec 2026 21:26:20 +0000",
+    "category": "Tech Trends",
+    "tags": "Data Science"
   },
   {
     "source": "HackerNews",
     "title": "The abc conjecture [pdf]",
-    "ai_summary": "• The abc conjecture [pdf]",
+    "ai_summary": "• The abc conjecture, a famous number theory problem, was published in PDF format.\n• This mathematical hypothesis connects prime factorizations and remains unproven for centuries.\n• The publication serves as a static documentation of a major mathematical challenge.",
     "student_angle": "",
     "link": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
     "published": "Sat, 12 Dec 2026 18:11:14 +0000",
-    "category": "Industry News",
-    "tags": ""
-  },
-  {
-    "source": "HackerNews",
-    "title": "S-Transistors Reports 99.86% Pilot-Line Wafer Yield for Graphene Transistors",
-    "ai_summary": "• S-Transistors Reports 99.86% Pilot-Line Wafer Yield for Graphene Transistors",
-    "student_angle": "",
-    "link": "https://quantumcomputingreport.com/s-transistors-reports-99-86-pilot-line-wafer-yield-for-graphene-based-superconducting-transistors/",
-    "published": "Sun, 13 Dec 2026 01:03:29 +0000",
-    "category": "Industry News",
-    "tags": ""
-  },
-  {
-    "source": "HackerNews",
-    "title": "Installing PWA just became way easier",
-    "ai_summary": "• Installing PWA just became way easier",
-    "student_angle": "",
-    "link": "https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/",
-    "published": "Sun, 13 Dec 2026 00:21:40 +0000",
-    "category": "Industry News",
-    "tags": ""
-  },
-  {
-    "source": "HackerNews",
-    "title": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
-    "ai_summary": "• TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
-    "student_angle": "",
-    "link": "https://github.com/McFredward/TableTop-Beamer",
-    "published": "Sat, 12 Dec 2026 17:02:50 +0000",
-    "category": "Industry News",
-    "tags": ""
-  },
-  {
-    "source": "HackerNews",
-    "title": "Cat Petting Simulator",
-    "ai_summary": "• Cat Petting Simulator",
-    "student_angle": "",
-    "link": "https://pet-the-cat.pages.dev/",
-    "published": "Sat, 12 Dec 2026 20:19:27 +0000",
-    "category": "Industry News",
-    "tags": ""
-  },
-  {
-    "source": "HackerNews",
-    "title": "Where does P-256 live in a passport?",
-    "ai_summary": "• Where does P-256 live in a passport?",
-    "student_angle": "",
-    "link": "https://unmitigatedrisk.com/2026/12/where-does-p-256-live-in-a-passport/",
-    "published": "Sun, 13 Dec 2026 02:51:43 +0000",
-    "category": "Industry News",
-    "tags": ""
-  },
-  {
-    "source": "HackerNews",
-    "title": "SSH-only operating system for the Macintosh SE",
-    "ai_summary": "• SSH-only operating system for the Macintosh SE",
-    "student_angle": "",
-    "link": "https://tinkerdifferent.com/threads/i-wrote-an-ssh-only-operating-system-for-the-macintosh-se-no-mac-os-underneath.5766/",
-    "published": "Sun, 13 Dec 2026 03:11:46 +0000",
-    "category": "Industry News",
-    "tags": ""
+    "category": "Tech Trends",
+    "tags": "AI & ML"
   },
   {
     "source": "TechCrunch",
     "title": "Brooklyn’s Pioneer Works says it’s ‘deeply sorry’ for hosting Palantir party",
-    "ai_summary": "• Pioneer Works continues to deal with the fallout from hosting a holiday party for Palantir.",
+    "ai_summary": "• Pioneer Works apologizes for hosting a controversial holiday party for Palantir.\n• The venue faces significant backlash and ongoing fallout from the event.\n• Palantir remains a polarizing figure in the tech and privacy community.",
     "student_angle": "",
     "link": "https://techcrunch.com/2026/12/12/brooklyns-pioneer-works-says-its-deeply-sorry-for-hosting-palantir-party/",
     "published": "Sat, 12 Dec 2026 22:10:44 +0000",
-    "category": "Industry News",
-    "tags": ""
+    "category": "Company Updates",
+    "tags": "Security"
   },
   {
     "source": "TechCrunch",
     "title": "Google may have paused its work with data labeling startup Mercor",
-    "ai_summary": "• The news is ostensibly unrelated to accusations about Mercor's business in China.",
+    "ai_summary": "• Google reportedly paused collaboration with data labeling startup Mercor.\n• The decision seems unrelated to recent concerns regarding Mercor's operations in China.\n• This move highlights the cautious nature of Big Tech vendor partnerships.",
     "student_angle": "",
     "link": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
     "published": "Sat, 12 Dec 2026 20:50:56 +0000",
     "category": "Industry News",
-    "tags": ""
+    "tags": "AI & ML"
   },
   {
     "source": "TechCrunch",
     "title": "Done obsessing over Spotify Wrapped? Meet the copycats",
-    "ai_summary": "• Once you're done obsessing over Spotify Wrapped 2026, and that mysterious audio twin of yours, here are other copycats to check out.",
+    "ai_summary": "• Spotify Wrapped-inspired features are spreading across various digital platforms and applications.\n• Users often engage deeply with personalized data visualizations and yearly summaries.\n• Competitors are adapting unique twists to replicate the viral success of Spotify.",
     "student_angle": "",
     "link": "https://techcrunch.com/2026/12/12/done-obsessing-over-spotify-wrapped-meet-the-copycats/",
     "published": "Sat, 12 Dec 2026 20:00:00 +0000",
-    "category": "Industry News",
-    "tags": ""
+    "category": "Tech Trends",
+    "tags": "Product & PM"
   },
   {
     "source": "TechCrunch",
     "title": "Can Rivian’s adventurous spirit survive the robotaxi era?",
-    "ai_summary": "• Rivian's outdoorsy brand is the antithesis of it's new autonomous Uber, the D2. Here’s how it could evolve.",
-    "student_angle": "",
+    "ai_summary": "• Rivian’s D2 robotaxi conflicts with its traditional off-road adventurous brand identity.\n• The autonomous vehicle requires a shift from driver-centric safety to passenger-focused reliability.\n• Rivian must balance legacy EV performance features with commercial fleet software integration.",
+    "student_angle": "Autonomous vehicle internships are expanding; seek software roles in perception and fleet management.",
     "link": "https://techcrunch.com/2026/12/12/can-rivians-adventurous-spirit-survive-the-robotaxi-era/",
     "published": "Sat, 12 Dec 2026 18:06:17 +0000",
     "category": "Industry News",
-    "tags": ""
+    "tags": "AI & ML, Product & PM"
   },
   {
     "source": "TechCrunch",
     "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
-    "ai_summary": "• Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
-    "student_angle": "",
+    "ai_summary": "• Ex-safety staff urge lawmakers to legislate against accelerating frontier AI development.\n• Employees claim internal competitive dynamics have compromised critical AI safety protocols.\n• Push for regulatory intervention highlights growing tension between speed and safety in AI.",
+    "student_angle": "None.",
     "link": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
     "published": "Sat, 12 Dec 2026 18:00:00 +0000",
     "category": "Industry News",
-    "tags": ""
+    "tags": "AI & ML, Product & PM"
   },
   {
     "source": "TechCrunch",
     "title": "OpenAI reportedly sees major revenue slowdown",
-    "ai_summary": "• OpenAI reportedly missed most of its revenue targets in November.",
+    "ai_summary": "• OpenAI reportedly missed most revenue targets for November.\n• This signals a major slowdown in overall company revenue growth.\n• The development raises questions about future growth trajectory and efficiency.",
     "student_angle": "",
     "link": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
     "published": "Sat, 12 Dec 2026 17:27:55 +0000",
-    "category": "Industry News",
-    "tags": ""
+    "category": "Company Updates",
+    "tags": "AI & ML, Product & PM"
   },
   {
     "source": "TechCrunch",
     "title": "The best apps for tracking your reading and discovering new books",
-    "ai_summary": "• There are numerous apps on the market that promise to do just that, so we’ve compiled a list of some of the best ones to help you pick the right one for you.",
+    "ai_summary": "• Curated list of top apps for tracking reading habits and discovering new literature.\n• Helps users select the best platform based on their specific preferences.\n• Highlights market options for individual consumers managing personal content libraries.",
     "student_angle": "",
     "link": "https://techcrunch.com/2026/12/12/5-best-apps-track-reading-discover-new-books/",
     "published": "Sat, 12 Dec 2026 16:35:55 +0000",
-    "category": "Industry News",
-    "tags": ""
+    "category": "Tech Trends",
+    "tags": "Product & PM"
   },
   {
     "source": "TechCrunch",
     "title": "Skylight Buddy is a kid-friendly gadget that turns chores and routines into a game",
-    "ai_summary": "• Skylight Buddy is a new device that acts like a routine coach for kids, reminding them to brush their teeth and make the bed.",
+    "ai_summary": "• Skylight Buddy converts daily chores into a gamified experience for children.\n• The device acts as a routine coach to enforce habits like brushing teeth.\n• This user-friendly gadget targets the growing market for smart family assistants.",
     "student_angle": "",
     "link": "https://techcrunch.com/2026/12/12/skylight-buddy-is-a-kid-friendly-gadget-that-turns-chores-and-routines-into-a-game/",
     "published": "Sat, 12 Dec 2026 16:12:00 +0000",
-    "category": "Industry News",
-    "tags": ""
+    "category": "Tech Trends",
+    "tags": "Product & PM"
   },
   {
-    "source": "TechCrunch",
-    "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
-    "ai_summary": "• Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.",
+    "source": "The Verge",
+    "title": "Dune vs. Avengers is a fight for the soul of blockbuster movies",
+    "ai_summary": "• Dune versus Avengers fight defines blockbuster movie soul.\n• Explores cinematic trends following the Barbenheimer cultural moment.\n• Analyzes shifting audience preferences in entertainment.",
     "student_angle": "",
-    "link": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
-    "published": "Sat, 12 Dec 2026 00:11:21 +0000",
+    "link": "https://www.theverge.com/column/1054706/dune-iii-avengers-doomsday-blockbuster-opening-weekend",
+    "published": "2026-12-13T08:00:00-05:00",
     "category": "Industry News",
-    "tags": ""
+    "tags": "Product & PM"
   },
   {
-    "source": "TechCrunch",
-    "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
-    "ai_summary": "• SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?",
-    "student_angle": "",
-    "link": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
-    "published": "Fri, 11 Dec 2026 20:57:05 +0000",
-    "category": "Industry News",
-    "tags": ""
+    "source": "The Verge",
+    "title": "Researchers derailed AI cyberattacks with video games",
+    "ai_summary": "• Tracebit researchers demonstrated video games can distract AI agents during cyberattack simulations.\n• Experimental tests used agents performing security assessments on vulnerable AWS environments.\n• Simple games like Tetris and Space Invaders acted as effective roadblocks for AI execution.",
+    "student_angle": "Learn this red-teaming technique, as adversarial robustness is a growing niche in AI security roles.",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+    "published": "2026-12-12T14:13:02-05:00",
+    "category": "Tech Trends",
+    "tags": "AI & ML, Security"
   }
 ]
