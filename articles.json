@@ -1,202 +1,202 @@
 [
   {
     "source": "HackerNews",
+    "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+    "ai_summary": "• GPT-6.3 Astra is a beast at video creation and 3D modeling",
+    "student_angle": "",
+    "link": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+    "published": "Tue, 15 Dec 2026 00:41:50 +0000",
+    "category": "Industry News",
+    "tags": ""
+  },
+  {
+    "source": "HackerNews",
+    "title": "Skydive",
+    "ai_summary": "• Skydive",
+    "student_angle": "",
+    "link": "https://openai.com/index/meet-skydive/",
+    "published": "Mon, 14 Dec 2026 19:02:44 +0000",
+    "category": "Industry News",
+    "tags": ""
+  },
+  {
+    "source": "HackerNews",
     "title": "DeepSeek-v4.1-Flash-1214",
-    "ai_summary": "• DeepSeek releases v4.1-Flash-1214, a highly optimized large language model variant.\n• Focuses on inference speed and efficiency for real-time, high-throughput applications.\n• Demonstrates rapid iteration cycles in open-source AI model development.",
-    "student_angle": "Learn efficient LLM deployment techniques; this architecture is becoming standard for low-latency AI systems.",
+    "ai_summary": "• DeepSeek-v4.1-Flash-1214",
+    "student_angle": "",
     "link": "https://api-docs.deepseek.com/zh-cn/updates/",
     "published": "Mon, 14 Dec 2026 12:40:17 +0000",
-    "category": "Tech Trends",
-    "tags": "AI & ML"
-  },
-  {
-    "source": "HackerNews",
-    "title": "GitHub Sponsors is still not paying thousands of dollars to open source devs",
-    "ai_summary": "• GitHub Sponsors revenue distribution remains significantly lower than initial community expectations.\n• Many open source maintainers report receiving only modest monthly payouts from the platform.\n• The gap between sponsorship pledges and actual developer income persists despite platform growth.",
-    "student_angle": "",
-    "link": "https://tadhglewis.dev/github-sponsors-not-paid/",
-    "published": "Mon, 14 Dec 2026 11:52:31 +0000",
     "category": "Industry News",
-    "tags": "Software Engineering"
+    "tags": ""
   },
   {
     "source": "HackerNews",
-    "title": "Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log",
-    "ai_summary": "• Google tool wrote 287 GB logs for a 25 MB task.\n• Massive disk overhead indicates severe resource inefficiency in CLI.\n• Highlights potential scaling issues in automated agent architectures.\n• Monitor development tooling efficiency; useful for optimizing production pipelines.",
+    "title": "Technical Review at Oxide",
+    "ai_summary": "• Technical Review at Oxide",
     "student_angle": "",
-    "link": "https://github.com/google-antigravity/antigravity-cli/issues/1641",
-    "published": "Mon, 14 Dec 2026 10:40:24 +0000",
-    "category": "Tech Trends",
-    "tags": "AI & ML, Cloud & DevOps"
-  },
-  {
-    "source": "HackerNews",
-    "title": "Advent of NT4",
-    "ai_summary": "• NT4 marks a major advancement in next-generation technology infrastructure.\n• This framework introduces significant improvements in system performance.\n• Developers should note new architectural patterns emerging in the field.",
-    "student_angle": "Learn NT4 now to gain a competitive edge in upcoming technical interviews.",
-    "link": "https://movq.de/blog/postings/2026-12-12/0/POSTING-en.html",
-    "published": "Mon, 14 Dec 2026 11:23:15 +0000",
-    "category": "Tech Trends",
-    "tags": "Software Engineering"
-  },
-  {
-    "source": "HackerNews",
-    "title": "Radio ga ga replaces screens with analog dials and e-ink display for AI audio",
-    "ai_summary": "• Radio ga ga replaces digital screens with analog dials.\n• The device utilizes e-ink for a readable AI audio interface.\n• Focuses on physical interaction for conversational AI experiences.",
-    "student_angle": "",
-    "link": "https://www.designboom.com/technology/radio-ga-ga-smartphone-screens-analog-dials-e-ink-display-ai-audio/",
-    "published": "Mon, 14 Dec 2026 12:20:10 +0000",
-    "category": "Company Updates",
-    "tags": "AI & ML, Product & PM"
-  },
-  {
-    "source": "HackerNews",
-    "title": "I’m leaving Canonical and planning to support open source software in Namibia",
-    "ai_summary": "• Author is departing Canonical after their tenure.\n• Plans to support open source software in Namibia.\n• Marks a significant transition for the developer.",
-    "student_angle": "",
-    "link": "https://vurt.org/articles/leaving-canonical/",
-    "published": "Sun, 13 Dec 2026 23:31:19 +0000",
+    "link": "https://rfd.shared.oxide.computer/rfd/0801",
+    "published": "Mon, 14 Dec 2026 19:25:33 +0000",
     "category": "Industry News",
-    "tags": "Software Engineering"
+    "tags": ""
   },
   {
     "source": "HackerNews",
-    "title": "Falsehoods programmers believe about fonts (2018)",
-    "ai_summary": "• Typographic rendering involves complex cross-platform logic beyond simple file selection.\n• Misunderstanding font metrics can break visual layouts across desktop and mobile environments.\n• Browser rendering varies significantly, impacting consistent user experience for web applications.",
+    "title": "Beal's Conjecture Solved [pdf]",
+    "ai_summary": "• Beal's Conjecture Solved [pdf]",
     "student_angle": "",
-    "link": "https://github.com/RoelN/Font-Falsehoods",
-    "published": "Mon, 14 Dec 2026 13:47:14 +0000",
-    "category": "Tech Trends",
-    "tags": "Software Engineering"
+    "link": "https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf",
+    "published": "Tue, 15 Dec 2026 08:37:12 +0000",
+    "category": "Industry News",
+    "tags": ""
   },
   {
     "source": "HackerNews",
-    "title": "HashiCorp HCP Terraform is still down after the weekend",
-    "ai_summary": "• HashiCorp HCP Terraform experienced a multi-day outage.\n• Service remains degraded following the weekend.\n• Infrastructure stability is a critical business concern.",
+    "title": "MacBooks can feel what you type: read keystrokes from the built-in motion sensor",
+    "ai_summary": "• MacBooks can feel what you type: read keystrokes from the built-in motion sensor",
     "student_angle": "",
-    "link": "https://status.hashicorp.com",
-    "published": "Mon, 14 Dec 2026 12:58:59 +0000",
-    "category": "Company Updates",
-    "tags": "Cloud & DevOps"
+    "link": "https://github.com/ds-kimi/keytremor",
+    "published": "Mon, 14 Dec 2026 20:43:21 +0000",
+    "category": "Industry News",
+    "tags": ""
   },
   {
     "source": "HackerNews",
-    "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
-    "ai_summary": "• Asahi Linux now supports M4 Macs with Vulkan 1.4 graphics acceleration.\n• Apple M5 chip launch is imminent, signaling next-gen hardware capabilities.\n• Gravity Linux release offers a new distribution option for Linux users.",
+    "title": "Unauthorized access to the information system of France's Ministry of Finance",
+    "ai_summary": "• Unauthorized access to the information system of France's Ministry of Finance",
     "student_angle": "",
-    "link": "https://gravitylinux.org/blog/m4-release/",
-    "published": "Sun, 13 Dec 2026 19:39:58 +0000",
-    "category": "Tech Trends",
-    "tags": "Software Engineering, Cloud & DevOps"
+    "link": "https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/",
+    "published": "Mon, 14 Dec 2026 21:12:33 +0000",
+    "category": "Industry News",
+    "tags": ""
   },
   {
     "source": "HackerNews",
-    "title": "Show HN: Clackety – Mechanical keyboard sounds for the web",
-    "ai_summary": "• Clactety provides realistic mechanical keyboard sound effects for web integration.\n• Browser-based project showcases web audio API capabilities creatively.\n• Niche tool demonstrates frontend development skills in a fun, demonstrable way.",
-    "student_angle": "Showcasing this project in a portfolio demonstrates frontend audio and creative coding skills.",
-    "link": "https://clackety.hunvreus.workers.dev/",
-    "published": "Mon, 14 Dec 2026 12:19:32 +0000",
-    "category": "Tech Trends",
-    "tags": "Software Engineering"
+    "title": "Kill Your Darlings: Your Network Edge Needs to Go",
+    "ai_summary": "• Kill Your Darlings: Your Network Edge Needs to Go",
+    "student_angle": "",
+    "link": "https://taggart-tech.com/edge/",
+    "published": "Tue, 15 Dec 2026 01:44:10 +0000",
+    "category": "Industry News",
+    "tags": ""
+  },
+  {
+    "source": "HackerNews",
+    "title": "Gemini Agent",
+    "ai_summary": "• Gemini Agent",
+    "student_angle": "",
+    "link": "https://gemini.google/overview/agent/",
+    "published": "Mon, 14 Dec 2026 17:12:31 +0000",
+    "category": "Industry News",
+    "tags": ""
+  },
+  {
+    "source": "HackerNews",
+    "title": "No home",
+    "ai_summary": "• No home",
+    "student_angle": "",
+    "link": "https://ethanmarcotte.com/wrote/no-home/",
+    "published": "Mon, 14 Dec 2026 18:15:13 +0000",
+    "category": "Industry News",
+    "tags": ""
   },
   {
     "source": "TechCrunch",
-    "title": "In 2027, Apple could launch smart glasses and so many iPhones",
-    "ai_summary": "• Apple plans to mark the iPhone's 20th anniversary with a significant product launch wave.\n• Smart glasses are expected to debut alongside multiple new iPhone models in 2027.\n• The company aims to refresh its hardware lineup extensively to celebrate this milestone.",
+    "title": "Shine Fusion raises over $300M for its unorthodox path to fusion power",
+    "ai_summary": "• Shine Fusion isn't building a demonstration power plant, and it doesn't plan to anytime soon. But investors like its approach to fusion power anyway.",
     "student_angle": "",
-    "link": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
-    "published": "Sun, 13 Dec 2026 21:51:05 +0000",
-    "category": "Company Updates",
-    "tags": "Product & PM"
-  },
-  {
-    "source": "TechCrunch",
-    "title": "The best apps to make new friends right now",
-    "ai_summary": "• Curated list includes BFF for discovery and Timeleft for event-based friendship building.\n• Apps focus on connecting users via shared interests and local activities.\n• Diverse platforms address different needs for finding platonic connections easily.",
-    "student_angle": "",
-    "link": "https://techcrunch.com/2026/12/13/as-people-look-for-ways-to-make-new-friends-here-are-the-apps-promising-to-help/",
-    "published": "Sun, 13 Dec 2026 20:00:00 +0000",
-    "category": "Tech Trends",
-    "tags": "Product & PM"
-  },
-  {
-    "source": "TechCrunch",
-    "title": "Claude users’ biggest request is AI safety",
-    "ai_summary": "• Anthropic surveyed nearly half a million users to understand AI's impact on daily life.\n• Responses highlighted user demand for improved AI safety features.\n• This large-scale feedback loop informs future product development priorities.",
-    "student_angle": "",
-    "link": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
-    "published": "Sun, 13 Dec 2026 19:33:17 +0000",
-    "category": "Company Updates",
-    "tags": "AI & ML, Product & PM"
-  },
-  {
-    "source": "TechCrunch",
-    "title": "The quiet DC outfit that helped crack open Megaspeed says it’s ‘just the tip of the iceberg’",
-    "ai_summary": "• 60-person DC group successfully cracked open Megaspeed, revealing significant security vulnerabilities.\n• Leader manages the outfit like a startup, aiming for scalable impact on national security.\n• Megaspeed represents only the beginning of a much larger, critical chip-smuggling problem.",
-    "student_angle": "",
-    "link": "https://techcrunch.com/2026/12/13/the-quiet-dc-outfit-that-helped-crack-open-megaspeed-says-its-just-the-tip-of-the-iceberg/",
-    "published": "Sun, 13 Dec 2026 18:46:34 +0000",
+    "link": "https://techcrunch.com/2026/12/15/shine-fusion-raises-over-300m-for-its-unorthodox-path-to-fusion-power/",
+    "published": "Tue, 15 Dec 2026 11:00:00 +0000",
     "category": "Industry News",
-    "tags": "Security"
+    "tags": ""
   },
   {
     "source": "TechCrunch",
-    "title": "TechCrunch Mobility: Rivian’s big autonomy bet is starting to pay off",
-    "ai_summary": "• Rivian successfully operationalizes self-driving technology across its growing vehicle fleet.\n• Autonomous systems are beginning to generate tangible value for Rivian.\n• AI integration is becoming a core competitive advantage in mobility.",
-    "student_angle": "Internship opportunities in autonomous driving and vehicle AI are likely expanding.",
-    "link": "https://techcrunch.com/2026/12/13/techcrunch-mobility-rivians-big-autonomy-bet-is-starting-to-pay-off/",
-    "published": "Sun, 13 Dec 2026 17:05:00 +0000",
+    "title": "Oracle said it immediately sold Microsoft’s abandoned GPUs",
+    "ai_summary": "• Oracle confirmed on Monday that Microsoft wound down a large contract to use Oracle's cloud. But the database giant says it had the last, profitable laugh.",
+    "student_angle": "",
+    "link": "https://techcrunch.com/2026/12/14/oracle-said-it-immediately-sold-microsofts-abandoned-gpus/",
+    "published": "Tue, 15 Dec 2026 01:06:42 +0000",
     "category": "Industry News",
-    "tags": "AI & ML, Data Science"
+    "tags": ""
   },
   {
     "source": "TechCrunch",
-    "title": "There’s more to the AI viking slop that’s circulating the internet",
-    "ai_summary": "• Viral AI-generated Viking videos echo imagery used by far-right political movements.\n• Content leverages outdated, mythological stereotypes rather than historical accuracy or nuance.\n• Represents a broader trend of \"slop\" where AI mimics geopolitical aesthetics.",
-    "student_angle": "Not relevant",
-    "link": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
-    "published": "Sun, 13 Dec 2026 16:00:00 +0000",
-    "category": "Tech Trends",
-    "tags": "AI & ML"
+    "title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out",
+    "ai_summary": "• Still, Oracle's remaining performance obligations illustrate the gap between capital expenditures and revenue.",
+    "student_angle": "",
+    "link": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
+    "published": "Tue, 15 Dec 2026 00:46:47 +0000",
+    "category": "Industry News",
+    "tags": ""
   },
   {
     "source": "TechCrunch",
-    "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
-    "ai_summary": "• Researchers discovered video games like Tetris can disrupt AI-powered cyberattack mechanisms.\n• This unique finding offers a novel defensive strategy against evolving digital threats.\n• The study highlights unexpected intersections between human cognition algorithms and machine intelligence.",
-    "student_angle": "Learn AI security fundamentals; understanding adversarial AI defenses strengthens internship applications for security roles.",
-    "link": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
-    "published": "Sun, 13 Dec 2026 15:00:00 +0000",
-    "category": "Tech Trends",
-    "tags": "AI & ML, Security"
+    "title": "Kodiak AI makes the leap to commercial driverless trucking on public highways",
+    "ai_summary": "• A driverless big rig is carrying goods daily for Ikea on a stretch of highway in Texas without a human safety operator behind the wheel.",
+    "student_angle": "",
+    "link": "https://techcrunch.com/2026/12/14/kodiak-ai-makes-the-leap-to-commercial-driverless-trucking-on-public-highways/",
+    "published": "Mon, 14 Dec 2026 23:13:28 +0000",
+    "category": "Industry News",
+    "tags": ""
   },
   {
-    "source": "The Verge",
-    "title": "The best games of 2026",
-    "ai_summary": "• GTA VI release dominated industry discussions and shifted sector focus in late 2026.\n• The game became a cultural phenomenon impacting broader tech and pop culture.\n• Anticipation for the title reshaped marketing strategies across the gaming sector.",
+    "source": "TechCrunch",
+    "title": "Perplexity raises at $35B valuation with participation from Nvidia",
+    "ai_summary": "• Perplexity's pivot to enterprise AI is working.",
     "student_angle": "",
-    "link": "https://www.theverge.com/entertainment/1048609/best-games-2026",
-    "published": "2026-12-14T07:00:00-05:00",
+    "link": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+    "published": "Mon, 14 Dec 2026 20:41:52 +0000",
     "category": "Industry News",
-    "tags": "Software Engineering"
+    "tags": ""
   },
   {
-    "source": "The Verge",
-    "title": "Xbox lifts bans triggered by profane GTA VI achievement",
-    "ai_summary": "• Xbox reversed account bans caused by profane GTA VI achievement titles sharing automatically to user profiles.\n• Rockstar's achievement text triggered automated moderation systems, leading to false positive suspensions for many gamers.\n• Microsoft is retreating from these action-restricted accounts to prevent community backlash and restore access for players.",
+    "source": "TechCrunch",
+    "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
+    "ai_summary": "• Skydive allows you to control your computer by speaking to OpenAI's models directly.",
     "student_angle": "",
-    "link": "https://www.theverge.com/games/1055594/microsoft-xbox-gta-6-profanity-achievement-ban",
-    "published": "2026-12-14T05:36:50-05:00",
+    "link": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+    "published": "Mon, 14 Dec 2026 19:38:11 +0000",
     "category": "Industry News",
-    "tags": "Security"
+    "tags": ""
   },
   {
-    "source": "The Verge",
-    "title": "Justice made more music for GTA VI than the rest of their albums combined",
-    "ai_summary": "• French electronic duo Justice composed the score for Grand Theft Auto VI.\n• Their contribution to GTA VI exceeds their previous album output combined.\n• Scorers discussed their process and career highlights in a recent BBC interview.",
+    "source": "TechCrunch",
+    "title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
+    "ai_summary": "• Apple says it’s continuing to refine its Audio Intelligence features while rolling out new Siri AI tools across its apps and devices.",
     "student_angle": "",
-    "link": "https://www.theverge.com/entertainment/1055558/justice-gta-vi-bbc-interview",
-    "published": "2026-12-13T14:43:13-05:00",
+    "link": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
+    "published": "Mon, 14 Dec 2026 19:32:28 +0000",
     "category": "Industry News",
-    "tags": "Product & PM"
+    "tags": ""
+  },
+  {
+    "source": "TechCrunch",
+    "title": "ClickHouse raises $500M at $25B valuation from Goldman Sachs",
+    "ai_summary": "• With this latest raise, ClickHouse, a database-for-agents startup, has seen its valuation leap from $15 billion to $25 billion in about a year.",
+    "student_angle": "",
+    "link": "https://techcrunch.com/2026/12/14/clickhouse-raises-500m-at-25b-valuation-from-goldman-sachs/",
+    "published": "Mon, 14 Dec 2026 19:20:57 +0000",
+    "category": "Industry News",
+    "tags": ""
+  },
+  {
+    "source": "TechCrunch",
+    "title": "Antares Nuclear has raised $935M in less than 5 months as AI power demand continues to rise",
+    "ai_summary": "• Fission startup Antares Nuclear just announced a $465 million Series D, fueling its plans to build small modular reactors for the U.S. military.",
+    "student_angle": "",
+    "link": "https://techcrunch.com/2026/12/14/antares-nuclear-has-raised-935m-in-less-than-5-months-as-ai-power-demand-continues-to-rise/",
+    "published": "Mon, 14 Dec 2026 19:13:47 +0000",
+    "category": "Industry News",
+    "tags": ""
+  },
+  {
+    "source": "TechCrunch",
+    "title": "Disney+ will soon include TikTok videos from fans and creators",
+    "ai_summary": "• The partnership kicks off with fan videos about \"Avengers: Doomsday.\" Select creators will also be invited to Disney’s Creator Ambassador Program.",
+    "student_angle": "",
+    "link": "https://techcrunch.com/2026/12/14/disney-will-soon-include-tiktok-videos-from-fans-and-creators/",
+    "published": "Mon, 14 Dec 2026 18:17:53 +0000",
+    "category": "Industry News",
+    "tags": ""
   }
 ]
