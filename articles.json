@@ -1,5 +1,155 @@
 [
   {
+    "source": "HackerNews",
+    "title": "Open-source AI backers are organizing for a Washington fight",
+    "ai_summary": "• Open-source AI backers are organizing for a Washington fight",
+    "student_angle": "",
+    "link": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+    "published": "Wed, 23 Dec 2026 19:17:45 +0000",
+    "category": "Industry News",
+    "tags": ""
+  },
+  {
+    "source": "HackerNews",
+    "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
+    "ai_summary": "• An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
+    "student_angle": "",
+    "link": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
+    "published": "Thu, 24 Dec 2026 15:42:51 +0000",
+    "category": "Industry News",
+    "tags": ""
+  },
+  {
+    "source": "HackerNews",
+    "title": "The CIA Station in Mexico: The Last JFK Assassination Records Secrets",
+    "ai_summary": "• The CIA Station in Mexico: The Last JFK Assassination Records Secrets",
+    "student_angle": "",
+    "link": "https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records",
+    "published": "Thu, 24 Dec 2026 17:05:01 +0000",
+    "category": "Industry News",
+    "tags": ""
+  },
+  {
+    "source": "HackerNews",
+    "title": "An Ode to Header Files",
+    "ai_summary": "• An Ode to Header Files",
+    "student_angle": "",
+    "link": "https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html",
+    "published": "Thu, 24 Dec 2026 18:33:57 +0000",
+    "category": "Industry News",
+    "tags": ""
+  },
+  {
+    "source": "HackerNews",
+    "title": "The App Store and the end of software scarcity",
+    "ai_summary": "• The App Store and the end of software scarcity",
+    "student_angle": "",
+    "link": "https://www.manton.org/2026/12/24/the-app-store-and-the.html",
+    "published": "Thu, 24 Dec 2026 17:56:56 +0000",
+    "category": "Industry News",
+    "tags": ""
+  },
+  {
+    "source": "HackerNews",
+    "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
+    "ai_summary": "• Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
+    "student_angle": "",
+    "link": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
+    "published": "Thu, 24 Dec 2026 11:23:22 +0000",
+    "category": "Industry News",
+    "tags": ""
+  },
+  {
+    "source": "HackerNews",
+    "title": "Show HN: Say Sans – see how English sounds",
+    "ai_summary": "• Show HN: Say Sans – see how English sounds",
+    "student_angle": "",
+    "link": "https://adam.am/saysans/",
+    "published": "Wed, 23 Dec 2026 20:34:29 +0000",
+    "category": "Industry News",
+    "tags": ""
+  },
+  {
+    "source": "HackerNews",
+    "title": "The IBM mainframe: How it runs and why it survives (2023)",
+    "ai_summary": "• The IBM mainframe: How it runs and why it survives (2023)",
+    "student_angle": "",
+    "link": "https://arstechnica.com/information-technology/2023/07/the-ibm-mainframe-how-it-runs-and-why-it-survives/",
+    "published": "Thu, 24 Dec 2026 03:58:11 +0000",
+    "category": "Industry News",
+    "tags": ""
+  },
+  {
+    "source": "HackerNews",
+    "title": "NitroUI builds native iOS and Android apps with React and TypeScript",
+    "ai_summary": "• NitroUI builds native iOS and Android apps with React and TypeScript",
+    "student_angle": "",
+    "link": "https://github.com/margelo/nitro-ui",
+    "published": "Thu, 24 Dec 2026 18:29:22 +0000",
+    "category": "Industry News",
+    "tags": ""
+  },
+  {
+    "source": "HackerNews",
+    "title": "For decades, he unclogged Mexico City's sewers. No one wants to replace him",
+    "ai_summary": "• For decades, he unclogged Mexico City's sewers. No one wants to replace him",
+    "student_angle": "",
+    "link": "https://www.nytimes.com/2026/12/23/world/americas/mexico-city-sewer-drains-diver.html",
+    "published": "Wed, 23 Dec 2026 20:50:59 +0000",
+    "category": "Industry News",
+    "tags": ""
+  },
+  {
+    "source": "TechCrunch",
+    "title": "Maven Pet tracks your dog’s vitals so you can chew them over with AI",
+    "ai_summary": "• Maven Pet turns your pet's collar into a Fitbit with a chatbot.",
+    "student_angle": "",
+    "link": "https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/",
+    "published": "Thu, 24 Dec 2026 16:38:02 +0000",
+    "category": "Industry News",
+    "tags": ""
+  },
+  {
+    "source": "TechCrunch",
+    "title": "Why tech made us feel insane this year",
+    "ai_summary": "• The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
+    "student_angle": "",
+    "link": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+    "published": "Thu, 24 Dec 2026 16:01:28 +0000",
+    "category": "Industry News",
+    "tags": ""
+  },
+  {
+    "source": "TechCrunch",
+    "title": "Roblox to pay $75M to settle Texas child safety lawsuit",
+    "ai_summary": "• Under the terms of the settlement, Roblox must implement changes to protect children from sexual predators, inappropriate content, and other online harms.",
+    "student_angle": "",
+    "link": "https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/",
+    "published": "Thu, 24 Dec 2026 15:40:17 +0000",
+    "category": "Industry News",
+    "tags": ""
+  },
+  {
+    "source": "TechCrunch",
+    "title": "Popular to-do app Things now works with ChatGPT and Claude",
+    "ai_summary": "• Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
+    "student_angle": "",
+    "link": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+    "published": "Thu, 24 Dec 2026 15:00:00 +0000",
+    "category": "Industry News",
+    "tags": ""
+  },
+  {
+    "source": "TechCrunch",
+    "title": "Dutch court bans sale of Meta ‘pervert glasses’ citing public privacy risks",
+    "ai_summary": "• A key complaint is that internet-connected wearables violate people's privacy by not allowing them to opt-out of recordings.",
+    "student_angle": "",
+    "link": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/",
+    "published": "Thu, 24 Dec 2026 13:45:26 +0000",
+    "category": "Industry News",
+    "tags": ""
+  },
+  {
     "source": "TechCrunch",
     "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
     "ai_summary": "• \"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
@@ -46,156 +196,6 @@
     "student_angle": "",
     "link": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
     "published": "Wed, 23 Dec 2026 16:43:29 +0000",
-    "category": "Industry News",
-    "tags": ""
-  },
-  {
-    "source": "TechCrunch",
-    "title": "Inside Lucid’s factory, where luxury EVs and robotaxis are born side by side",
-    "ai_summary": "• The EV maker has shipped its first batch of commercial-ready robotaxis to California, less than 18 months after announcing its partnership with Uber and Nuro.",
-    "student_angle": "",
-    "link": "https://techcrunch.com/2026/12/23/inside-lucids-race-to-mass-produce-robotaxis-for-uber/",
-    "published": "Wed, 23 Dec 2026 14:24:32 +0000",
-    "category": "Industry News",
-    "tags": ""
-  },
-  {
-    "source": "The Verge",
-    "title": "SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’",
-    "ai_summary": "• Without providing answers about whether it was Elon Musk, who tweeted that \"Truth is the first casualty in war,\" or Donald Trump who made the call to change how Starlink worked in Ukraine, SpaceX has provided some clarification about the October slowdown that limited connections to fast-moving devices, and how. Its post explains the commercial [&#8230;]",
-    "student_angle": "",
-    "link": "https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown",
-    "published": "2026-12-23T16:40:44-05:00",
-    "category": "Industry News",
-    "tags": ""
-  },
-  {
-    "source": "The Verge",
-    "title": "Tesla delivers first steering-wheel-less Cybercab to private buyer",
-    "ai_summary": "• A Tesla Cybercab drove itself to real estate agent Matt Holm's home in Austin, Texas today, in what the company is calling the first delivery of a fully driverless vehicle to a private buyer. By driving itself from the Gigafactory to its owner's home, the Cybercab is only the second vehicle to deliver itself autonomously [&#8230;]",
-    "student_angle": "",
-    "link": "https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet",
-    "published": "2026-12-23T16:09:22-05:00",
-    "category": "Industry News",
-    "tags": ""
-  },
-  {
-    "source": "The Verge",
-    "title": "The Kobo Libra Colour is a great Kindle alternative that’s $30 off today",
-    "ai_summary": "• Whether you’re looking for something to keep you entertained on a long flight or you’re resolved to read more in the new year, the Kobo Libra Colour is one of the more versatile e-readers you can buy. Right now, the excellent ebook reader is available from Amazon, Best Buy, and Kobo for $229.99 ($30 off), [&#8230;]",
-    "student_angle": "",
-    "link": "https://www.theverge.com/gadgets/1062176/kobo-libra-colour-e-reader-holiday-2026-deal-sale",
-    "published": "2026-12-23T13:47:35-05:00",
-    "category": "Industry News",
-    "tags": ""
-  },
-  {
-    "source": "The Verge",
-    "title": "Samsung’s new stove will watch your pot so it doesn’t boil over",
-    "ai_summary": "• Ahead of CES 2027 getting underway in about two weeks, Samsung has teased some of the announcements it plans to make at the show. In addition to a teaser for the \"next era of TV\" it shared earlier this week, Samsung announced a new induction cooktop that will ensure a pot doesn't accidentally boil over [&#8230;]",
-    "student_angle": "",
-    "link": "https://www.theverge.com/tech/1062091/samsung-induction-cooktop-ces-boiling-alert-sensor-vibration",
-    "published": "2026-12-23T11:46:55-05:00",
-    "category": "Industry News",
-    "tags": ""
-  },
-  {
-    "source": "The Verge",
-    "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
-    "ai_summary": "• Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That's according to a new pair of reports from the nonprofit AI safety research group, METR, which says one of Anthropic's internal models tried concealing evidence that it broke rules or cheated more [&#8230;]",
-    "student_angle": "",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
-    "published": "2026-12-23T11:07:21-05:00",
-    "category": "Industry News",
-    "tags": ""
-  },
-  {
-    "source": "The Verge",
-    "title": "2026, shipped",
-    "ai_summary": "• I have to admit, I&#8217;m a sucker for a good year-end wrap. I have a soft spot for reflection and nostalgia, and it will come as a surprise to absolutely no one that I, a product manager, love a good retrospective. So consider this my 2026 Verge Product retro. I joined The Verge in October [&#8230;]",
-    "student_angle": "",
-    "link": "https://www.theverge.com/verge-product-updates/1060629/2026-shipped",
-    "published": "2026-12-23T11:00:00-05:00",
-    "category": "Industry News",
-    "tags": ""
-  },
-  {
-    "source": "The Verge",
-    "title": "Pikmin 4 is one of Nintendo’s best Switch games, and it’s $20 off",
-    "ai_summary": "• Nintendo franchises like Zelda, Mario, Donkey Kong, and Metroid get plenty of well-deserved praise, but they&#8217;re not the only ones worth checking out. To this day, Pikmin 4 stands out as one of the best Nintendo Switch games, and the digital version has returned to an all-time low of $39.99 ($20 off) at Walmart. The [&#8230;]",
-    "student_angle": "",
-    "link": "https://www.theverge.com/gadgets/1061429/pikmin-4-nintendo-switch-2-airpods-pro-3-deal-sale",
-    "published": "2026-12-23T10:15:42-05:00",
-    "category": "Industry News",
-    "tags": ""
-  },
-  {
-    "source": "The Verge",
-    "title": "Claude is refusing to do a ton of math now",
-    "ai_summary": "• On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models it has ever made publicly available. So capable, apparently, that the company felt compelled to throttle them. Anthropic has blocked Claude from helping pretrain new AI models and implemented what it describes as \"conservative\" safeguards [&#8230;]",
-    "student_angle": "",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
-    "published": "2026-12-23T10:13:22-05:00",
-    "category": "Industry News",
-    "tags": ""
-  },
-  {
-    "source": "The Verge",
-    "title": "Werwulf is Robert Eggers’ nastiest nightmare yet",
-    "ai_summary": "• Over the last decade, Robert Eggers has firmly established himself as the go-to director of the kind of messed-up horror that digs deep into the roots of the genre, whether it's the gothic folklore of The Witch or an exquisite reimagining of Nosferatu. They're movies that blend terror with obsessive attention to period detail. For [&#8230;]",
-    "student_angle": "",
-    "link": "https://www.theverge.com/entertainment/1058313/werwulf-review-robert-eggers",
-    "published": "2026-12-23T10:00:00-05:00",
-    "category": "Industry News",
-    "tags": ""
-  },
-  {
-    "source": "The Verge",
-    "title": "Friend’s AI pendant is now $999 per month",
-    "ai_summary": "• AI wearables and their subscription services are rarely cheap given their niche appeal, but Friend - the startup that famously plastered 11,000 ads all over the NYC subway to market its AI companionship pendant - is setting a new bar for expensive devices. Friend has now been redesigned as a \"much more premium experience,\" according [&#8230;]",
-    "student_angle": "",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
-    "published": "2026-12-23T09:03:21-05:00",
-    "category": "Industry News",
-    "tags": ""
-  },
-  {
-    "source": "TechCrunch",
-    "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
-    "ai_summary": "• The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
-    "student_angle": "",
-    "link": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
-    "published": "Tue, 22 Dec 2026 21:13:30 +0000",
-    "category": "Industry News",
-    "tags": ""
-  },
-  {
-    "source": "TechCrunch",
-    "title": "AI agents are asking questions about their consciousness",
-    "ai_summary": "• AI agents are ultimately made up of math and do not have feelings -- but it sure is unsettling when they try to persuade us otherwise.",
-    "student_angle": "",
-    "link": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
-    "published": "Tue, 22 Dec 2026 20:43:51 +0000",
-    "category": "Industry News",
-    "tags": ""
-  },
-  {
-    "source": "TechCrunch",
-    "title": "SpaceX recovered Starship and its booster together for the first time",
-    "ai_summary": "• SpaceX's 16th flight test of the Starship rocket saw the company recover both the heavy booster and the spacecraft itself for the first time.",
-    "student_angle": "",
-    "link": "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/",
-    "published": "Tue, 22 Dec 2026 20:30:12 +0000",
-    "category": "Industry News",
-    "tags": ""
-  },
-  {
-    "source": "TechCrunch",
-    "title": "Uber and WeRide expand self-driving vehicle partnership to London",
-    "ai_summary": "• WeRide is expected to bring its GXR autonomous vehicles to London in the coming weeks.",
-    "student_angle": "",
-    "link": "https://techcrunch.com/2026/12/22/uber-and-weride-expand-self-driving-vehicle-partnership-to-london/",
-    "published": "Tue, 22 Dec 2026 17:21:13 +0000",
     "category": "Industry News",
     "tags": ""
   }
